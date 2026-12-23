@@ -1,0 +1,57 @@
+name: Deploy test game to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validate inline JavaScript
+        run: |
+          python - <<'PY'
+          import pathlib, re, subprocess, sys
+          html = pathlib.Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script\b[^>]*>(.*?)</script\s*>", html, flags=re.I | re.S)
+          checked = 0
+          for number, source in enumerate(scripts, 1):
+              if not source.strip():
+                  continue
+              path = pathlib.Path("/tmp") / f"emergency-dispatch-inline-{number}.js"
+              path.write_text(source, encoding="utf-8")
+              result = subprocess.run(["node", "--check", str(path)], capture_output=True, text=True)
+              if result.returncode:
+                  print(result.stdout)
+                  print(result.stderr)
+                  sys.exit(f"Inline script {number} failed syntax validation.")
+              checked += 1
+          print(f"Validated {checked} inline JavaScript block(s).")
+          PY
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}

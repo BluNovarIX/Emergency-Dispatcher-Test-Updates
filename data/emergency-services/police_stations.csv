@@ -1,0 +1,2401 @@
+﻿name,latitude,longitude,operator,city,postcode,osm_type,osm_id
+,55.7500017,-4.9362409,,,,node,28841614
+,52.0748858,-3.1227721,,,,node,30808806
+,50.7947153,-1.1229758,,,,node,49295312
+,53.341978,-2.8382938,,,,node,61709139
+,51.7059783,0.2450128,,,,node,253256292
+,52.0233538,0.2438361,,,,node,260211290
+,51.3249587,-1.2436648,,,,node,262422910
+,51.5798216,-4.1825076,,,,node,265622785
+,56.0360708,-5.4318625,,,,node,276713180
+,53.4748214,-1.4749742,,,,node,278046438
+,53.3574717,-2.8325761,,,,node,286405457
+,52.5059683,-1.7744976,,,,node,287922998
+,57.5832595,-4.1280576,,,,node,294327079
+,51.2745897,1.3389746,,,,node,298719056
+,56.4818609,-3.4504002,,,,node,309208540
+,51.7938614,-2.6153976,,,,node,352925196
+,51.0158632,-4.2051536,,,,node,360656425
+,51.818169,-4.6124528,,,,node,380408090
+,53.3592638,-1.3637348,,,,node,386234458
+,51.2733544,0.1888827,,,,node,410498473
+,52.2219036,1.349927,,,,node,410960763
+,52.0626202,-1.626115,,,,node,422020304
+,51.9081254,0.197208,,,,node,455193257
+,53.441479,-1.3958881,,,,node,469775935
+,56.8368774,-5.0992038,,,,node,472229807
+,56.4024526,-4.9638182,,,,node,492099419
+,51.6825808,-3.3812289,,,,node,493228967
+,53.0979553,-1.1145147,,,,node,494884276
+,55.8454559,-4.3428812,,,,node,503792518
+,57.8798888,-4.0266213,,,,node,506831724
+,56.5205061,-5.9445258,,,,node,528970016
+,52.5402297,-2.1234198,,,,node,559537715
+,53.293509,-3.726247,,Colwyn Bay,,node,571656032
+,53.2571828,-1.4404426,,,,node,604057402
+,50.8136259,-1.0821729,,,,node,615935812
+,50.599981,-3.6052645,,Newton Abbot,TQ13 0JJ,node,624691015
+,53.8306099,-2.6070699,,,,node,626102471
+,55.861997,-5.4144004,,,,node,652516084
+,52.9688908,-2.9331508,,,,node,667138432
+,51.0175716,-3.8315569,,,,node,668130841
+,51.2349045,-1.3345172,,,,node,675162110
+,51.3295861,0.4454777,,,,node,677863901
+,52.939072,-3.0574856,,,,node,690914010
+,51.8026236,0.644599,,,,node,692771113
+,51.3191023,-0.9478809,,,,node,696837602
+,51.6478524,-3.9611789,,,,node,698783796
+,51.5198233,0.5809136,,,,node,700428181
+,55.8188105,-4.0185173,,,,node,701485830
+,51.5141018,-3.4247811,,,,node,703132373
+,50.272237,-4.7877001,,,,node,705127056
+,60.7162412,-1.01744,,,,node,705344987
+,60.6018924,-1.0678749,,,,node,705384696
+,50.2696469,-4.9092805,,,,node,705475525
+,52.9899546,-0.7563795,,,,node,706099641
+,50.954389,-4.129219,,,,node,706673582
+,52.936742,-0.6674117,,,,node,712767859
+,54.5600981,-1.1410056,,,,node,731906178
+,53.8226453,-2.2975961,,,,node,739849731
+,52.6192657,-1.2078922,,,,node,768353449
+,52.8053101,-0.6203841,,,,node,769087151
+,52.0369701,-0.3285633,,,,node,769200111
+,51.3516341,0.6710062,,,,node,769335633
+,51.2721434,0.075815,,,,node,769366040
+,51.3287449,0.4838145,,,,node,769848963
+,57.5902677,-2.1938629,,,,node,772024127
+,51.2501404,0.0384333,,,,node,772103204
+,58.4743568,-4.4170478,,,,node,772835557
+,51.1292192,1.3337861,,,,node,789594289
+,52.4277281,-2.0170082,,,,node,789703468
+,53.9606452,-2.7610781,,,,node,794149239
+,52.9927396,-2.2908741,,,,node,794164302
+,54.6321232,-1.6489532,,,,node,794726031
+,51.7653274,-3.7837759,,,,node,798346840
+,52.7654007,-0.8842076,,,,node,806437221
+,50.8820671,-1.8814598,,,,node,806469762
+,54.6882423,-1.5573983,,,,node,821063445
+,54.6979586,-1.6003083,,,,node,823152580
+,52.8036291,0.0205077,,,,node,831415286
+,60.1551652,-1.1471268,,,,node,846095300
+,59.9219468,-1.2979885,,,,node,848720357
+,51.8527842,-2.6582078,,,,node,850608348
+,60.3411332,-1.0155858,,,,node,869993749
+,51.7458055,-3.6217827,,,,node,877244114
+,50.2375332,-3.7773678,,,,node,904336435
+,56.961381,-2.2084504,,,,node,914191951
+,55.8549656,-4.2444367,,,,node,920161542
+,55.852093,-4.229824,,,,node,920161545
+,53.4498459,-2.0798784,,,,node,928010539
+,53.4225675,-2.1019284,,,,node,928164079
+,50.5162943,-4.8393795,,,,node,929008576
+,51.7118013,-3.4437777,,,,node,937269754
+,53.3284511,-1.7410546,,,,node,983320344
+,57.8840401,-4.3640253,,,,node,987429812
+,53.3185764,-4.2285462,,,,node,1038082757
+,51.7041171,-0.7071282,,,,node,1041855590
+,52.8171378,1.3884715,,,,node,1055357498
+,56.0695919,-3.7186136,,,,node,1089903430
+,51.2862468,-2.8182629,,,,node,1095028824
+,52.7240832,-2.1097491,,,,node,1095557524
+,51.2177206,0.2380247,,,,node,1110566178
+,51.30483,0.4844605,,,,node,1110942656
+,50.8923927,0.64962,,,,node,1111003415
+,53.5180761,-2.044531,,,,node,1123287516
+,53.56535,-0.6757208,,,,node,1167181807
+,51.650786,-3.6511303,,,,node,1172830947
+,51.6151584,-3.5863282,,,,node,1175457714
+,53.8016926,-1.8951192,,,,node,1208023027
+,57.5045812,-1.778154,,,,node,1317052656
+,57.3367509,-2.3310869,,,,node,1369832087
+,52.2037189,-3.0336741,,,,node,1377490771
+,53.3390543,0.2547827,,,,node,1405491909
+,53.3382475,0.2644939,,,,node,1405492157
+,53.1071657,-0.8215078,,,,node,1410340812
+,53.4461232,0.1375232,,,,node,1416988836
+,53.911925,-0.1628581,,,,node,1437469867
+,58.3070133,-3.2858734,,,,node,1452692907
+,52.450466,-2.2300794,,,,node,1456199008
+,52.1218658,-1.7546392,,,,node,1469853758
+,55.2426214,-3.7627546,,,,node,1484029848
+,50.7275285,-2.9365947,,,,node,1569722951
+,56.6264734,-6.0680254,,,,node,1579351176
+,51.6951522,-4.9390739,,,,node,1588254720
+,51.0937755,-2.2629054,,,,node,1619130712
+,50.643438,-4.2810721,,,,node,1627075841
+,53.7882104,-1.7475809,,,,node,1652847045
+,52.6539696,-0.4806421,,,,node,1658088139
+,50.7713423,0.100959,,,,node,1661560051
+,54.530872,-2.6777736,,,,node,1690440207
+,51.7754322,-3.7553598,,,,node,1704079509
+,53.312469,-4.6337022,,,,node,1722799715
+,51.4713341,-0.1329247,,,,node,1726841079
+,51.810066,1.0206442,,,,node,1744417962
+,51.4341714,-0.5053948,,,,node,1778970786
+,51.4096935,-0.3730301,,,,node,1779488279
+,53.4990787,-1.4584973,,,,node,1780699762
+,52.5950723,-2.5606643,,,,node,1781456721
+,58.516629,-3.4951765,,,,node,1836939334
+,52.7278131,-1.217138,,,,node,1888057130
+,56.4292659,-5.2385706,,,,node,1956225594
+,52.399807,-4.0703163,,,,node,1965643021
+,52.3030598,-1.6587629,,,,node,2038129472
+,51.7856834,-3.1706727,,,,node,2072355704
+,51.8004813,-3.2169107,,,,node,2072355765
+,51.7690483,-3.1606948,,,,node,2072355811
+,55.8874125,-3.5163922,,,,node,2118964710
+,51.5449418,-3.0774298,,Newport,,node,2135950548
+,51.5898333,-0.027751,,,,node,2139997784
+,55.871002,-2.0963816,,,,node,2161829108
+,57.4485671,-2.7850054,,,,node,2343520477
+,52.7129423,-0.6595752,,,,node,2379993795
+,51.5969933,-3.2712149,,,,node,2536778370
+,51.8671643,-0.4527423,,,,node,2612425105
+,53.1424838,-4.2637841,,,,node,2686974665
+,51.66342,-3.4474931,,,,node,2702272244
+,51.7231061,-2.539605,,,,node,2885760380
+,52.5119467,-3.3215459,,,,node,2903066492
+,53.4780781,-2.0923506,,,,node,2983772033
+,55.693624,-4.8592327,,,,node,3017239439
+,53.0469344,-3.6808383,,,,node,3097885599
+,52.4837947,-2.1225462,,,,node,3226752943
+,55.7916852,-4.0907685,,,,node,3260071597
+,50.9271909,-2.3061283,,,,node,3304815277
+,53.2736811,-3.2223945,,,,node,3359271948
+,53.2245102,0.3269039,,,,node,3501268496
+,50.8283004,-0.4134866,,,,node,3684747552
+,55.8487992,-4.455712,,,,node,3732236833
+,52.9350279,-4.5271095,,,,node,3747821539
+,55.529168,-5.1315208,,,,node,3794556412
+,60.1392232,-1.2762024,,,,node,3815550528
+,57.1184055,-2.1917926,,,,node,3822987265
+,55.8592728,-5.0823681,,,,node,3922892841
+,51.3392674,-0.7428936,,,,node,4146714615
+,55.4350889,-4.4575257,,,,node,4548098741
+,55.895201,-4.9537989,,,,node,4558096309
+,53.5844346,-2.9498694,,,,node,4614152742
+,54.965952,-5.0154522,,,,node,4742517025
+,54.965909,-5.0154255,,,,node,4742517076
+,54.9659325,-5.0154396,,,,node,4742517111
+,56.06942,-4.3364185,,,,node,5005749794
+,52.589968,-4.0765017,,,,node,5127052299
+,50.358888,-4.7144139,,,,node,5173312746
+,53.7504847,-2.4810387,,,,node,6516099092
+,50.7522638,-3.2787235,,,,node,7744567555
+,52.9106997,-1.035822,,,,node,8323880669
+,51.4397786,-0.0319241,,,,node,8563297629
+,56.8379183,-2.4591766,,,,node,8806892012
+,55.1795488,-2.8146234,,,,node,9244043422
+,51.7672813,-3.3871123,,,,node,9611712158
+,58.2814063,-6.7702285,,,,node,9667918474
+,52.3395979,-2.283565,,,,node,9874334568
+,53.3486996,-2.1134313,,,,node,10862528666
+,52.9730918,-2.6787679,,,,node,11913555243
+,58.1530182,-5.2404295,,,,node,12856975450
+,53.4297218,-6.2451379,,,,node,12918917688
+,53.2798825,-1.2640276,,,,node,13136938064
+,51.8561235,-4.3069027,,,,node,14140936518
+,51.5840483,-0.024424,,London,,node,14196786660
+,53.5129907,-2.2083625,,,,way,32547783
+,52.4809647,-1.7411536,,Solihull,B37 5UB,way,37201385
+,50.1614458,-5.0865775,,,TR11 2ES,way,54932296
+,55.8263694,-3.2255885,,,,way,55088244
+,52.3766912,-2.3116651,,,,way,55885854
+,51.3388293,0.7342126,,,,way,56228807
+,53.6844883,-0.4429617,,,,way,58738140
+,51.3454961,-2.2535176,,,,way,58739839
+,51.6851198,-4.2494293,,,,way,59530623
+,51.4275925,-0.9237834,,Reading,RG6 4PS,way,59780765
+,52.6358392,-2.4440907,,Madeley,TF7 5UD,way,60220400
+,56.2069108,-3.421863,,,,way,60542266
+,57.6050466,-7.1609621,,,,way,62058696
+,51.912796,-2.5846541,,,,way,62456465
+,55.3076447,-1.9040628,,,,way,66935300
+,53.3706559,0.012624,,Louth,LN11 7AN,way,67875088
+,52.3397168,-2.0505737,,Bromsgrove,B60 1GN,way,68882515
+,55.3333502,-1.5778255,,,NE65 0PX,way,70031152
+,55.8694148,-4.237324,,,,way,70224594
+,52.4015465,-1.5755777,,,,way,70930020
+,52.9618218,-1.2653931,,,,way,73221109
+,52.4760313,-1.9250827,,Birmingham,B16 8SY,way,76564705
+,53.7015818,-2.8403551,,Preston,PR4 6SP,way,77014879
+,53.4695169,-2.1761496,,,,way,79819387
+,55.8865844,-4.2330231,,Glasgow,G22 6AY,way,80236807
+,55.8261007,-4.3478919,,Glasgow,G53 5AF,way,84761807
+,55.6994122,-3.6192735,,,,way,89024779
+,51.4864856,-3.1590653,,,,way,89374398
+,54.8353482,-4.0542167,,,,way,90629586
+,55.7572396,-6.2831737,,Bowmore,PA43 7HT,way,91015046
+,52.9968318,-1.1535133,,,,way,92740426
+,51.4146388,-0.9699119,,Reading,,way,93689956
+,55.7353574,-3.841705,,,,way,94514272
+,57.6829642,-2.6893225,,,,way,98853690
+,55.6014745,-4.3837902,,,,way,98876158
+,54.0979217,-4.6297496,,,,way,101094814
+,57.809828,-4.0561633,,,,way,103273158
+,57.7769359,-3.9652806,,,,way,104250770
+,55.8620296,-5.4141873,,,,way,104658338
+,53.7398146,-1.8761024,,,,way,109109287
+,51.3573472,-0.0336688,,,CR0 5AQ,way,111151034
+,54.2840046,-4.5876297,,,,way,112583129
+,58.4247275,-4.9893387,,,,way,113993961
+,56.6294434,-2.7662525,,,,way,115106265
+,57.472453,-1.7827394,,Peterhead,AB42 3AS,way,115715637
+,56.3751142,-3.3048022,,,,way,117335465
+,51.4761223,-2.7095813,,Bristol,BS20 7XG,way,121423318
+,55.8924719,-5.2455998,,,,way,124726273
+,55.5844977,-5.4960866,,,,way,124737668
+,56.468189,-5.699931,,,,way,128351795
+,53.2241004,-4.1657194,,,,way,132113441
+,53.2844284,-3.5891953,,Abergele,LL22 7BT,way,132276461
+,57.2512067,-3.3803386,,,,way,134768164
+,51.5684608,-0.348478,,,,way,135561011
+,53.5846217,-2.6608628,,Wigan,WN6 0HD,way,136006269
+,56.6184831,-3.8702273,,,,way,136606478
+,56.2580097,-3.7870539,,Blackford,PH4 1QP,way,136990030
+,56.3504194,-3.4075982,,,PH2 9PJ,way,137101357
+,55.9724405,-3.7015499,,Falkirk,FK2 0LF,way,138597710
+,52.1967636,-2.2249461,,,,way,140358342
+,53.2703425,-1.3486214,,Chesterfield,S43 3XZ,way,145313305
+,53.711495,-1.5392739,,,,way,154325731
+,53.6159321,-2.1613048,,,,way,154470012
+,53.2028911,-4.1085646,,,,way,154877021
+,50.1187499,-5.5414991,,,,way,156454610
+,54.9419061,-2.7395015,,Brampton,CA8 1SJ,way,162602924
+,57.5923104,-6.3586471,,,,way,166572200
+,52.353959,-2.0480563,,,,way,168570272
+,51.4990732,-3.5651158,,,,way,169818013
+,51.5781856,-2.0946101,,,,way,171885907
+,51.6462632,0.0534449,,,,way,172449088
+,55.8205121,-3.7996776,,,,way,173374608
+,52.7654067,-0.8842095,,,,way,180572028
+,50.8671247,-0.1223098,,Brighton,BN1 8AP,way,181524097
+,50.3918012,-4.1857546,,,,way,182508762
+,51.6862747,-0.2242502,,,EN6 3NP,way,182789726
+,52.5923423,-3.8387918,,,,way,184188221
+,52.46252,-1.875517,,Birmingham,B11 1RB,way,194175382
+,52.6234068,-1.4013507,,,,way,194244272
+,52.9279467,-4.0758848,,,,way,200236663
+,55.5992686,-2.1052382,,,,way,200916665
+,58.4944647,-6.2519648,,,,way,205960946
+,51.4090689,-0.8346034,,,,way,207425550
+,56.954988,-7.4876601,,,,way,207948469
+,53.4132574,-2.9551243,,,,way,211017997
+,51.4998258,0.0637166,,,,way,222885445
+,55.2926554,-1.6064396,,,,way,223445450
+,52.9435404,-3.9884701,,,,way,225332999
+,50.5197969,-3.7454502,,Newton Abbot,TQ13 7FL,way,226930481
+,52.2668675,-2.1530844,,,,way,228481554
+,53.1392699,-1.5539208,,Matlock,,way,228838112
+,51.476198,-0.86521,,,,way,229041099
+,51.7685343,0.096615,,,,way,229918174
+,51.5511207,-0.305602,,,,way,230851987
+,49.9148199,-6.3178876,,,,way,232762427
+,52.6147801,-1.7020392,,Tamworth,B78 3QD,way,242311051
+,50.3910444,-4.0552161,,,,way,258524156
+,51.8576879,1.1654933,,Thorpe-le-Soken,CO16 0LQ,way,264760571
+,53.5143049,-1.1062838,,,,way,265284452
+,55.9017882,-3.6437087,,,,way,266591001
+,53.7417876,-2.6194155,,Preston,PR5 0LP,way,273190484
+,51.5182556,-2.6746798,,,,way,276106068
+,55.3685601,-3.9278674,,,,way,278450193
+,53.6111098,-1.1532313,,,,way,305265672
+,55.9449074,-3.3667175,,Edinburgh,,way,305825284
+,53.622068,-1.5445201,,,,way,309136164
+,53.1934971,-2.5254583,,,,way,318546627
+,53.7714797,-0.6748487,,,HU15 2NZ,way,318838186
+,52.0377123,-4.4689092,,Newcastle Emlyn,SA38 9AS,way,318883463
+,52.213525,-0.8965838,,,,way,320306939
+,55.106098,-4.1654378,,,,way,320437291
+,53.1873171,-2.5625158,,,,way,323743916
+,54.8263301,-3.1621315,,,,way,327233725
+,52.7457641,-3.8889439,,,,way,332660239
+,54.8911172,-2.9671024,,Carlisle,CA2 7LD,way,333287352
+,51.674517,-0.6036093,,,,way,343272645
+,55.7684697,-3.9430511,,,,way,360444243
+,53.4697479,-1.4778345,,Sheffield,S35 3XX,way,370850188
+,52.9279266,-4.0758511,,,,way,372225164
+,53.6524366,-2.997253,,Southport,PR9 0LL,way,375221733
+,60.3939762,-1.3517182,,,,way,384485317
+,51.722634,-3.8500067,,,,way,396585544
+,55.8981635,-3.7029106,,,,way,415610170
+,57.5046168,-1.7779532,,,,way,422081086
+,53.4946218,-0.3133759,,Market Rasen,LN7 6LT,way,430822555
+,51.5760128,-0.0124088,,London,,way,452820422
+,53.2850035,-4.5675815,,,,way,457715683
+,52.9958134,-3.9328847,,,,way,462109285
+,51.5431947,0.6540085,,,,way,476602838
+,57.436116,-6.5808852,,,,way,478821830
+,54.9755138,-1.6726464,,,,way,479907938
+,51.4913713,-0.1057351,,,,way,487978258
+,51.9490945,1.3236969,,,,way,492767204
+,56.7333608,-2.6596054,,,,way,493761913
+,53.3575365,-2.83254,,,,way,495678233
+,51.5198438,0.581042,,,,way,500204330
+,51.5667262,0.5099364,,,,way,500209820
+,52.0838323,0.4385534,,,,way,502672831
+,51.849864,-0.4962627,,,,way,505834901
+,53.4096631,-0.7798621,,,,way,507088410
+,53.4817384,-2.8831605,,,,way,507331148
+,51.8025614,0.6445553,,,,way,512867575
+,50.3521442,-3.5792553,,,,way,516841211
+,53.0220966,-2.1433772,,Stoke-on-Trent,ST2 9BN,way,517248208
+,56.3921327,-4.6164657,,,,way,525463713
+,56.3146515,-6.2366997,,,,way,533813662
+,51.6953032,-4.9390756,,,,way,543998729
+,53.3963174,-2.0622495,,,SK6 6BA,way,547598903
+,50.3879431,-3.9196585,,Ivybridge,PL21 0SL,way,555464686
+,50.1039387,-5.2697756,,,,way,556360174
+,50.8446954,-1.0687738,,,,way,563949381
+,50.9335508,0.7958914,,,,way,597703953
+,53.8279328,-1.5457454,,Leeds,LS7 3QU,way,609574482
+,52.2536194,-1.3882182,,,,way,620301906
+,57.5272272,-3.2067919,,,,way,661901505
+,54.9616124,-4.4843719,,,,way,672918736
+,56.8403881,-5.0824223,,,,way,673046078
+,57.3335767,-3.6052666,,,,way,679314849
+,56.6264515,-6.0680047,,,,way,682465956
+,50.7038582,-3.4494625,,,,way,687161388
+,51.5250807,-0.4350838,,,,way,693905952
+,54.8104786,-2.4365694,,Alston,CA9 3SL,way,697673724
+,50.39126,-4.1613338,,Plymouth,PL2 2PH,way,701336476
+,51.564757,-0.2647762,,Wembley,HA9 9DS,way,729403095
+,51.5102098,-2.1554488,,,,way,735370717
+,55.7416641,-4.2737413,,,,way,753176504
+,51.0957693,0.5272394,,,,way,790207279
+,57.1830389,-2.1366656,,Aberdeen,AB22 8ZP,way,815546451
+,53.1171905,-4.1232657,,,,way,832513246
+,57.1766279,-2.1746855,,,,way,832751043
+,56.0238664,-3.7037882,,,,way,840278464
+,56.0210013,-3.7249318,,,,way,840278479
+,53.2178153,-1.4328221,,,,way,846951216
+,57.1371523,-2.0866195,,Aberdeen,AB11 9LX,way,871580357
+,51.7328415,-4.3061689,,,,way,872954049
+,53.4160185,-2.9806291,,Liverpool,,way,876270538
+,52.4488996,-2.2294354,,,,way,881714190
+,52.6731606,-0.7287187,,,,way,891896349
+,56.3724418,-3.8421334,,,,way,894733612
+,52.4267178,-0.7294048,,,NN14 1UE,way,940551956
+,56.9549157,-7.4875544,,,,way,946064351
+,52.6506648,-2.8877397,,,,way,966829888
+,54.9967738,-3.0605184,,,,way,975268976
+,52.9673442,-2.0618109,,,,way,995640650
+,52.6760748,-2.1741959,,,,way,1020576363
+,52.8883347,-4.4205443,,,,way,1076229435
+,53.4095482,-4.3438203,,,,way,1090461450
+,53.3830222,-2.9070105,,,,way,1097331661
+,54.5817659,-0.9762476,,Saltburn-By-The-Sea,TS12 1AX,way,1099657960
+,50.3878779,-3.9197618,,Ivybridge,PL21 0SL,way,1100921215
+,51.4479966,-0.3295205,,,,way,1101753309
+,53.4999669,-2.7061435,,Billinge,,way,1123283286
+,51.4887162,-0.3862532,,,,way,1231129700
+,51.2557024,1.085281,,,,way,1244519952
+,50.3787584,-4.179591,,,,way,1253747639
+,55.8259843,-4.3479114,,,,way,1271226123
+,52.2040307,1.575614,,,,way,1273827127
+,51.6337514,-1.7155347,,Swindon,SN6 7DN,way,1278930484
+,55.8293751,-4.2090145,,,,way,1290081184
+,52.1268577,0.168274,,,,way,1290868516
+,55.7615586,-4.217888,,,,way,1291812314
+,55.9038886,-4.2265671,,,,way,1301859437
+,55.8469949,-4.2477149,,,,way,1315724142
+,52.5171216,-1.9986491,,,,way,1336656269
+,55.9604795,-3.2263285,,,,way,1353911778
+,51.8011355,-4.7343578,,,,way,1370051294
+,55.8127869,-3.9506337,,,,way,1375339677
+,52.2222061,1.1819534,,Stowmarket,IP14 6QU,way,1382742145
+,56.5034544,-6.8070725,,,,way,1442290052
+,53.4390824,-1.398499,,,,way,1451336485
+,51.0485245,0.6313057,,,,way,1457783023
+,52.7629049,-3.2669387,,,,way,1458399003
+,51.2474629,0.5414177,,,,way,1497992285
+,51.2434605,0.543934,,,,way,1497992286
+,56.004554,-4.7289278,,,,way,1548910299
+,55.8355978,-5.054761,,,,way,1550517738
+,52.6370588,1.5444342,,,,way,1571090733
+,51.5999708,-3.8143285,,,,way,1588791941
+,55.8686476,-4.2579559,,,G4 0HY,relation,1994206
+,53.0790985,-0.8044979,,,,relation,6633207
+'B' Divisional Headquarters (Buxton Enquiry Office),53.2574438,-1.9069027,Derbyshire Constabulary,Buxton,SK17 6QL,node,851100518
+100th Security Forces Squadron,52.3677167,0.485472,,,,way,115540695
+100th Security Forces Squadron - Military Working Dogs,52.3550755,0.4994115,,Mildenhall,,way,115540693
+Abbeyfeale Garda Station,52.3872846,-9.2900676,Garda Síochána,Abbeyfeale,,node,1000836159
+Abbeyleix Garda Station,52.9127015,-7.3436204,Garda Síochána,Abbeyleix,,way,1533371055
+Abbots Bromley Police Station,52.8189837,-1.887286,Staffordshire Police,Abbots Bromley,WS15 3DE,node,7857751959
+Abbots Langley Community Office,51.7047397,-0.4194716,,Abbots Langley,WD5 0AP,way,210656740
+Aberaeron Police Station,52.2398207,-4.2660536,Dyfed–Powys Police,,,node,12127586466
+Aberdare Police Station,51.7118308,-3.4437623,South Wales Police,,,way,1262259584
+Abergavenny Police Station,51.8218997,-3.0180019,Gwent Police,Abergavenny,NP7 5EH,node,7827963162
+Aberkenfig Police Station,51.5405825,-3.5962769,South Wales Police,,,way,723187370
+Abersoch Police Station,52.8223515,-4.5071683,,,,way,61229464
+Abertillery Police Station,51.7304844,-3.1361473,Gwent Police,Abertillery,NP13 1UJ,node,2072355619
+Aberystwyth Police Station,52.4103099,-4.0787714,,Aberystwyth,SY23 1PH,way,205446213
+Abingdon Police Station,51.6702931,-1.2986163,Thames Valley Police,,,way,83688437
+Achill Sound Garda Station,53.9335575,-9.9183465,Garda Síochána,,,way,1144176959
+Acle Police Station,52.6371213,1.5445075,,,,way,204909460
+Acomb Police Station,53.9561503,-1.1186023,North Yorkshire Police,York,YO24 4HA,way,130352231
+Adare Garda Station,52.5639392,-8.7920132,Garda Síochána,Adare,,way,697621513
+Adlington,53.6131902,-2.6050358,,,,node,472685348
+Admiral Street Police Station,53.3874062,-2.9630645,,,,way,461125459
+Adwick Police Station,53.5756999,-1.208252,South Yorkshire Police,,,way,695936458
+Aglish Garda Station,52.0716017,-7.8220071,Garda Síochána,Aglish,,way,954439130
+Airdrie Police Station,55.8667127,-3.9823106,Police Scotland,Airdrie,ML6 0AA,node,14044922015
+Airport Police Office,57.2014486,-2.2049644,Police Scotland,Dyce,AB21 7DU,node,10271939329
+Airport Police Service,53.4260434,-6.2419288,Airport Police Service (Dublin Airport Authority),Dublin Airport,,node,4343359758
+Albany Street Police Station,51.5265494,-0.1440082,,,,node,293813406
+Alcester Police Station,52.2141567,-1.873141,,,,node,8569195402
+Alderbury Police Station,51.0370745,-1.7219027,Wiltshire Police,,,way,144335474
+Aldershot Police Station,51.2504564,-0.7691447,Hampshire Constabulary,Aldershot,GU11 1NX,way,191737635
+Aldridge Police Station,52.6037825,-1.9181681,,,,way,88070056
+Alford Police Station,57.2342564,-2.7064237,,,,node,3215401624
+Alford Police Station,53.2592695,0.1707244,Lincolnshire Police,Alford,LN13 9JB,way,863443611
+Alfreton Police Station,53.0964606,-1.3902374,,,,way,121934124
+Allerton Police Station,53.383173,-2.907073,,,,way,507336689
+Alness Police Station,57.6959902,-4.2450982,Police Scotland,Alness,IV17 0TU,way,858184213
+Alnwick Police Station,55.4104356,-1.7044398,,Alnwick,NE66 1UJ,way,80280162
+Alresford Neighbourhood Community Police Office,51.0895029,-1.165197,Hampshire Constabulary,Alresford,,node,8434583557
+Alton Police Station,51.1512561,-0.9647975,,,,way,916857593
+Altrincham Police Station,53.3942942,-2.3508046,Greater Manchester Police,,,way,1016993835
+Alway Police Station,51.586646,-2.9453503,Gwent Police,Newport,NP19 9RZ,node,3676145573
+Ammanford Police Station,51.7916162,-3.9830364,Dyfed–Powys Police,Ammanford,SA18 2LS,node,7810522625
+Andover Police Station,51.2056885,-1.479571,,,,node,688364618
+Anglesea Street Garda Station,51.8958593,-8.4646136,Garda Síochána,Cork,,way,1350604553
+Annan Police Station,54.9868619,-3.263981,Police Scotland,Annan,DG12 6AD,way,119148046
+Annascaul Garda Station,52.1523603,-10.0524341,Garda Síochána,Annascaul,,node,1591172527
+Antrim Police Station,54.7170659,-6.2197421,Police Service of Northern Ireland,,,way,507702048
+Antrim Road police station,54.620197,-5.9390388,Police Service of Northern Ireland,,,way,427268523
+Appin,56.5661246,-5.3598782,,,,way,826543205
+Ardara Garda Station,54.7645402,-8.4094623,Garda Síochána,Ardara,,way,209226294
+Ardee Garda Station,53.8548981,-6.5410247,Garda Síochána,Ardee,,way,1548228896
+Ardfert Garda Station,52.3234992,-9.7788498,Garda Síochána,Ardfert,,node,443638279
+Ardmore Garda Station,51.9510253,-7.7281778,Garda Síochána,,,way,1025333413
+Ardmore Police Station,54.1852787,-6.3317469,Police Service of Northern Ireland,Newry,,way,942257957
+Ardrahan Garda Station,53.1566442,-8.8063146,Garda Síochána,Ardrahan,,node,1824111363
+Arklow Garda Station,52.7962852,-6.1547642,Garda Síochána,Arklow,,way,1429161555
+Arles Garda Station,52.8909811,-7.0189433,Garda Síochána,,,node,981339173
+Armagh Police Station,54.3455223,-6.6492299,Police Service of Northern Ireland,Armagh,BT60 1EP,way,425732436
+Arundel police station,50.8520631,-0.5513308,,,,node,4995442331
+Arva Garda Station,53.9254507,-7.5835615,Garda Síochána,Arva,H12 WY93,way,1238718257
+Ascot Drive Police Station,52.8956745,-1.4551034,,Derby,DE24 8HJ,way,61570033
+Ascot Police Station,51.410855,-0.6799362,Thames Valley Police,Ascot,,way,589069611
+Ashbourne Garda Station,53.511441,-6.3967187,Garda Síochána,Ashbourne,,way,98487584
+Ashby Police Station,53.5672805,-0.6445188,,Scunthorpe,DN16 2TF,way,151302960
+Ashford Garda Station,53.0139487,-6.1072954,Garda Síochána,Ashford,,node,2896971441
+Ashford Police Station,51.1476721,0.8722091,,,TN23 1BT,way,356323051
+Ashington Police Station,55.1858656,-1.5716249,Northumbria Police,Ashington,NE63 9JX,way,1384731271
+Ashton under Lyne Police Station,53.4842527,-2.1073776,Greater Manchester Police,,,way,89796293
+Astley Bridge Police Station,53.5974916,-2.418041,,Bolton,BL1 8UN,way,58262436
+Athboy Garda Station,53.623667,-6.915831,Garda Síochána,,,way,846062956
+Athena House,53.9883854,-1.0981629,North Yorkshire Police,York,YO30 4XF,way,878027620
+Athenry Garda Station,53.2998289,-8.7495614,Garda Síochána,Athenry,,node,369328128
+Atherton Police Station,53.5267981,-2.4929363,Greater Manchester Police,Manchester,M46 0HA,way,568097584
+Athleague Garda Station,53.5685567,-8.2523056,Garda Síochána,Athleague,F42 PX00,node,932226095
+Athlone Garda Station,53.4233638,-7.9445244,Garda Síochána,Athlone,,way,147380404
+Athy Garda Station,52.990173,-6.9880008,Garda Síochána,Athy,,way,530745498
+Attercliffe Police Station,53.3981726,-1.4262806,,,,way,104870382
+Attleborough Police Station,52.5118039,1.0047686,Norfolk Constabulary,Attleborough,NR17 2DW,way,117697915
+Auchterarder Police Station,56.2978329,-3.7016615,,Auchterarder,PH3 1DF,way,137088154
+Aughnacloy Police Station,54.4150477,-6.97122,Police Service of Northern Ireland,Aughnacloy,,way,1055457642
+Autumn Close Police Room,52.6202255,-1.9559543,,,,node,475396546
+Aviemore Police Station,57.1913541,-3.8284734,,,,way,1551519711
+Avoca Garda Station,52.8587561,-6.2124003,Garda Síochána,Avoca,,way,1324193335
+Avon & Somerset Police Headquarters,51.4753119,-2.7947565,Avon and Somerset Police,,,way,633474536
+Avon & Somerset Registration Unit,51.4676697,-2.6133384,,,,way,467313922
+Avon and Somerset Police,51.1820664,-3.3294646,Avon and Somerset Police,,,node,11080677899
+Avon and Somerset Police,51.5058443,-2.4866462,Avon and Somerset Police,Bristol,BS16 7FN,way,300593574
+Avon and Somerset Police,51.3578477,-2.9069637,Avon and Somerset Police,Weston-super-Mare,BS24 7JP,way,369545152
+Aylesbury Police Station,51.8107162,-0.8046801,,Aylesbury,HP21 7LA,node,1345745081
+Aylsham Police Investigation Centre,52.8041475,1.2690855,,,,way,346650487
+Bagenalstown Garda Station,52.7013023,-6.9573123,Garda Síochána,Bagenalstown,,node,1511692853
+Bailieborough Garda Station,53.9169379,-6.969741,Garda Síochána,Bailieborough,A82CX88,way,1583724152
+Baillieston Police Station,55.8508735,-4.1108438,,,,node,1743504599
+Bala Police Station,52.9094221,-3.6009558,,,,node,496384402
+Balbriggan Garda Station,53.6142896,-6.1910048,Garda Síochána,Balbriggan,,way,494025485
+Balivanich Police Station,57.4729032,-7.377124,,Isle of Benbecula,HS7 5LA,way,352152090
+Balla Garda Station,53.8019026,-9.1298087,Garda Síochána,Balla,,way,1580447005
+Ballaghaderreen Garda Station,53.8999951,-8.5846049,Garda Síochána,Ballaghaderreen,,node,1554831735
+Ballater Police Station,57.0469119,-3.0400814,Police Scotland,Ballater,AB35 5QT,way,1272185148
+Ballina Garda Station,54.1128555,-9.1603672,Garda Síochána,Ballina,,node,449648999
+Ballinagh Garda Station,53.931169,-7.4098549,Garda Síochána,Ballinagh,,way,863643429
+Ballinalee Garda Station,53.7755599,-7.6584634,Garda Síochána,Ballinalee,,node,1838309517
+Ballinamore Garda Station,54.0546041,-7.796905,Garda Síochána,Ballinamore,,way,188275904
+Ballinasloe Garda Station,53.3284884,-8.2234781,Garda Síochána,Ballinasloe,,node,444725305
+Ballincollig Garda Station,51.8883247,-8.590638,Garda Síochána,,,way,855636897
+Ballineen Garda Station,51.7359527,-8.948777,Garda Síochána,Ballineen,,node,6577687974
+Ballingry Police Station,56.1596425,-3.3260844,,,,node,6851436173
+Ballinhassig Garda Station,51.8041944,-8.5705019,Garda Síochána,Halfway,T12 K125,way,351967391
+Ballinrobe Garda Station,53.6245521,-9.2263113,Garda Síochána,,,way,622153424
+Ballinspittle Garda Station,51.6671009,-8.5963984,Garda Síochána,Ballinspittle,,way,490868215
+Ballon Garda Station,52.7431927,-6.7721421,Garda Síochána,Ballon,,node,1686388646
+Ballybane Garda Station,53.2824144,-9.002585,Garda Síochána,Galway,,node,2467718901
+Ballybofey Garda Station,54.7996988,-7.7810257,Garda Síochána,Ballybofey,,way,1094892770
+Ballybunion Garda Station,52.5112778,-9.6702503,Garda Síochána,,,way,840549171
+Ballycastle Police Station,55.2002519,-6.2600741,Police Service of Northern Ireland,Ballycastle,,way,992570044
+Ballyconnell Garda Station,54.119042,-7.5802064,Garda Síochána,Ballyconnell,H14 EC99,way,246844951
+Ballycotton Garda Station,51.8303404,-8.0130268,Garda Síochána,Ballycotton,,way,1062307374
+Ballycullane Garda Station,52.2789192,-6.8391978,Garda Síochána,,,way,920981556
+Ballydehob Garda Station,51.5591233,-9.4607741,Garda Síochána,Ballydehob,,way,271892201
+Ballydesmond Garda Station,52.1782389,-9.2309572,Garda Síochána,Ballydesmond,,node,1424391119
+Ballyfermot Garda Station,53.3447285,-6.3579922,Garda Síochána,Dublin,,node,243783190
+Ballyhaunis Garda Station,53.7639534,-8.7674023,Garda Síochána,Ballyhaunis,,way,216211948
+Ballyheigue Garda Station,52.3891929,-9.8274809,Garda Síochána,,,way,840315925
+Ballyjamesduff Garda Station,53.8630712,-7.2086841,Garda Síochána,Ballyjamesduff,,way,1091177695
+Ballylanders Garda Station,52.3706191,-8.3453674,Garda Síochána,,,way,660863204
+Ballylinan Garda Station,52.9429421,-7.0432282,Garda Síochána,,,way,683101031
+Ballymacarbry Garda Station,52.2673352,-7.7175302,Garda Síochána,,,way,846634679
+Ballymena Police Station,54.8642068,-6.2812632,Police Service of Northern Ireland,Ballymena,BT43 5EX,way,229553403
+Ballymoney Police Station,55.0687296,-6.5220291,Police Service of Northern Ireland,Ballymoney,,way,406158024
+Ballymore Garda Station,53.4910943,-7.6817192,Garda Síochána,Ballymore,,node,14074772068
+Ballymote Garda Station,54.0874383,-8.5154598,Garda Síochána,Ballymote,,way,775641815
+Ballymun Garda Station,53.3946339,-6.2634874,Garda Síochána,,,way,667361187
+Ballyneety Garda Station,52.5972596,-8.5489373,Garda Síochána,Ballyneety,,way,1425542750
+Ballynoe Garda Station,52.0602644,-8.0992592,Garda Síochána,Ballynoe,,node,463197002
+Ballyporeen Garda Station,52.2702186,-8.0977482,Garda Síochána,Ballyporeen,,node,1944807546
+Ballyvaughan Garda Station,53.116135,-9.1471347,Garda Síochána,,,way,481437188
+Ballyvourney Garda Station,51.9457816,-9.169161,Garda Síochána,,,way,701029950
+Balsall Heath Police Station,52.4569434,-1.8882823,,,,way,51195839
+Baltinglass Garda Station,52.9390953,-6.709798,Garda Síochána,Baltinglass,,node,3223745577
+Bamber Bridge Police Station,53.726603,-2.6616741,,,,way,421673935
+Bamfurlong Police Station,53.5074329,-2.6130044,GM Police,Wigan,WN2 5JY,way,967386832
+Banagher Garda Station,53.1905883,-7.986053,Garda Síochána,Banagher,,way,1209954619
+Banbridge Police Station,54.3508963,-6.2661577,Police Service of Northern Ireland,Banbridge,,way,970396162
+Banbury Police Station,52.0639109,-1.3418963,Thames Valley Police,Banbury,OX16 2EZ,way,188409552
+Banchory Police Station,57.0514326,-2.5079016,Police Scotland,Banchory,AB31 5RP,way,717635747
+Bandon Garda Station,51.7451281,-8.7398631,Garda Síochána,Bandon,,way,870922153
+Banff Police Station,57.6658101,-2.5212082,Police Scotland,Banff,AB45 1HN,way,1272375299
+Bangor Police Station,54.6588177,-5.6684354,Police Service of Northern Ireland,,,way,362367645
+Bannockburn Police Office,56.0892837,-3.9091392,,,,node,973908697
+Bansha Garda Station,52.4492666,-8.0655945,Garda Síochána,,,node,13112294198
+Bantry Garda Station,51.6802909,-9.4553072,Garda Síochána,Bantry,,node,1921431235
+Bargoed Police Station,51.6890603,-3.2292561,Gwent Police,Bargoed,CF81 8XF,node,4841994638
+Barking Police,51.5365116,0.0799034,,,,node,6747156328
+Barkingside Police Station,51.5883992,0.0804994,,Ilford,IG6 1QB,node,747039457
+Barmouth Police Station,52.7226301,-4.0563435,North Wales Police,,,way,71762408
+Barnard Castle Emergency Services,54.5436683,-1.9170553,,Barnard Castle,DL12 8JU,node,8933312889
+Barnard Castle Police Station,54.549674,-1.9167615,Durham Constabulary,Barnard Castle,DL12 8DJ,way,380583123
+Barnoldswick Police Station,53.9162982,-2.185176,,,,way,726822423
+Barnsley Police Station,53.5544149,-1.4852664,,Barnsley,S70 2DL,way,320595184
+Barnstaple Police Station & Magistrates Court,51.0813738,-4.0647157,,,,way,237269008
+Barraduff Garda Station,52.0597125,-9.3408896,Garda Síochána,Barraduff,,way,1135132361
+Barrhead Police Station,55.7997242,-4.3906924,,,,node,258413924
+Barry Police Headquarters,51.410688,-3.261128,,Barry,CF63 1TD,way,929229279
+Barton Neighbourhood Police Office,51.7679971,-1.1962031,Thames Valley Police,,,node,364769225
+Barton Street Police Station,51.8588015,-2.2328439,,,,way,256888854
+Barwell Neighbourhood Team,52.5662629,-1.3447859,,,,node,2600677109
+Basildon Police Station,51.5717262,0.4572427,Essex Police,Basildon,SS14 1EJ,way,188492257
+Bath Police Station,51.382209,-2.3647524,Avon and Somerset Police,,BA1 2EL,way,466503536
+Battle Police Station,50.9188989,0.4816624,,Battle,,way,495847473
+Beaumont Leys Police Station,52.6678943,-1.1693787,Leicestershire Police,Leicester,LE4 1DS,relation,7325784
+Bebington Police Station,53.3500837,-3.0061968,,,,node,2595462928
+Beccles Police Station,52.4603578,1.5645959,,,,way,835097114
+Bedale Police Station,54.2894676,-1.595487,North Yorkshire Police,,,node,12475667563
+Bedfordshire Police,52.1379482,-0.4680331,Bedfordshire Police,,,node,3166171161
+Bedfordshire Police,52.0061019,-0.4964152,,,,node,6689623354
+Bedfordshire Police,51.9482527,-0.5037985,Bedfordshire Police,Dunstable,LU5 6HP,way,178844178
+Bedfordshire Police,51.8843973,-0.523463,Bedfordshire Police,,,way,505569805
+Bedfordshire Police,51.8848022,-0.5240762,Bedfordshire Police,,,way,505834928
+Bedfordshire Police,52.1200295,-0.493195,Bedfordshire Police,,,way,616382939
+Bedfordshire Police Community Surgery,52.1629698,-0.6254284,,,,node,12136722
+Bedfordshire Police Headquarters,52.1078997,-0.5014017,Bedfordshire Police,Kempston,MK43 9AX,way,116179752
+Bedlington Police Station,55.1333368,-1.5934061,,Bedlington,,way,1098473145
+Bedwas Police Station,51.5919038,-3.1989243,Gwent Police,Caerphilly,CF83 8EB,node,10141129892
+Beeston Police Station,52.9272267,-1.2174416,,Nottingham,NG9 1AB,node,2338215998
+Belfast Harbour Police,54.6064211,-5.9200406,,,,node,14455787043
+Belfast Harbour Police,54.6129997,-5.9113977,,,,node,14473402521
+Belfast Harbour Police,54.6130101,-5.9114078,Belfast Harbour Police,Belfast,,way,436458728
+Belfast Harbour Vessel Traffic Service,54.6129183,-5.9116569,,,,node,14455787042
+Belfast International Airport Constabulary,54.6616469,-6.2161746,Belfast International Airport Constabulary,Aldergrove,,node,4343725938
+Belleek Police Station,54.4813556,-8.094341,Police Service of Northern Ireland,,,way,614474169
+Belmullet Garda Station,54.2217052,-9.9855517,Garda Síochána,Belmullet,,way,1378377198
+Belturbet Garda Station,54.1011989,-7.4425942,Garda Síochána,Belturbet,,way,1271239465
+Berkhamsted Police Station,51.760103,-0.5640918,,,,node,1774352054
+Berwick Police Station,55.7697791,-2.0016049,,,,way,1422167975
+Bethnal Green Police Station,51.5282091,-0.0532848,Metropolitan Police,London,E2 9NZ,way,106736175
+Bettws Police Station,51.6117753,-3.0282086,Gwent Police,Newport,NP20 7TN,node,1842014134
+Beverley Police Station,53.8477863,-0.4411592,,,,node,266980331
+Beverley Road Local Police Team,53.7607663,-0.3495215,Humberside Police,,,node,717486408
+Bexhill Police Station,50.8408954,0.4649201,,Bexhill-on-Sea,TN39 3NR,way,262460844
+Bexleyheath Police Station,51.4570226,0.1493015,,,DA7 4QS,way,115864062
+Bicester Police Station,51.8999628,-1.1572621,,,,way,1203277641
+Biggin Hill,51.3083502,0.0384818,,,TN16 3BB,way,145422002
+Biggleswade Police Station,52.0858118,-0.2623058,Bedfordshire Police,Biggleswade,SG18 8AL,way,67070110
+Billericay Police Station,51.6223568,0.4155104,,Billericay,CM12 9AB,way,639529579
+Bilston Police Station,52.5653768,-2.0723617,,,,way,203601484
+Bilston Street Police Station,52.5843589,-2.1246357,,Wolverhampton,WV1 3AA,way,86882334
+Birchwood Police Station,53.215147,-0.6047596,,,,node,1232955180
+Birkenhead Police Station,53.3934491,-3.0132087,,,,way,254831414
+Birmingham Central Police Station,52.4840785,-1.8977955,,Birmingham,B4 6AT,node,4658692554
+Birr Garda Station,53.0960628,-7.9115583,Garda Síochána,Birr,,way,232079158
+Bishop Auckland Police Station,54.6490096,-1.6816865,,Bishop Auckland,DL14 6LB,way,379547024
+Bishop's Stortford Police station,51.8714079,0.1574967,,,,way,610209126
+Bishops Castle Police Station,52.4929595,-2.9996585,,,,way,699131039
+Bishopsgate Police Station,51.5174969,-0.079399,,London,EC2M 4NP,way,837558716
+Bishopstown Garda Station,51.8806782,-8.5145703,Garda Síochána,Cork,,way,914336099
+Bispham Police Station,53.8515296,-3.0403662,,Blackpool,FY2 0HJ,way,348516446
+Blacklion Garda Station,54.2914856,-7.8761277,Garda Síochána,Blacklion,,way,361436415
+Blackpool Police Front Counter,53.8185336,-3.0545942,,,,node,13752182549
+Blackrock Garda Station,53.9637631,-6.368214,Garda Síochána,Blackrock,,node,1585082915
+Blackrock Garda Station,53.2997957,-6.1775099,Garda Síochána,Blackrock,A94 X660,way,129207207
+Blackrock Garda Station,51.8941902,-8.4043957,Garda Síochána,Cork,,way,427065975
+Blackwater Garda Station,52.4454386,-6.3487772,Garda Síochána,Blackwater,,way,183237884
+Blackwood Police Station,51.6592283,-3.1936532,Gwent Police,Pontllanfraith,NP12 2XA,way,569398277
+Blacon Police Station,53.2068702,-2.9092787,Cheshire Constabulary,Chester,CH1 5BD,way,302401198
+Blairgowrie Police Station,56.5916742,-3.3387627,,,,way,64303251
+Blanchardstown Garda Station,53.3899023,-6.3808369,Garda Síochána,Blanchardstown,,way,73647229
+Blandford Police Station,50.8623276,-2.1600042,,Blandford Forum,,way,510411219
+Blarney Garda Station,51.932638,-8.5672146,Garda Síochána,Blarney,,way,488321286
+Blessington Garda Station,53.1704041,-6.5339293,Garda Síochána,Blessington,,way,353381882
+Blyth Police Station,55.1287135,-1.5039722,,,,node,7371964425
+Bodmin Police Station,50.4669571,-4.700764,Devon and Cornwall Police,Bodmin,PL31 2FJ,way,183631496
+Bognor Regis Police Station,50.7890835,-0.6718578,,Bognor Regis,PO21 1BA,node,429729680
+Boherbue Garda Station,52.1590213,-9.0696972,Garda Síochána,Boherboy,P51 KV21,node,9434205383
+Bolton Police Station,53.5702392,-2.4181172,,,,way,55625974
+Bonnyrigg Police Station,55.8740473,-3.1080615,Police Scotland,,,way,1479947610
+Borehamwood Police Station,51.6593398,-0.268619,,,,node,365582595
+Borris Garda Station,52.6018099,-6.9292782,Garda Síochána,Borris,,way,783755356
+Borris-in-Ossory Garda Station,52.9392975,-7.6288239,Garda Síochána,Borris-in-Ossory,,node,12826337416
+Borrisokane Garda Station,52.9971123,-8.127047,Garda Síochána,,,way,826158785
+Boscombe Police Hub,50.7253946,-1.8434919,,,,node,4350892046
+Boston Police Station,52.9778975,-0.0271839,,,,relation,2547593
+Boultham Park Police Station,53.2108823,-0.5616294,,,,way,226747558
+Bourne Police Station,52.768147,-0.3823558,Lincolnshire Police,Bourne,PE10 9PD,way,319027543
+Bournemouth Police Station,50.7245296,-1.8678739,Dorset Police,,,way,515174066
+Bournville Lane Police Station,52.4293134,-1.9499403,,Birmingham,B30 1QX,relation,1811131
+Bow Road Police Station,51.5279976,-0.0239086,Metropolitan Police,,,way,210363902
+Boyle Garda Station,53.9732728,-8.3002565,Garda Síochána,Boyle,,way,815730608
+Brackley Police Station,52.0239252,-1.1487372,,Brackley,NN13 7XY,way,110958514
+Bracknell Police Station,51.4172213,-0.747596,Thames Valley Police,,,node,5851383460
+Braemar Police Station,57.0050318,-3.3988137,,,,way,578980338
+Braintree Police Station,51.8794137,0.5545156,Essex Police,,,relation,5810743
+Brandon Police Station,52.4469659,0.6238132,Suffolk Constabulary,,,node,2476196155
+Bransholme Police Station,53.7854597,-0.3206885,,Kingston upon Hull,HU7 4HQ,way,148594714
+Braunstone Police Station,52.6183398,-1.1755899,,Leicester,LE3 1FF,way,1373088045
+Braunton Police Station,51.1070331,-4.1636466,,,,way,237054745
+Bray Garda Station,53.1988028,-6.1002665,Garda Síochána,Bray,A98 E093,way,438929525
+Brecon Police Station,51.9433888,-3.3797629,,,,node,3493484821
+Bridewell Garda Station,53.3471587,-6.2739408,Garda Síochána,Dublin,,way,228762685
+Bridewell Garda Station,51.9004479,-8.477125,Garda Síochána,Cork,,way,1309980661
+Bridgnorth Police Station,52.5361574,-2.4316693,,,,way,612062960
+Bridgwater Police Centre,51.1464008,-2.9942519,Avon and Somerset Police,Bridgwater,TA6 4RR,way,288991247
+Bridlington Police Station,54.0878165,-0.2032822,Humberside Police,Bridlington,YO16 4EW,node,175921052
+Brigg Police,53.5536106,-0.4919372,,Brigg,DN20 8AS,way,388504387
+Brighouse Police Station,53.7079212,-1.7797083,,Brighouse,HD6 4AA,way,421973109
+Brighton Police Station,50.8236727,-0.1340623,Sussex Police,Brighton,BN2 0LA,way,97029636
+Brighton Police Station,50.8236131,-0.1338282,Sussex Police,Brighton,BN2 0LA,way,1464011844
+Brighton Police Station,50.8239983,-0.1335981,Sussex Police,Brighton,BN2 0LA,way,1464011846
+British Transport Police,53.226209,-0.5392261,British Transport Police,,,node,325399286
+British Transport Police,53.7949052,-1.5460371,British Transport Police,Leeds,,node,345024384
+British Transport Police,51.5024485,-0.1108039,British Transport Police,London,,node,409888612
+British Transport Police,51.5277108,-0.1345656,British Transport Police,,,node,571462872
+British Transport Police,51.8655965,-2.2387478,British Transport Police,,,node,1041912991
+British Transport Police,51.6000638,-3.3425872,British Transport Police,,,node,1131477938
+British Transport Police,54.8906583,-2.9325561,British Transport Police,Carlisle,CA1 1QX,node,1808636040
+British Transport Police,50.7278653,-1.8646807,British Transport Police,Bournemouth,BH8 8HX,node,4936013903
+British Transport Police,50.3773664,-4.1444683,British Transport Police,,,node,5603390228
+British Transport Police,50.7287612,-3.5432833,British Transport Police,Exeter,EX4 4NT,node,5603403923
+British Transport Police,51.4584569,-0.9711168,British Transport Police,,,node,6225984260
+British Transport Police,51.0230197,-3.1023115,British Transport Police,,,node,9116677141
+British Transport Police,51.4489766,-2.5811822,,,,node,9389714641
+British Transport Police,54.5214837,-1.5465614,British Transport Police,,,node,11091909511
+British Transport Police,57.1442499,-2.0989969,British Transport Police,Aberdeen,,node,11210884752
+British Transport Police,52.7118728,-2.7500838,British Transport Police,,,node,12644105990
+British Transport Police,56.4565852,-2.9710836,,,,node,12748018651
+British Transport Police,53.7548638,-2.7070866,,,,node,14277556606
+British Transport Police,55.8592381,-4.2587802,British Transport Police,,,way,50682495
+British Transport Police,53.0898471,-2.4361466,British Transport Police,Crewe,CW2 7AA,way,91705758
+British Transport Police,55.866681,-4.252745,British Transport Police,,,way,116600011
+British Transport Police,51.5654324,-0.1070511,British Transport Police,,,way,132728780
+British Transport Police,53.3771583,-1.462871,British Transport Police,,,way,155586609
+British Transport Police,51.5086439,-0.0125372,British Transport Police,London,E14 0BB,way,196769282
+British Transport Police,52.4011765,-1.5129349,British Transport Police,,,way,275550038
+British Transport Police,51.519609,-0.1338728,British Transport Police,,,way,425936623
+British Transport Police,53.3771583,-1.462871,British Transport Police,,,way,442067160
+British Transport Police,51.5290232,0.005259,British Transport Police,London,E15 3AT,way,542927496
+British Transport Police,52.5741498,-0.2489563,British Transport Police,,,way,648715642
+British Transport Police Hammersmith,51.4909925,-0.2231448,British Transport Police,London,,way,144717796
+British Transport Police Norwich,52.6265787,1.307522,British Transport Police,Norwich,NR1 1EG,node,2969607869
+Britsh Transport Police,52.4773148,-1.8995116,British Transport Police,Birmingham,B2 4BW,node,3757905386
+Brixham Police Station,50.390946,-3.5098586,,,,way,50909724
+Brixton Police Station,51.464773,-0.1131025,Metropolitan Police,,,way,321325246
+Broadbury Road Police Station,51.4257264,-2.5908758,,Bristol,BS4 1JT,way,402525812
+Broadland Police Station,52.6281725,1.3809092,Norfolk Constabulary,,,way,1257419164
+Bromley Police Station,51.3993425,0.0178801,Metropolitan Police,Bromley,BR1 1ER,way,45827695
+Bromyard Police Station,52.1883456,-2.5098269,,Bromyard,HR7 4AJ,node,1308708805
+Broughshane Police Station,54.892745,-6.2082221,Police Service of Northern Ireland,Broughshane,,way,1181396284
+Broughty Ferry Police Station,56.4674544,-2.8775164,,,,node,284477342
+Broxburn Police Station,55.9324486,-3.4875333,Police Scotland,Broxburn,EH52 5LJ,way,69358441
+Broxtowe Police Station,52.9731367,-1.228572,,Nottingham,NG8 6LL,way,279474708
+Brynmawr Police Station,51.7999543,-3.1741063,Gwent Police,Brynmawr,NP23 4YG,way,838841464
+BTP Edinburgh Police Station,55.9464245,-3.2139967,British Transport Police,,,node,5978433756
+BTP Grace Street,53.7990005,-1.5540604,British Transport Police,,,node,8158466813
+BTP Guildford,51.2369361,-0.58155,British Transport Police,,,way,1535489974
+BTP Liverpool Custody,53.4081786,-2.9769313,British Transport Police,,,node,13989721057
+BTP York Police Station,53.9582207,-1.0926611,British Transport Police,York,YO24 1AY,way,1546597015
+Buckie Police Station,57.6760297,-2.9617903,Police Scotland,Buckie,AB56 1PJ,way,1272211315
+Bucksburn Police Station,57.176523,-2.1749256,,Aberdeen,AB21 9AP,way,135882307
+Bude Police station,50.829115,-4.5437921,,,,way,722873217
+Building 7,52.5775206,1.1398961,,,,way,298503201
+Building 8,52.5770399,1.1403063,,,,way,298522677
+Building 9,52.5777889,1.1403186,,,,way,298523302
+Bulwell Police Station,53.001505,-1.1990031,,,,node,728025899
+Bunclody Garda Station,52.6566658,-6.6625539,Garda Síochána,Bunclody,,way,1264565050
+Buncrana Garda Station,55.1315791,-7.4503207,Garda Síochána,,,way,523503069
+Buntingford Police Station,51.9462043,-0.0220494,Hertfordshire Constabulary,,,way,1163122930
+Burgess Hill Police Station,50.9562294,-0.1343888,Sussex Police,Burgess Hill,RH15 9BU,way,608734998
+Burnham Police Station,51.6306931,0.8149398,,,CM0 8HF,way,161781973
+Burnham-on-Sea Police Station,51.2292499,-2.989156,Avon and Somerset Police,Burnham-on-Sea,TA8 1LS,way,681466108
+Burslem Police Station,53.0466129,-2.1945271,,Stoke-on-Trent,ST6 1AF,way,59831102
+Burton Police Station,52.8077955,-1.6300978,Staffordshire Police,Burton-on-Trent,DE14 1PA,way,274837036
+Burtonport Garda Station,54.984915,-8.4387053,Garda Síochána,,,way,942482112
+Bury Divisional Headquarters,53.59593,-2.3022604,,,,way,253098101
+Bury St Edmunds Police Station,52.2417658,0.7212914,,Bury St Edmunds,IP33 2AP,way,672784017
+Cabinteely Garda Station,53.2606403,-6.1507516,Garda Síochána,,,way,614471726
+Cabra Garda Station,53.3649207,-6.3071623,Garda Síochána,Dublin,,way,936460618
+Caerleon Police Station,51.6127371,-2.9557579,Gwent Police,Newport,NP18 1BE,node,6879476956
+Caerphilly Police Station,51.5729514,-3.2197702,Gwent Police,Caerphilly,CF83 1JQ,node,7827962970
+Caerphilly Police Station,51.5752025,-3.2171747,Gwent Police,,,way,379219219
+Caherciveen Garda Station,51.9470415,-10.2198984,Garda Síochána,Caherciveen,,way,250691448
+Cahir Garda Station,52.3757692,-7.9201551,Garda Síochána,,,way,825453056
+Caldicot Police Station (Part Time),51.5915997,-2.7498447,Gwent Police,,,way,789069243
+Callan Garda Station,52.5423852,-7.3910288,Garda Síochána,Callan,,node,2005704237
+Callander Police Station,56.2419958,-4.2134843,,Callander,FK17 8BN,way,95207639
+Calne Police Station,51.4334028,-2.0044831,,,SN11 0JF,way,475277200
+Camborne Police Station,50.2096113,-5.30054,,Camborne,TR14 8SY,way,150900517
+Cambourne Police Station,52.2196359,-0.0655089,,,CB23 6EG,way,72074480
+Cambuslang Police Station,55.8173572,-4.1667507,,Glasgow,G72 8LA,way,256501681
+Camden Town with Primrose Hill Ward,51.5392703,-0.1407392,Metropolitan Police,,,way,464827610
+Campbell Park Parish Safer Neighbourhood Police Office,52.0360231,-0.7395266,Thames Valley Police,Milton Keynes,,way,112696158
+Campbell Square Police Station,52.241857,-0.894566,,Northampton,NN1 3EL,node,712377924
+Campbeltown Police Station,55.4288578,-5.6093335,,Campbeltown,PA28 6HA,way,812941291
+Campile Garda Station,52.2877423,-6.9396234,Garda Síochána,,,way,1228072564
+Campus Park Police Office,52.6252778,-1.1183142,,,,node,297720782
+Cannock Police Station,52.688067,-2.0317148,,,,way,765758207
+Canterbury Police Station,51.2750693,1.0813111,Kent Police,Canterbury,,way,150321306
+Capel St Mary police station,52.0027877,1.0583645,,,,way,252889000
+Cappoquin Garda Station,52.1458418,-7.8458553,Garda Síochána,,,way,1008234010
+Cardiff Bay Police Station,51.4648574,-3.1703428,South Wales Police,,,way,94278958
+Cardiff Central Police Station,51.485154,-3.1808932,South Wales Police,Cardiff,CF10 3NN,way,56019130
+Cardigan Police Station,52.0853079,-4.6454511,Dyfed–Powys Police,Cardigan,SA43 1EW,way,524693454
+Carleton Hall Cumbria Constabulary HQ,54.6559278,-2.736322,Cumbria Constabulary,Penrith,CA10 2AU,way,124356984
+Carlingford Garda Station,54.0412487,-6.1871833,Garda Síochána,Carlingford,,way,625172155
+Carlow Garda Station,52.8404632,-6.9294082,Garda Síochána,Carlow,,way,824016677
+Carna Garda Station,53.3235716,-9.8241385,Garda Síochána,Carna,,node,919678096
+Carndonagh Garda Station,55.2533616,-7.2594175,Garda Síochána,Carndonagh,,way,1052263249
+Carnoustie Police Station,56.501441,-2.7246283,Police Scotland,,,way,1012857829
+Carraroe Garda Station,53.2645055,-9.6004588,Garda Síochána,Carraroe,,way,178582618
+Carriage Office,53.3902361,-6.2502067,Garda Síochána,Dublin,D09X329,way,531608394
+Carrick Garda Station,54.657864,-8.6330571,Garda Síochána,,,node,798615834
+Carrick-on-Bannow Garda Station,52.2381878,-6.733993,Garda Síochána,Carrig-on-Bannow,,way,775579488
+Carrick-on-Shannon Garda Station,53.9443963,-8.0900462,Garda Síochána,,,way,835554143
+Carrick-on-Suir Garda Station,52.3481381,-7.4101016,Garda Síochána,Carrick-on-Suir,,way,149629351
+Carrickart Garda Station,55.1751962,-7.7982632,Garda Síochána,Carrickart,,way,455504120
+Carrickbyrne Garda Station,52.3626441,-6.7597205,Garda Síochána,,,way,1179695717
+Carrickfergus Police Station,54.7194693,-5.7956554,Police Service of Northern Ireland,Carrickfergus,,way,948693662
+Carrickmacross Garda Station,53.9760817,-6.7187247,Garda Síochána,Carrickmacross,,way,293506900
+Carrigaline Garda Station,51.814817,-8.3913049,Garda Síochána,,P43 HN40,way,624698337
+Carrigtwohill Garda Station,51.9094642,-8.2617848,Garda Síochána,Carrigtwohill,T45 XV74,way,1092588095
+Carrowkeel Garda Station,55.137146,-7.666274,Garda Síochána,,,way,809509827
+Cashel Garda Station,52.5163816,-7.8902653,Garda Síochána,Cashel,,way,386569501
+Castle Douglas Police Station,54.9407202,-3.9282819,,,,way,119050065
+Castle Vale Police Station,52.5215348,-1.7837155,,,,way,164178108
+Castlebar Garda Station,53.853402,-9.2972225,Garda Síochána,,,way,624781692
+Castleblayney Garda Station,54.1178774,-6.7349575,Garda Síochána,,,way,1073624391
+Castlebridge Garda Station,52.3848294,-6.4525806,Garda Síochána,Castlebridge,,way,627034321
+Castlecomer Garda Station,52.7992778,-7.2095321,Garda Síochána,Castlecomer,,way,246372473
+Castleconnell Garda Station,52.7135132,-8.49856,Garda Síochána,Castleconnell,,way,1218496423
+Castledermot Garda Station,52.9092359,-6.8491244,Garda Síochána,Castledermot,,way,512148697
+Castlefin Garda Station,54.8027427,-7.5951978,Garda Síochána,Castlefin,,way,1079855634
+Castleford Neighbourhood Policing Team,53.7203049,-1.3559022,West Yorkshire Police,,,way,570082122
+Castleisland Garda Station,52.231008,-9.4676246,Garda Síochána,Castleisland,,way,434856002
+Castlemaine Garda Station,52.1703146,-9.700316,Garda Síochána,Castlemaine,,way,1528084545
+"Castlemilk Police Office, Strathclyde Police",55.8048526,-4.2365924,,,,way,1282874782
+Castlepollard Garda Station,53.678444,-7.2965174,Garda Síochána,Castlepollard,,way,301331654
+Castlerea Garda Station,53.7666556,-8.4844309,Garda Síochána,Castlerea,,node,10703924648
+Castlereagh Police Station,54.5811418,-5.892272,Police Service of Northern Ireland,Castlereagh,,way,460955403
+Castletown Police Station,54.0731299,-4.6544674,,,,way,99861966
+Castletownbere Garda Station,51.6494901,-9.9146428,Garda Síochána,,P75 RT04,way,641003441
+Castletownroche Garda Station,52.1707285,-8.4680083,Garda Síochána,Castletownroche,,way,1189126194
+Caterham Police Station,51.2824423,-0.0760846,,,,node,251714014
+Catford Police Station,51.4308085,-0.0144914,,,,way,4075902
+Cathays Police Station,51.4939365,-3.1753194,South Wales Police,Cardiff,CF24 4NA,way,222170224
+Cathcart Police Station,55.8290373,-4.2486765,,,,way,1279385895
+Catterick Garrison Police Station,54.377704,-1.7228791,North Yorkshire Police,Catterick Garrison,DL9 3JG,node,3702964702
+Cavan Garda Station,53.9933535,-7.3608566,Garda Síochána,Cavan,,way,182946157
+Caythorpe Rural Beat Office,53.0248554,-0.600439,,Grantham,NG32 3EJ,way,272966078
+Cefn Mawr Police Station,52.9707866,-3.0774635,,,,node,2237477000
+Celbridge Garda Station,53.3440296,-6.5417096,Garda Síochána,Celbridge,,way,137989965
+Central Motorway Police Group,52.8112099,-2.1565897,,,,node,1118979416
+Central Police Station,52.953972,-1.1555928,,Nottingham,NG1 6JA,way,119938439
+Central Scotland Police HQ,56.1094639,-3.9407579,,Stirling,FK8 2HD,way,147355531
+Chadderton Police Station,53.5285615,-2.1614687,Greater Manchester Police,Oldham,OL9 9XA,way,166234938
+Chadwick street,53.4004722,-3.1122224,,,,node,963611486
+Chard Police Station,50.872435,-2.9609112,Avon and Somerset Police,Chard,TA20 2DA,node,8159291309
+Charing Cross Police Station,51.5097849,-0.1250535,Metropolitan Police,London,,relation,109553
+Charles Cross Police Station,50.3727136,-4.1361305,,,,relation,6295233
+Charleville Garda Station,52.356068,-8.6825819,Garda Síochána,Charleville,,node,3356087284
+Cheadle Heath Police Station,53.3959826,-2.1808936,Greater Manchester Police,Stockport,SK3 0SA,way,203625889
+Cheadle Police Station,52.9862037,-1.9870097,,,,way,138550277
+Chelmsford Police Station,51.7366526,0.4738541,Essex Police,Chelmsford,CM1 1NF,way,167373087
+Chepstow Police Station,51.6404236,-2.6772622,Gwent Police,Chepstow,NP16 5XW,node,7827994556
+Cheshire Constabulary,53.1451395,-2.3692371,Cheshire Constabulary,,,node,11911662853
+Cheshire Constabulary - Police Station,53.2975782,-2.7258408,Cheshire Constabulary,Frodsham,WA6 7NW,node,6838830175
+Cheshire Constabulary Headquarters,53.1884274,-2.5589898,Cheshire Constabulary,Winsford,CW7 2UA,relation,4273174
+Cheshire Police Custody Suite,53.348169,-2.6678838,Cheshire Constabulary,,,way,40014548
+Cheshire Police Headquarters,53.1887091,-2.5585914,,,,way,24288348
+Cheshunt Police Station,51.7034026,-0.0347444,,,,node,263685011
+Chester-le-Street Police Station,54.8618053,-1.5734211,,Chester-le-Street,DH3 3TY,way,286645211
+Chichester Police Station,50.8306747,-0.7797164,,,PO19 8AD,way,26293101
+Chigwell Traffic Base,51.6315384,0.0687639,,,,way,85291158
+Chingford Police Station,51.6321077,-0.001241,,London,E4 7EA,way,1211255778
+Chippenham Police Station,51.460972,-2.1152222,,Chippenham,SN15 1ER,node,6635574036
+Chipping Sodbury Police Station,51.5378797,-2.3947482,Avon & Somerset Constabulary,,,way,121151209
+Chorley Police Station,53.6539758,-2.6344771,,Chorley,PR7 1DR,way,45854969
+Chorley Police Station opening Spring 2026,53.6725696,-2.6610167,Lancashire Constabulary,,,way,571435334
+Cirencester Police Station,51.7160746,-1.9663047,,Cirencester,GL7 2QY,way,388695483
+City of London Police,51.5154702,-0.0913877,,,,node,13056082669
+Clacton Police Station,51.7880023,1.1482091,,,,way,26606362
+Clane Garda Station,53.293708,-6.6857382,Garda Síochána,Clane,,relation,6017110
+Clara Garda Station,53.345417,-7.6141007,Garda Síochána,Clara,,node,1609227118
+Claremorris Garda Station,53.7223155,-9.0002017,Garda Síochána,Claremorris,,way,531053604
+Clay Cross Police Station,53.1639622,-1.4047895,,,,way,243556115
+Clerkenwell and Bunhill Wards Police Station,51.5244944,-0.0988626,Metropolitan Police,,,way,149403852
+Cleveland & Durham Tactical Training Centre,54.5236424,-1.3777224,,,TS16 0QB,way,303461978
+Cleveland Police,54.6067001,-1.2901679,,Billingham,TS23 2LJ,way,215431764
+Cleveland Police,54.573231,-1.1561797,Cleveland Police,,,way,868282973
+Cleveland Police Central HQ,54.5170584,-1.2402847,,,,way,1348299431
+Clifden Garda Station,53.4881803,-10.0091989,Garda Síochána,Clifden,,node,3903711873
+Clifford Street Police Station,54.976064,-1.5830993,,Newcastle Upon Tyne,,way,62142500
+Clifton Moor Police Office (Non-Operational),53.9937629,-1.0943438,North Yorkshire Police,York,YO30 4WZ,way,239184769
+Clifton Police Station,52.8965494,-1.1813783,,Nottingham,NG11 9DG,way,1293276050
+Clitheroe Police Station,53.8730829,-2.393356,,Clitheroe,BB7 2EU,way,1487315712
+Cloghan Garda Station,53.2248497,-7.8775287,Garda Síochána,,,node,9995558063
+Cloghane Garda Station,52.2292058,-10.1784973,Garda Síochána,Cloghane,,way,882273873
+Clogheen Garda Station,52.2769166,-7.995318,Garda Síochána,Clogheen,,way,1039427889
+Clogher Police Station,54.413085,-7.1698956,Police Service of Northern Ireland,Clogher,,relation,3242638
+Clonakilty Garda Station,51.624955,-8.8888803,Garda Síochána,Clonakilty,,way,1565310385
+Clonaslee Garda Station,53.1488447,-7.5259656,Garda Síochána,Clonaslee,,node,897994549
+Clondalkin Garda Station,53.3229963,-6.3947467,Garda Síochána,Clondalkin,,way,725896109
+Clones Garda Station,54.177542,-7.2281265,Garda Síochána,Clones,,way,1236160328
+Clonmel Garda Station,52.3541071,-7.6999203,Garda Síochána,Clonmel,,node,256426085
+Clonroche Garda Station,52.4503933,-6.7157694,Garda Síochána,"Clonroche, Enniscorthy",Y21 R257,way,504297873
+Clontarf Garda Station,53.3635182,-6.2201858,Garda Síochána,Dublin,,way,48064990
+Clough Road Police Station,53.7666397,-0.3391007,,Hull,HU5 1SW,way,153678377
+Cloughjordan Garda Station,52.9420817,-8.0396349,Garda Síochána,Cloughjordan,,node,1587562244
+Cloyne Garda Station,51.8628163,-8.1236274,Garda Síochána,Cloyne,P25Y368,way,1550841574
+Clydach Police Station,51.6953384,-3.8926106,South Wales Police,,,way,1366693735
+Clydebank Police Office,55.9073841,-4.3995507,Police Scotland,Clydebank,,way,329967736
+Coachford Garda Station,51.9091679,-8.7911726,Garda Síochána,Coachford,,node,4022464522
+Coalville Police Station,52.7184428,-1.3698133,,Coalville,LE67 3PU,node,7166409186
+Coatbridge Police station,55.8606717,-4.0277779,,Coatbridge,ML5 3AD,node,253089466
+Cobh Garda Station,51.8483638,-8.3032742,Garda Síochána,Cobh,,node,3178070146
+Cockermouth Police Station,54.6546534,-3.3722837,,Cockermouth,CA13 0RJ,way,294817573
+Cockerton Police Section Office,54.5344591,-1.5779509,Durham Constabulary,Darlington,DL3 9HU,node,1366816804
+Cockett Police Station,51.634553,-3.983168,South Wales Police,Swansea,,way,54964883
+Coedpoeth Police Station,53.0542581,-3.0715473,,,,way,575662053
+Colchester Police Station,51.8862598,0.8943425,,Colchester,CO3 3BU,way,521847293
+Coleraine Police Station,55.1301527,-6.6657991,Police Service of Northern Ireland,Coleraine,,way,436190618
+Colindale Police Station,51.5968691,-0.2409215,Metropolitan Police,London,NW9 5TW,way,44953528
+Collooney Garda Station,54.1859494,-8.4883586,Garda Síochána,Collooney,,node,1012308270
+Colne Police Station,53.8563463,-2.1656427,Lancs Police,,,way,803669391
+Commissariat de police du Touquet-Paris-Plage,50.522467,1.583577,Police nationale,Le Touquet-Paris-Plage,62520,way,156288878
+Congleton Police Station,53.1638975,-2.2105653,,,,way,225612321
+Coningsby,53.1052879,-0.1735812,,,,node,1061016448
+Consett Police Station,54.8535763,-1.8357652,,Consett,DH8 5DL,way,1364955770
+Cookstown Police Station,54.645263,-6.7382015,Police Service of Northern Ireland,Cookstown,,way,255029817
+Coolock Garda Station,53.3903664,-6.2010145,Garda Síochána,Dublin,,way,138769686
+Cootehill Garda Station,54.0747044,-7.0786837,Garda Síochána,Cootehill,,way,1270790803
+Coppull Police Station,53.6188184,-2.6723525,Lancashire Constabulary,,,node,3398544050
+Corby Police Station,52.4878274,-0.69897,,Corby,NN17 1SH,way,181352164
+Corofin Garda Station,52.9479839,-9.0685571,Garda Síochána,Corofin,,way,1319306013
+Corstorphine Police Station,55.9404662,-3.2927628,,Edinburgh,,way,92552497
+County Police Station,53.1644605,-1.1963207,,,,node,6855687435
+County Police Station,54.1235308,-3.2425458,Cumbria Constabulary,Barrow-in-Furness,LA14 2UE,way,367802466
+Courtown Garda Station,52.6442368,-6.2305154,Garda Síochána,Courtown,,way,830426114
+Coventry Central Police Station,52.4047915,-1.5077828,,,,way,144729149
+Coventry Central Police Station,52.4047812,-1.5078021,West Midlands Police,,,way,144729152
+Cowbridge Police Station,51.4629778,-3.4540116,South Wales Police,,,way,1359716579
+Cowes Police Station,50.7613616,-1.2974904,,Cowes,PO31 7AY,node,5107483839
+Cowley Police Station,51.7343784,-1.2138894,Thames Valley Police,Oxford,OX4 2LE,relation,13270537
+Craigmillar Police Station,55.9333274,-3.1404148,Police Scotland,,,way,1316010590
+Cranbrook Police Station,51.0958014,0.5271622,,,,way,423956863
+Craughwell Garda Station,53.2294412,-8.7338262,Garda Síochána,Craughwell,,way,961134295
+Crawley Police Station,51.1175206,-0.1810479,,,RH10 8BF,way,34118234
+Cray Valley East & Cray Valley West Wards,51.3942058,0.1149876,,,,way,964058475
+Crediton Police Station,50.7919963,-3.6653876,,,,node,322953134
+Crewe Police Station,53.0971186,-2.4387898,,,CW1 2DQ,way,1576656870
+Crewkerne Police Station,50.8811211,-2.7903916,,,,node,266652636
+Crickhowell Police Station,51.8574886,-3.1390162,,Crickhowell,NP8 1BE,node,11310314870
+Criminal Justice Centre (CJC),52.2174336,-0.8816337,,Northampton,NN4 7SL,way,462807111
+Cromer Police Station,52.9248984,1.2848519,Norfolk Constabulary,Cromer,NR27 9GH,way,345722724
+Cromwell Road Police Station,53.5691159,-0.1111418,Humberside Police,Grimsby,DN31 2BN,node,1313031069
+Crook Police Station,54.713156,-1.7449679,Northumbria Police,Crook,DL15 8NL,way,666504034
+Crookstown Garda Station,51.8586546,-8.8012287,Garda Síochána,,P14 NP89,node,1746095140
+Croom Garda Station,52.5220127,-8.7187925,Garda Síochána,Croom,,node,1585014400
+Crosby Police Station,53.4722909,-3.0213807,,,,way,507325949
+Crosshaven Garda Station,51.803976,-8.3045488,Garda Síochána,Crosshaven,,node,843706628
+Crosshills Police Station,53.9007288,-1.9953068,North Yorkshire Police,,,way,366275534
+Crossmaglen Police Station,54.0760827,-6.6086745,Police Service of Northern Ireland,Crossmaglen,,way,682333718
+Crossmolina Garda Station,54.0998174,-9.3227385,Garda Síochána,,,way,454727332
+Crowborough Police Station,51.0585916,0.1635334,,Crowborough,,node,12149441154
+Crowborough Police Station,51.0531773,0.1731105,,,,way,200420290
+Crowland Police Station,52.6765156,-0.1667493,Lincolnshire Police,Crowland,,way,1175878468
+Crownhill Police Station,50.4102345,-4.1333809,Devon and Cornwall Constabulary,Plymouth,PL6 5HT,way,1034445007
+Croydon Custody Centre,51.3854004,-0.0993576,Metropolitan Police,Croydon,CR0 2XR,way,244634550
+Croydon Police Station,51.3705903,-0.095669,,Croydon,CR9 1BP,way,193799549
+Crumlin Garda Station,53.31961,-6.3148662,Garda Síochána,Dublin,,way,274557263
+Crusheen Garda Station,52.938472,-8.8986701,Garda Síochána,Crusheen,,node,279211639
+Crymych Police Station,51.9720877,-4.6476418,,,,node,1485826770
+Cudworth Police Station,53.573669,-1.4202588,,Barnsley,S72 8DG,way,390820369
+Culloden Police Station,57.4878316,-4.1428497,,Inverness,IV2 7TB,way,303687692
+Cullompton Police Station,50.859077,-3.3910282,,,,way,481207242
+Cumbernauld Police Office,55.9504496,-3.9863526,,,,way,503399843
+Cumbria Constabulary,54.1922556,-3.1049682,Cumbria Constabulary,Ulverston,LA12 7TW,node,7504282083
+Cumbria Constabulary,54.4342443,-2.9646204,Cumbria Constabulary,Ambleside,LA22 9AY,way,423081467
+Cumbria Constabulary West Area Headquarters,54.6451845,-3.5417226,Cumbria Constabulary,Workington,CA14 4AP,way,56034933
+Cumbria Police - Carlisle Divisional HQ,54.8837346,-2.9085439,Cumbria Constabulary,Carlisle,CA1 3NQ,way,1359749595
+Cumnock Police Station,55.4522679,-4.2685053,,,,way,211708634
+Cupar Police Station,56.3190808,-3.009382,,,,way,559268714
+Cwmbran Police Station,51.6513278,-3.0217485,Gwent Police,Cwmbran,NP44 3XH,node,7827962972
+Dagenham Police Station,51.5450302,0.1654575,,Dagenham,RM10 7TU,way,122868062
+Dalgety Bay Police Station,56.0365455,-3.3547057,Police Scotland,Dalgety Bay,KY11 9UY,way,443476795
+Darlaston Police Station,52.568193,-2.0335601,,Wednesbury,WS10 8AE,way,261549337
+Darlington Police Station,54.5239626,-1.5498108,Durham Constabulary,Darlington,DL1 5LB,way,254871176
+Darwen Police Station,53.6969997,-2.4671378,Lancashire Constabulary,,,way,690058616
+Daventry Police Station,52.2562406,-1.1616175,,Daventry,NN11 4BS,way,462679263
+Deal Town Police Station,51.2257621,1.4022857,Kent Police,Deal,CT14 6TR,node,8164956889
+Decvonport Police Office,50.3726338,-4.1753639,,,,way,240940189
+Deddington Police Office,51.9810579,-1.3217565,,,,node,1610845268
+Delvin Garda Station,53.6144616,-7.0898885,Garda Síochána,Delvin,,way,345813779
+Denbigh Police Station,53.1876142,-3.4183057,North Wales Police,,,way,355061168
+Denton Police Station,53.4549365,-2.1143591,,,,node,1290032691
+Derby West,52.8919637,-1.5047786,,,,way,549434987
+Derbyshire Constabulary,53.0576446,-1.3970229,Derbyshire Constabulary,,,node,11774455188
+Derbyshire Constabulary HQ,53.0576738,-1.3965102,Derbyshire Constabulary,,,way,196193950
+Dereham Police Station,52.6789904,0.9445763,,,,way,394977835
+Dersingham Police Station,52.8401966,0.5081178,,,,way,391460324
+Devizes Police Station,51.354399,-1.9958304,,Devizes,,way,262020985
+Devon & Cornwall Constabulary,51.2063186,-4.1211692,Devon & Cornwall Constabulary,,,way,1108268107
+Dewsbury Police Station,53.689616,-1.6332787,,,,way,97203313
+Didcot Police Station,51.6055338,-1.2394727,,,,way,929831361
+Digbeth Police Station,52.476413,-1.8904216,West Midlands Police,,,way,72982411
+Dingle Garda Station,52.1392499,-10.2704415,Garda Síochána,Dingle / Daingean Uí Chúis,,way,835131359
+Diss Police Station,52.374287,1.1009082,,Diss,IP22 4BP,way,372571357
+Dodworth Police Station,53.5434446,-1.5260532,,Barnsley,S75 3RN,way,169510458
+Dolla Garda Station,52.7971398,-8.1920656,Garda Síochána,Dolla,,node,372402507
+Donard Garda Station,53.0233063,-6.6161366,Garda Síochána,Donard,,way,316737203
+Doncaster Police HQ,53.5191885,-1.1309029,,Doncaster,DN1 3HX,way,270004025
+Donegal Town Garda Station,54.6523525,-8.110818,Garda Síochána,Donegal Town,,way,1181398710
+Donnington Police Station,52.7189522,-2.4419911,,,,node,1987814703
+Donnybrook Garda Station,53.3216204,-6.2361049,Garda Síochána,,,way,273033996
+Dorchester Police Station,50.7090842,-2.4400024,,,,way,536888919
+Dorset Police,50.7331241,-2.7622356,,,DT6 3TP,way,520702656
+Dorset Police,50.6204761,-2.4831664,Dorset Police,,,way,1024746450
+Dorset Police,50.9450588,-2.5150287,Dorset Police,,,way,1280396801
+Dorset Police,50.6792158,-2.2463565,Dorset Police,,,way,1326265457
+Dorset Police Headquarters,50.6796364,-2.2464947,Dorset Police,,,way,398806229
+Dorset Police NPT Office,50.7435571,-1.7862262,Dorset Police,Christchurch,BH23 2LB,node,5720097378
+Douglas Garda Station,51.875106,-8.4309006,Garda Síochána,Douglas,,way,223408371
+Dowlais Police Station,51.7619757,-3.3564156,,Merthyr Tydfil,CF48 3RL,node,12816156001
+Downham Market Police Station,52.5972633,0.3790678,,Downham Market,PE38 9BQ,way,329321259
+Downpatrick Police Station,54.3260291,-5.6962728,Police Service of Northern Ireland,Downpatrick,BT30 6RB,way,942257954
+Dowra Garda Station,54.1905328,-8.0152229,Garda Síochána,Dowra,,way,614447217
+Driffield Police Station,54.0071443,-0.4341308,Humberside Police,Driffield,YO25 5ND,node,663312025
+Drimoleague Garda Station,51.6591668,-9.2636839,Garda Síochána,Drimoleague,,way,431072122
+Drinagh Garda Station,51.6477552,-9.1545077,Garda Síochána,Drinagh,,node,854675238
+Drogheda Garda Station,53.7151404,-6.3563221,Garda Síochána,Drogheda,,way,1300290288
+Dromod Garda Station,53.8588666,-7.9222657,Garda Síochána,Dromod,,way,151927117
+Dronfield Police Station,53.3006458,-1.4692304,,,,way,409502237
+Drumlish Garda Station,53.8216933,-7.7659091,Garda Síochána,Drumlish,,node,1732496045
+Drylaw Police Station,55.9670307,-3.2478086,,Edinburgh,,node,4347084634
+Dublin Airport Garda Station,53.4297673,-6.2442891,Garda Síochána,,,node,7968829611
+Dublin Castle Garda Station,53.3428316,-6.2656414,Garda Síochána,Dublin,,node,689393736
+Dudley Police Station,52.5118365,-2.0829764,,,,way,672265916
+Dulverton Police Station,51.0404476,-3.5523475,Avon and Somerset Police,,,way,1165945137
+Dumbarton Police Office,55.9474987,-4.5466034,Police Scotland,Dumbarton,G82 3PT,way,329967247
+Dumfries (Loreborn Street) Police Station,55.0702289,-3.6095044,Police Scotland,Dumfries,DG1 1HP,node,482565312
+Dumfries and Galloway Divisional Headquarters,55.0711608,-3.6022279,Police Scotland,Dumfries,DG1 1PZ,way,98140533
+Dunbar Police Station,56.0021083,-2.5190952,Police Scotland,Dunbar,EH42 1DA,way,1358440001
+Dunblane Police Station,56.1865679,-3.9627512,,,,way,433320241
+Dunboyne Garda Station,53.4210906,-6.4771224,Garda Síochána,Dunboyne,,way,256502233
+Duncannon Garda Station,52.2214098,-6.9297864,Garda Síochána,Duncannon,,way,96153152
+Dundalk Garda Station,53.9995033,-6.4097075,Garda Síochána,Dundalk,,way,260260951
+Dundonald Police Station,54.5942935,-5.8128487,Police Service of Northern Ireland,Dundonald,,way,38291485
+"Dundonald, Raynes Park & West Barnes Wards Metropolitan Police Station",51.4092078,-0.2263892,,,,node,6797585573
+Dundrum Garda Station,53.2894694,-6.2425021,Garda Síochána,Dundrum,,way,85389408
+Dunfanaghy Garda Station,55.1829318,-7.9744348,Garda Síochána,Dunfanaghy,,way,303203226
+Dunfermline Police Station,56.0733228,-3.453697,,,,way,429477160
+Dungannon Police Station,54.5084761,-6.7691098,Police Service of Northern Ireland,Dungannon,BT70 1HX,way,549356178
+Dungarvan Garda Station,52.0876892,-7.6244289,Garda Síochána,Dungarvan,,way,164389187
+Dungloe Garda Station,54.9515941,-8.3612434,Garda Síochána,Dungloe,,way,948457424
+Dunlavin Garda Station,53.0586799,-6.7011301,Garda Síochána,Dunlavin,,node,3535949126
+Dunmanway Garda Station,51.7228281,-9.1101627,Garda Síochána,Dunmanway,,node,2987441689
+Dunmore East Garda Station,52.1484015,-6.9928549,Garda Síochána,Dunmore East,,node,759987341
+Dunmore Garda Station,53.6175273,-8.7406377,Garda Síochána,Dunmore,,node,861311197
+Dunmow Police Station,51.8618408,0.3740994,police,Dunmow,CM6 1JA,way,533673247
+Dunmurry Police Station,54.5535074,-5.9997926,Police Service of Northern Ireland,Belfast,,way,472095843
+Dunoon Police office,55.9554615,-4.927665,Police Scotland,Dunoon,,way,700899271
+Duns Police Office,55.7786642,-2.3457542,,,,node,374339762
+Dunshaughlin Garda Station,53.510666,-6.5390422,Garda Síochána,Dunshaughlin,,way,798187285
+Dunstable Police Station,51.8848416,-0.52358,Bedfordshire Police,Dunstable,LU6 1SJ,way,505834929
+Durham City Police Station,54.7743931,-1.5710859,Durham Constabulary,Durham,DH1 3AQ,way,246718637
+Durrow Garda Station,52.8442714,-7.3960733,Garda Síochána,Durrow,,node,567453741
+Dyfed Powys Police,52.1488332,-3.4066453,,,,node,297604240
+Dyfed Powys Police Headquarters,51.8506767,-4.2815549,Dyfed–Powys Police,,,way,118447534
+Dyfed-Powys Police,51.6988173,-4.1218361,Dyfed–Powys Police,,,way,1431855391
+Dún Geagáin Garda Station,51.8342452,-10.2615901,Garda Síochána,Dungeagan,,way,798148986
+Dún Laoghaire Garda Station,53.2899085,-6.1332188,Garda Síochána,Dún Laoghaire,A96 N299,way,129207212
+Ealing Police Station,51.5120728,-0.3100379,,London,W5 5SA,way,91225110
+Earlham Police Station,52.629203,1.2600633,Norfolk Constabulary,Norwich,NR4 7HQ,way,113746954
+Earlsfield Police Station,51.4374591,-0.1870861,,,,way,589471683
+Easingwold Police Station,54.1227819,-1.1983515,North Yorkshire Police,York,YO61 3JX,way,366281859
+Easky Garda Station,54.2866727,-8.9637932,Garda Síochána,,,way,368142497
+East Grinstead Police Station,51.1259287,-0.0047102,,East Grinstead,RH19 3BS,node,5339112489
+East Kilbride Police Station,55.7625469,-4.1765592,Police Scotland,East Kilbride,G74 1AA,way,1289202614
+East Malling Neighbourhood Safety Office,51.2934502,0.4351157,,,,node,680444139
+Easterhouse Police Station,55.8686068,-4.1189829,Greater Glasgow,Glasgow,G34 9LW,way,1290493236
+Eastern Division Police HQ,53.7565336,-2.4503731,Lancashire Constabulary,,,way,551034932
+Eastern Hampshire Police Investigation Centre (Portsmouth),50.8256603,-1.0551408,,,,way,709614915
+Eastfield Police Station,54.240285,-0.4105923,North Yorkshire Police,Scarborough,YO11 3DF,way,123225594
+Eastwood Police Station,53.0173311,-1.3028153,Nottinghamshire Police,Nottingham,NG16 3NP,way,553135602
+Eaton Road Police Station,53.4190773,-2.8946127,Merseyside Police,Liverpool,L12 3HF,way,507330935
+Ebbw Vale Police Station,51.7781463,-3.2075379,Gwent Police,Ebbw Vale,NP23 6GL,node,2072208514
+Ecclesfield Police Station,53.4421915,-1.4582703,,,,node,282343953
+Eccleshill Police Station,53.8263088,-1.7356006,West Yorkshire Police,Bradford,BD10 8SD,way,1549773319
+Eccleston Community Police Station,53.4523822,-2.7789956,Merseyside Police,St Helens,WA10 5AE,way,1198841665
+Edenderry Garda Station,53.3368441,-7.0607722,Garda Síochána,Edenderry,,way,220771193
+Edgbaston Police Station,52.4663302,-1.8991058,,Birmingham,B5 7BP,way,77808378
+Edgeworthstown Garda Station,53.6956043,-7.6059614,Garda Síochána,Edgeworthstown,,node,1607923307
+Edmonton Police Station,51.6223269,-0.0610766,,,,way,56651431
+Eggborough Police Station,53.705877,-1.1529348,North Yorkshire Police,,,way,306244814
+Elgin Police Station,57.6463627,-3.316312,Police Scotland,Elgin,IV30 1JL,way,1219632434
+Elland Road Police Station,53.7753498,-1.5747785,West Yorkshire Police,,,way,456606988
+Ellesmere Police Station,52.9102301,-2.8948159,,,,way,353664470
+Ellesmere Port Police Station,53.2765893,-2.9053539,Cheshire Constabulary,Ellesmere Port,CH65 9ER,way,326713979
+Elm Park Ward,51.5495047,0.2000823,,,,node,3569370440
+Elm Tree Police Station,53.3617893,-1.4298903,,,,way,97413411
+Elmswell,52.2373924,0.9091072,,,,node,4621131616
+Ely Police Station,52.4015677,0.2639308,Cambridgeshire Constabulary,,,node,29043647
+Ely Police Station,51.4763651,-3.2464667,,Cardiff,CF5 5TB,way,96494809
+Emyvale Garda Station,54.3394268,-6.9571027,Garda Síochána,Emyvale,,way,1383824858
+Enfield Garda Station,53.4151898,-6.8337879,Garda Síochána,Enfield,,way,699519146
+Ennis Garda Station,52.8470633,-8.9812185,Garda Síochána,Ennis,,way,220701408
+Enniscorthy Garda Station,52.5006083,-6.5703885,Garda Síochána,Enniscorthy,,way,481279290
+Enniscrone Garda Station,54.2139569,-9.088392,Garda Síochána,Enniscrone,,node,2627589031
+Enniskerry Garda Station,53.191392,-6.1694506,Garda Síochána,Enniskerry,,way,1518353057
+Enniskillen Police Station,54.3489104,-7.6436456,Police Service of Northern Ireland,Enniskillen,,way,116614612
+Ennistymon Garda Station,52.9374522,-9.2883965,Garda Síochána,,,way,481291224
+Epsom Police Station,51.3327635,-0.2647494,,,,node,6338721194
+Epworth Police Station,53.5239322,-0.8216115,Humberside Police,Doncaster,DN9 1BY,way,979607635
+Erdington Police Station,52.5261187,-1.8391277,,,,way,140855367
+Essex Police,51.5318385,0.7966532,Essex Police,,,way,172208977
+Essex Police Dovercourt,51.9314226,1.2596277,Essex,,,way,1554293504
+Essex Police Headquarters,51.7381805,0.4924036,Essex Police,Chelmsford,CM2 6DA,way,93172309
+Etal Lane Police Station,55.0001498,-1.6802001,Northumbria Police,Newcastle upon Tyne,NE5 4AW,way,1263667024
+Euston Street Custody Centre,52.6152754,-1.1332878,Leicestershire Police,,,way,1292790436
+Evesham Police Station,52.0902476,-1.9492934,,,,way,1496065734
+Exeter Police enquiry office,50.7179686,-3.4762957,,Exeter,EX2 7RY,node,9490126766
+Eye Police Station,52.3232645,1.1409463,,,,way,492781087
+Eyrecourt Garda Station,53.1994146,-8.1323837,Garda Síochána,Eyrecourt,,node,10114485350
+Fairwater Police Station,51.4872388,-3.232571,South Wales Police,,,way,1382440560
+Fakenham Police Station,52.8301594,0.8546059,Norfolk Constabulary,Fakenham,NR21 8BB,way,391447442
+Falcarragh Garda Station,55.136981,-8.1020074,Garda Síochána,Falcarragh,,node,2409831936
+Fareham Police Station,50.8514562,-1.1766325,Hampshire Constabulary,,,relation,2877255
+Farranfore Garda Station,52.1714494,-9.5497666,Garda Síochána,Farranfore,V93HE24,way,1463952777
+Faversham police station,51.3155013,0.893848,,,,node,344126232
+Felixstowe Community Fire and Police Station,51.9674571,1.3511634,,,IP11 9JA,way,358416525
+Felixstowe Community Fire and Police Station,51.9674701,1.3508927,,,IP11 9UD,way,688756409
+Feltham Police Station,51.446486,-0.4041253,,,,way,681082197
+Ferbane Garda Station,53.2707875,-7.8276312,Garda Síochána,Ferbane,,way,268783875
+Fermoy Garda Station,52.1385449,-8.2741604,Garda Síochána,,,node,5682975322
+Ferndown Police Station,50.8198163,-1.9014876,Dorset Police,,,way,313172346
+Ferns Garda Station,52.5909901,-6.4977323,Garda Síochána,Ferns,,way,165259074
+Ferrybank Garda Station,52.2674639,-7.1010917,Garda Síochána,,,way,777462092
+Fethard Garda Station,52.4663968,-7.6944051,Garda Síochána,Fethard,,way,402385093
+Fettes Police Station,55.9605377,-3.2255329,Police Scotland,Edinburgh,EH4 1RB,way,61401330
+Fife Divisional Police Headquarters / Glenrothes Police Station,56.1839615,-3.1941084,,Glenrothes,KY6 2RJ,way,69392644
+Filey Police Office,54.2087129,-0.2867993,North Yorkshire Police,Filey,YO14 9DW,node,2452534997
+Finglas Garda Station,53.3894627,-6.3065445,Garda Síochána,Dublin,,way,436335042
+Fishponds Police Station,51.4819142,-2.5245635,,Bristol,BS16 2LG,way,398970931
+Fivemiletown Police Station,54.3793568,-7.3186674,Police Service of Northern Ireland,Fivemiletown,,way,1527318126
+Fleetwood Police Station,53.9273697,-3.0101959,,Fleetwood,FY7 6HJ,node,1666968758
+Folkestone Police Station,51.0785074,1.1681859,,,,way,97574454
+Forest Gate Police Station,51.5465241,0.0306948,Metropolitan Police,London,E7 8BS,way,144357880
+Forfar Police Office,56.6431486,-2.8926438,Police Scotland,Forfar,DD8 1BP,way,1014632641
+Formby Police Station,53.5582156,-3.0567711,,,,node,623719007
+Formby Police Station,53.5581616,-3.0568642,Merseyside Police,,,way,1499121805
+Former RIC Barracks,51.9457796,-9.1691484,Garda Síochána,,,node,12842453107
+Former smallest police station of England,51.5079598,-0.1272706,,,,node,14305712701
+Forres Police Station,57.6132605,-3.6022452,Police Scotland,Forres,IV36 3BN,way,1272208846
+Fort Augustus Police Station,57.1430607,-4.683815,,,,way,1549027985
+Fort William Police Station,56.8410521,-5.0797936,,,,relation,3501937
+Forth Valley Divisional Headquarters,56.0005928,-3.7891869,Police Scotland,Falkirk,FK1 5AP,way,128357421
+Fosse Neighbourhood Police Office,52.6393939,-1.1506413,Leicestershire Police,,,node,4911648752
+Foxford Garda Station,53.983284,-9.108371,Garda Síochána,Foxford,,node,2149774119
+Foynes Garda Station,52.6097689,-9.1035142,Garda Síochána,,,way,821234380
+Framwellgate Moor Police Station,54.8001082,-1.5798536,,Durham,DH1 5HJ,way,511782725
+Fraserburgh Police Station,57.6901831,-2.0138529,Police Scotland,Fraserburgh,AB43 9JQ,way,1272373193
+Freshford Garda Station,52.7324668,-7.3943463,Garda Síochána,Freshford,,node,10557119887
+Frome Police Station,51.2168079,-2.3317516,Avon and Somerset Police,,,node,11925232570
+Fulford Road Police Station,53.9463599,-1.0721209,North Yorkshire Police,York,YO10 4BY,relation,3323804
+Gablecross Police Station,51.5795912,-1.7254745,,Swindon,SN3 4RB,way,176912720
+Gainsborough Police Station,53.4098994,-0.7797601,Lincolnshire Police,Gainsborough,DN21 2SY,way,1455435111
+Gairloch Police Station,57.728166,-5.6909546,,,,node,2874581935
+Galashiels Police Station,55.6185438,-2.8101296,Police Scotland,Galashiels,TD1 1SP,way,1347906498
+Galbally Garda Station,52.4001791,-8.2966512,Garda Síochána,Galbally,,way,794417588
+Garda Headquarters,53.3538956,-6.3000188,Garda Síochána,Dublin,D08 HN3X,way,46434705
+"Garda Immigration Office, Dublin Port",53.3511853,-6.1981988,Garda Síochána,Dublin,,way,562472453
+Garda National Immigration Bureau,53.3471115,-6.2562479,Garda Síochána,Dublin,D02 XK70,way,447320105
+Garda Síochána,53.863124,-7.2087135,Garda Síochána,,,way,481286980
+Garda Síochána,53.8630246,-7.2086739,Garda Síochána,,,way,481286982
+Garda Síochána,51.803964,-8.3045175,Garda Síochána,,,way,1484666701
+Garda Western Regional Headquarters,53.2765279,-9.0095919,Garda Síochána,Galway,H91 F62K,relation,11548491
+Garforth Police Station,53.7896823,-1.3901622,West Yorkshire Police,Leeds,LS25 1LJ,way,732739935
+Garristown Garda Station,53.5670621,-6.3838693,Garda Síochána,Garristown,,way,50007837
+Garstang Police Station,53.8998143,-2.776714,,,PR3 1HB,node,1863556412
+Garston Police Station,53.3549288,-2.8999489,,,,node,25736065
+Gateshead Police Station,54.9588855,-1.6010731,,Gateshead,NE8 1BN,way,441616439
+Gatwick Police Station,51.1611715,-0.1697785,,,RH6 0JE,way,58886554
+Gayfield Square Police Station,55.9585989,-3.1857381,Police Scotland,Edinburgh,EH1 3NW,way,1456782049
+Gendarmerie,50.3397533,1.5664942,Gendarmerie nationale,,,way,239584690
+Gendarmerie - Poste provisoire de Fort-Mahon,50.3395152,1.5569651,Gendarmerie nationale,,,way,239580180
+Gendarmerie de Mark,50.9545648,1.9261896,Gendarmerie nationale,,,way,1041694586
+Gendarmerie nationale,50.7202076,2.1723773,Gendarmerie nationale,,,node,1241259651
+Gendarmerie nationale,50.6324616,1.584585,Gendarmerie nationale,,,node,1280425199
+Gendarmerie nationale,50.6427799,1.7458313,Gendarmerie nationale,Samer,62830,node,1605077549
+Gendarmerie nationale,50.0693148,2.1309599,Gendarmerie nationale,,,node,1863519687
+Gendarmerie nationale,49.7747113,1.993317,Gendarmerie nationale,Poix-de-Picardie,80290,node,4153934654
+Gendarmerie nationale,50.5086208,2.1323544,Gendarmerie nationale,Fruges,62310,node,4792091122
+Gendarmerie nationale,50.5749609,1.5791893,Gendarmerie nationale,,,node,5101446926
+Gendarmerie nationale,50.7243595,1.5907476,Gendarmerie nationale,,,node,6006875501
+Gendarmerie nationale,50.5682601,1.9029651,Gendarmerie nationale,Hucqueliers,62650,node,6034604282
+Gendarmerie nationale,50.3790619,2.0984471,Gendarmerie nationale,,,node,6036303773
+Gendarmerie nationale,50.1314503,2.1728232,Gendarmerie nationale,Bernaville,80370,node,6052545139
+Gendarmerie nationale,49.9613021,1.9522044,Gendarmerie nationale,,,node,6060770621
+Gendarmerie nationale,50.8515301,1.6131853,Gendarmerie nationale,,,node,6100857959
+Gendarmerie nationale,50.4821869,1.6004717,Gendarmerie nationale,,,node,6100881938
+Gendarmerie nationale,50.0472791,1.365636,Gendarmerie nationale,Le Tréport,76470,node,12643921172
+Gendarmerie nationale,50.7108102,2.1254569,Gendarmerie nationale,,,node,14342700677
+Gendarmerie nationale,50.9763305,2.0414451,Gendarmerie nationale,,,way,63434543
+Gendarmerie nationale,50.9094735,1.8110285,Gendarmerie nationale,Fréthun,62185,way,106786827
+Gendarmerie nationale,49.8614835,0.6995911,Gendarmerie nationale,Saint-Valery-en-Caux,76460,way,118284295
+Gendarmerie nationale,49.7533745,0.3889615,Gendarmerie nationale,,,way,135946561
+Gendarmerie nationale,50.1073786,1.8424926,Gendarmerie nationale,,,way,139363981
+Gendarmerie nationale,49.9008055,1.0790159,Gendarmerie nationale,,,way,149137750
+Gendarmerie nationale,49.9214055,1.0752325,Gendarmerie nationale,Dieppe,76200,way,149633115
+Gendarmerie nationale,50.525746,1.629939,Gendarmerie nationale,,,way,156566840
+Gendarmerie nationale,50.451283,1.6162268,Gendarmerie nationale,Merlimont,62155,way,159403112
+Gendarmerie nationale,49.8436765,1.901991,Gendarmerie nationale,,,way,160327451
+Gendarmerie nationale,49.8760885,1.041384,Gendarmerie nationale,,,way,186455464
+Gendarmerie nationale,50.8654447,1.8659128,Gendarmerie nationale,Guînes,62340,way,203849064
+Gendarmerie nationale,49.785357,0.639856,Gendarmerie nationale,Cany-Barville,76450,way,235496458
+Gendarmerie nationale,50.594254,2.097095,Gendarmerie nationale,,,way,240235031
+Gendarmerie nationale,50.397768,1.8829304,Gendarmerie nationale,,,way,244205437
+Gendarmerie nationale,50.4528265,1.7543645,Gendarmerie nationale,Écuires,62170,way,244304200
+Gendarmerie nationale,50.7468505,1.8488315,Gendarmerie nationale,Colembert,62142,way,244807081
+Gendarmerie nationale,50.8221185,1.7057065,Gendarmerie nationale,,,way,245052236
+Gendarmerie nationale,50.2545015,1.8774605,Gendarmerie nationale,,,way,250425937
+Gendarmerie nationale,50.2693115,1.6834495,Gendarmerie nationale,Rue,80120,way,250497450
+Gendarmerie nationale,50.011906,2.0871665,Gendarmerie nationale,,,way,291381805
+Gendarmerie nationale,49.939467,2.1385585,Gendarmerie nationale,,,way,294114783
+Gendarmerie nationale,49.958906,1.7622675,Gendarmerie nationale,,,way,294288410
+Gendarmerie nationale,49.994209,1.8813205,Gendarmerie nationale,,,way,294915410
+Gendarmerie nationale,50.076003,2.0006985,Gendarmerie nationale,,,way,295063429
+Gendarmerie nationale,50.2159595,1.7829205,Gendarmerie nationale,,,way,314288761
+Gendarmerie nationale,49.7178596,0.78352,Gendarmerie nationale,,,way,316192005
+Gendarmerie nationale,49.7338375,1.448618,Gendarmerie nationale,,,way,320621171
+Gendarmerie nationale,49.994146,1.544306,Gendarmerie nationale,,,way,325161798
+Gendarmerie nationale,50.075053,1.5412185,Gendarmerie nationale,,,way,325182880
+Gendarmerie nationale,49.894525,1.2701145,Gendarmerie nationale,,,way,380407933
+Gendarmerie nationale,49.793619,1.107167,Gendarmerie nationale,,,way,385109290
+Gendarmerie nationale,50.6197999,1.6438959,Gendarmerie nationale,Neufchâtel-Hardelot,62152,way,453973806
+Gendarmerie nationale,49.933762,1.6102402,Gendarmerie nationale,,,way,525368012
+Gendarmerie nationale,49.7634725,1.7477409,Gendarmerie nationale,,,way,529219034
+Gendarmerie nationale,49.7893466,1.0080631,Gendarmerie nationale,,,way,529470892
+Gendarmerie nationale,49.7455445,0.5131286,Gendarmerie nationale,,,way,544112545
+Gendarmerie nationale,50.3676266,2.0335294,Gendarmerie nationale,Marconne,62140,way,576451987
+Gendarmerie nationale,49.8095831,0.8459774,Gendarmerie nationale,,,way,618213156
+Gendarmerie nationale,49.7087573,0.2168585,Gendarmerie nationale,Étretat,76790,way,639119187
+Gendarmerie nationale,50.8693422,1.983522,Gendarmerie nationale,Ardres,62610,way,641689211
+Gendarmerie nationale,50.1735428,1.628001,Gendarmerie nationale,Saint-Valery-sur-Somme,80230,way,643145458
+Gendarmerie nationale,49.829582,1.3953178,Gendarmerie nationale,,,way,672539372
+Gendarmerie nationale,49.96811,1.2151952,Gendarmerie nationale,,,way,824115237
+Gendarmerie nationale,50.8767376,2.0859309,Gendarmerie nationale,,,way,1212479657
+Gendarmerie nationale,50.6647588,1.8349364,Gendarmerie nationale,Desvres,62240,way,1469310686
+Giffnock Police Station,55.8059492,-4.2933292,,,,way,1274276721
+Gillingham Police Station,51.0379286,-2.2725073,,,SP8 4QR,way,76936050
+Gipsy Hill police station,51.4197465,-0.0844155,,,,way,202791301
+Glanmire Garda Station,51.9417655,-8.3986603,Garda Síochána,,,node,11290648742
+Glasgow Airport Police,55.8638168,-4.4281748,,,,node,1312930491
+Glasgow North West Police Station,55.9089111,-4.3744226,,,,way,1278220220
+Glassan Garda Station,53.47135,-7.8642084,Garda Síochána,Glassan,,way,849334155
+Glenbeigh Garda Station,52.0571539,-9.9370245,Garda Síochána,Glenbeigh,,node,889338796
+Glencoe Police Station,56.6815922,-5.1045603,,Glencoe,PH49 4HP,way,176192364
+Glengariff Garda Station,51.7505934,-9.5507945,Garda Síochána,Glengarriff,,way,359629124
+Glenmore Garda Station,52.3538635,-7.0279809,Garda Síochána,Glenmore,,way,1362310185
+Glenties Garda Station,54.795493,-8.2808663,Garda Síochána,Glenties,,node,981475330
+Glin Garda Station,52.5695969,-9.2845131,Garda Síochána,,,way,814168505
+Glossop Police Station,53.4446515,-1.9476378,,,,node,233211757
+Gloucester Bearland Police Station,51.8658079,-2.2501281,,,,way,187201266
+Gloucester Constabulary,51.8989397,-2.0782482,,,,node,11897295102
+Gloucester South Police Station,51.8265623,-2.281456,Gloucestershire Constabulary,,GL2 4WD,way,1256920837
+Gloucestershire Constabulary,51.893833,-2.0976164,,,,node,20957701
+Gloucestershire Police,51.9024106,-2.1165819,,,,node,313049306
+Gloucestershire Police,51.8918391,-2.1490545,,,,way,106448412
+Gloucestershire Police,51.6899594,-2.4997264,Nuclear Decomissioning Agency,,,way,548840183
+Gloucestershire Police Headquarters,51.814489,-2.2761464,Gloucester Constabulary,Gloucester,GL2 2AN,way,57884639
+Glynneath Police,51.7458565,-3.6217439,South Wales Police,,,way,1248225512
+GM Police,53.470622,-2.6052326,GM Police,,,way,1595910580
+GMP Divisional HQ Leigh,53.4945424,-2.5104822,Greater Manchester Police,Leigh,WN7 2PS,way,1512192095
+Golden Garda Station,52.4967879,-7.984648,Garda Síochána,,,node,11540409214
+Goole North,53.7045727,-0.8713279,Humberside Police,Goole,,node,463997280
+Gordon Street Police,53.7383551,-0.3664226,Humberside Police,,,node,253951564
+Goresbridge Garda Station,52.6300886,-6.9943952,Garda Síochána,Goresbridge,,node,9278380759
+Gorey Garda Station,52.6751049,-6.297276,Garda Síochána,Gorey,,node,313397690
+Gorleston Police Station,52.5750521,1.7256335,,Great Yarmouth,NR31 7AW,way,182376363
+Gorsaf Heddlu Abergwaun / Gorsaf Heddlu Abergwaun,51.9964031,-4.978711,,,,way,369697620
+Gorseinon Police Station,51.6708599,-4.0416662,,,,node,678575921
+Gort Garda Station,53.0674741,-8.8182348,Garda Síochána,Gort,,way,194702020
+Gorteen Garda Station,53.992896,-8.5156737,Garda Síochána,Gorteen,,way,229816804
+Gorton Police Station,53.4624157,-2.176744,Greater Manchester Police,,,way,163313138
+Gough Police Station,54.3484249,-6.6435047,Police Service of Northern Ireland,Armagh,,way,458056420
+Govan Police Office,55.8490927,-4.31734,,,,way,26923836
+Govan Police Station,55.8490762,-4.3184276,Police Scotland,Glasgow,,way,228047082
+Graiguenamanagh Garda Station,52.5424443,-6.9567929,Garda Síochána,Graiguenamanagh,,way,757044438
+Granard Garda Station,53.7787136,-7.4943901,Garda Síochána,Granard,,way,172598024
+Grange Garda Station,54.3933686,-8.5207141,Garda Síochána,,,way,599937856
+Grangemouth Police Office,56.0188444,-3.7204441,,,FK3 8AF,way,414453607
+Grantham Police Station,52.9011918,-0.6641037,Lincolnshire Police,,,way,297243595
+Grassington Police Station,54.0719931,-1.9995948,North Yorkshire Police,,,way,143382285
+Grays Police Station,51.4790909,0.3225879,Essex Police,Grays,RM17 5BX,way,494927928
+Great Yarmouth Police Station,52.6093179,1.7253194,Norfolk Constabulary,Great Yarmouth,NR30 1PH,way,175656042
+Greater Manchester Police,53.5412114,-2.1165874,Greater Manchester Police,Oldham,OL1 1LR,node,10000507672
+Greater Manchester Police,53.5020819,-2.200735,Greater Manchester Police,,,way,172397486
+Greater Manchester Police,53.5028497,-2.1984164,,,,way,172397491
+Greater Manchester Police Tactical Mounted Unit,53.4380854,-2.2557207,Greater Manchester Police,,,node,11910799351
+Greater Manchester Police Training Unit,53.478934,-2.1762076,Greater Manchester Police,,,node,1131472551
+Greenheys Police Station,53.4612453,-2.2413831,Greater Manchester Police,,,way,1201938503
+Greenock Police Station,55.9469594,-4.7509959,Police Scotland,Greenock,PA15 1HX,way,1432444196
+Greenwich Park Police,51.473051,0.0029555,Metropolitan Police,,,node,10571568905
+Gretna Police Station,54.9967536,-3.0604625,Police Scotland,Gretna,DG16 5DS,node,5584997797
+Greys Mallory Police Patrol Centre,52.257115,-1.5643883,,,,way,127551899
+Greystones Garda Station,53.1479281,-6.0632769,Garda Síochána,Greystones,,way,173057810
+Grimsby Police Station,53.56898,-0.0806835,Humberside Police,Grimsby,DN31 1PE,node,1426029709
+Guardhouse,52.9045159,1.179498,,,,way,1222302650
+Guildford Divisional Headquarters,51.2394025,-0.577186,Surrey Police,,,node,29942450
+Gurranabraher Garda Station,51.9035408,-8.4966706,Garda Síochána,Cork,T23 A720,way,887456897
+Gwent Police,51.6513001,-3.0218819,Gwent Police,Cwmbran,NP44 3XH,way,121111522
+Gwent Police Headquarters,51.6339732,-3.0154376,Gwent Police,Croesyceiliog,NP44 3AW,node,10040371060
+Hacketstown Garda Station,52.8643659,-6.5569528,Garda Síochána,Hacketstown,R93RR04,way,782374004
+Haddington Police Station,55.9550549,-2.7823277,Police Scotland,,,way,56300062
+Hadleigh Police Station,52.0429547,0.9559952,,Ipswich,IP7 5AD,way,894295415
+Hailsham Police Station,50.8618383,0.258369,,Hailsham,BN27 1AB,way,501166765
+Halesowen Police Station,52.4467729,-2.0485546,,,,way,89116823
+Halifax Police Station,53.7263571,-1.8648595,,,,node,950874523
+Haltwhistle Police House,54.971733,-2.4611512,,,,node,350283794
+Hamilton Police,55.7757543,-4.0352925,,Hamilton,ML3 6AS,way,338389192
+Hammersmith Police Station,51.4948235,-0.2244509,Metropolitan Police,,,way,605377426
+Hampshire Constabulary,51.1136082,-1.4909249,Hampshire Constabulary,,,way,434989601
+Hampshire Constabulary,51.2452799,-1.0956034,Hampshire Constabulary,,,way,442496700
+Hampstead Police Station,51.5545024,-0.1714694,,London,NW3 1PA,way,126218996
+Handsworth Police Station,52.5035653,-1.9282335,,Birmingham,B21 9BT,node,292616883
+Handsworth West Police Station,52.5058549,-1.947257,,Birmingham,B21 0LS,node,724124541
+Harborne Police Station,52.4620897,-1.9487653,,,,way,124482858
+Harlesden Police Station,51.5418878,-0.2546171,,,,node,4521782579
+Harleston Police Station,52.40302,1.2960925,,,,way,512311386
+Harlow Police Station,51.7686248,0.0965771,,Harlow,CM20 1HG,way,146459604
+Harpenden Police Station,51.8158409,-0.3540887,Hertfordshire Constabulary,Harpenden,AL5 4GZ,way,519963201
+Harrogate Police Station,53.9784178,-1.5688095,North Yorkshire Police,,,way,119335439
+Harrow Central Police Station,51.5779471,-0.3336633,,,,node,1489585808
+Hartlepool Police Station,54.6862771,-1.2148104,,,,way,34258132
+Hartley Wintney Police Station,51.3037379,-0.9082951,,,,node,2522075202
+Hastings Police Station,50.8588994,0.56605,Sussex Police,Hastings,TN34 1JJ,node,4972226227
+Hatfield Police Station And Magistrates Court,51.7659369,-0.2379511,Hertfordshire Constabulary,Hatfield,AL10 9SJ,way,154000388
+Havant Police Station,50.8563954,-0.9834027,,,,relation,1671047
+Haverfordwest Police Station,51.7975646,-4.9753063,,,,node,696782203
+Hawick Police Station,55.4316972,-2.7827161,,,,way,254470842
+Hayes House,53.3847739,-1.4786781,South Yorkshire Police,,,way,1206491246
+Hayes Police Station,51.5250567,-0.4350209,,,,node,713773542
+Hayling Island Police,50.7915879,-0.9773704,Hampshire Constabulary,Hayling Island,PO11 9EE,node,583251495
+Haywards Heath Police Station,50.9991138,-0.1133581,Sussex Police,Haywards Heath,RH16 4BA,way,135116222
+Hazel Grove Police Station,53.3732159,-2.1086863,,,,way,253161092
+Headquarters,53.1021528,-3.0111714,North Wales Police,,,way,460434926
+Heanor Police Station,53.0135717,-1.3543961,,Heanor,DE75 7GD,way,389589938
+Heathfield Police Station,50.9701789,0.2455857,,Heathfield,TN21 0UP,way,496640397
+Heathrow Police Station,51.4824643,-0.4678896,Metropolitan Police,West Drayton,UB7 0DG,way,114727972
+Heddlu / Police,52.9089096,-3.6017551,North Wales Police,,,node,12921427191
+Hedge End Police Station,50.9115006,-1.3049546,,Southampton,SO30 4AF,way,304836397
+Hedon Policing Team,53.7397586,-0.2036088,,,,node,350227216
+Hemel Police Station,51.7540348,-0.4738598,Hertfordshire Constabulary,,,way,98434356
+Henley Police Station,51.5362945,-0.9045316,,,,node,424228052
+Henry Street Garda Station,52.6616922,-8.6315792,Garda Síochána,Limerick,,way,87989256
+Hereford Police Station,52.0569342,-2.7112961,,,,node,563664371
+Herne Bay Police Station,51.3675686,1.1278766,,Herne Bay,CT6 5QU,way,934823511
+Hertford House,51.5412259,0.0676149,,,,way,415075222
+Hertford Police Station,51.7938851,-0.0788734,,Hertford,SG13 8FL,way,246845241
+Hessle Police Station,53.7271387,-0.4078002,,Hull,HU4 7BA,relation,934682
+Hexham Police Station,54.9705386,-2.1122957,,Hexham,NE46 3DG,way,349521906
+Heywood Police Station,53.5939099,-2.2170053,,Heywood,OL10 4HF,way,785078899
+Highworth police station,51.6337496,-1.7155306,,,,node,2401874263
+Hilltown Police Station,56.4689644,-2.9742862,,Dundee,DD3 7AG,way,1370673571
+Hinckley Police Station,52.5447295,-1.3736436,Leicestershire Police,Hinckley,LE10 1RJ,way,704168243
+Hinckley Road Police Station,52.6321012,-1.1513856,Leicestershire Police,Leicester,LE3 5QP,way,656329516
+Hitchin Police Station,51.9547066,-0.2739688,,,,way,30745276
+Holbeach Police Station,52.8035992,0.0204886,Lincolnshire Police,,,way,1567056354
+Holborn Police Station,51.5207839,-0.1174952,Metropolitan Police,London,WC1N 3NR,way,81411003
+Holloway Police Station,51.5621473,-0.1167251,Metropolitan Police,London,N7 7QY,way,30897318
+Holmfirth Police Station,53.5791114,-1.781925,,,,way,301153923
+Holsworthy Police Station,50.8122083,-4.3530399,Devon and Cornwall Police,Holsworthy,EX22 6DH,way,700173922
+Holt Police Station,52.9005495,1.089515,Norfolk Constabulary,Holt,NR25 6SH,way,1305460663
+Holton-Le-Clay Police Office,53.5059117,-0.0578792,,Grimsby,DN36 5DL,way,115606643
+Holywood Police station,54.6400209,-5.8385172,Police Service of Northern Ireland,Holywood,,way,247459981
+Honiton Police Station,50.7987829,-3.1929027,,Honiton,,way,396989213
+Horley police station,51.1711225,-0.1642158,,,,node,822672958
+Horncastle Police Station,53.2062925,-0.115851,Lincolnshire Police,Horncastle,LN9 6EB,node,774102686
+Hornchurch Police Station,51.5591517,0.2199371,,Hornchurch,RM12 6NA,way,790188359
+Hornsea Police Station,53.9118639,-0.1628677,Humberside Police,,,way,1306017919
+Horsham Police Station,51.0682372,-0.3231842,,,,way,98945846
+Horwich Police Station,53.5815477,-2.5412456,,Bolton,BL6 6JA,way,188762436
+Hospital Garda Station,52.4752754,-8.4324322,Garda Síochána,,,way,840866331
+Houghton Police Station,54.8415643,-1.4751665,,Houghton-le-Spring,DH4 5BH,node,1890674879
+Houghton Regis Police Station,51.9117581,-0.51292,,Dunstable,LU5 5LN,way,75538967
+Hounslow Police Station,51.4690779,-0.3642195,Metropolitan Police,Hounslow,TW3 1LB,way,27522850
+Hoveton Police Station,52.7125584,1.4115771,Norfolk Constabulary,Norwich,NR12 8DG,way,135185633
+Howdenhall Police Station,55.9043999,-3.164961,Police Scotland,,,way,1384155562
+Howth Garda Station,53.3872777,-6.0689284,Garda Síochána,Howth,,way,1037426655
+Hucclecote Police Station,51.8569847,-2.1928066,,,,way,1034892974
+Hucknall Police Station,53.0357875,-1.2047877,Nottinghamshire Police,,,node,1480280468
+Huddersfield Police Station,53.6432638,-1.7853887,,Huddersfield,,node,314445893
+Humberside Police,53.7470015,-0.8575829,,,,node,411811866
+Humberside Police,53.7295689,-0.5617356,Humberside Police,Brough,HU15 1LZ,way,527771590
+Humberside Police HQ,53.7670497,-0.4012743,Humberside Police,,,relation,19797526
+Hunstanton Police Station,52.937992,0.494601,,Hunstanton,PE36 5HR,way,390386704
+Huntingdon Police Station,52.3325061,-0.1888437,Cambridgeshire Constabulary,Huntingdon,PE29 3DQ,way,551544721
+Huyton Police Station,53.4115983,-2.837255,Merseyside Police,Huyton,L36 9XU,way,28108991
+Hyde Park Police Station,53.805484,-1.5493298,West Yorkshire Police,Leeds,LS2 3ED,way,178334015
+Hyde Police Station,53.4556105,-2.0768231,Greater Manchester Police,,,way,309494022
+Hôtel de police,49.9217873,1.0797058,,Dieppe,76200,way,149633127
+Ilford Police Station,51.5601438,0.0801659,,,,node,290597117
+Ilkeston Police Station,52.9795688,-1.3118435,,Ilkeston,DE7 8DY,way,323691775
+Ilkley Police Station,53.9240132,-1.8245537,,,,node,1541252391
+Immingham Police Station,53.6191482,-0.2025659,,,,node,2059723722
+Ingoldmells Police Station,53.1936865,0.3408511,Lincolnshire Police,Skegness,PE25 1PG,way,231011753
+Innishannon Garda Station,51.764437,-8.6554397,Garda Síochána,Innishannon,,node,1881083664
+Inverness BTP,57.479957,-4.2236873,British Transport Police,,,node,13989717896
+Inverness Burnett Road Police Station,57.4838306,-4.223464,Police Scotland,Inverness,IV1 1RL,way,1315342435
+Inverurie Police Station,57.2840822,-2.3963409,,Inverurie,AB51 3QD,way,104387372
+Ipswich Police Station,52.0581071,1.1503412,Suffolk Constabulary,Ipswich,IP1 1HT,node,32617752
+Irishtown Garda Station,53.3382275,-6.2231954,Garda Síochána,,,way,733379164
+"Irlam Police, Fire and Ambulance Station",53.440274,-2.4203459,,,,node,3429794291
+Irvine Police Station,55.6216748,-4.6717714,Police Scotland,Irvine,KA12 8RR,way,380458423
+Islington Police Station,51.5338026,-0.1108283,Metropolitan Police,,,way,30475084
+Ixworth Police Station,52.3014871,0.8353417,,,,way,330755206
+Jaywick Neighbourhood Policing Team,51.7747247,1.1081706,,Jaywick,CO15 2LU,way,308016740
+Jedburgh Police Station,55.4771201,-2.5560107,,Jedburgh,TD8 6AR,node,1287876335
+Johnstone Police Station,55.8353036,-4.5130367,Police Scotland,,,node,13963421855
+Joint Comunication Centre,53.2591051,-3.4777363,North Wales Police,,,way,114541299
+Joint Dorset Fire and Police Building;Poole,50.7221919,-1.9798596,Dorset Police,Poole,,way,330117907
+Joint Emergency Transport Service,52.9872522,-2.1683736,Staffordshire Police,,,way,331661598
+Jubilee House,52.3433265,-1.581396,,,CV8 1QG,way,83998611
+Justice Centre,52.5230066,-1.4624038,,,,way,155852143
+Kanturk Garda Station,52.1758887,-8.9125253,Garda Síochána,Kanturk,,way,367227901
+Kealkill Garda Station,51.7550653,-9.3751855,Garda Síochána,Kealkill,,node,3017485679
+Keel Garda Station,53.9753879,-10.0822578,Garda Síochána,Keel,,way,299893507
+Keighley Police Station,53.8756678,-1.8976888,West Yorkshire Police,,BD21 4AG,way,90916295
+Keith Police Station,57.5418267,-2.9532825,Police Scotland,Keith,AB55 5DJ,way,1272194895
+Kells Garda Station,53.7284578,-6.8811125,Garda Síochána,Kells,,way,301472133
+Kelso Police Office,55.5991659,-2.4305536,,,,way,115665016
+Kenagh Garda Station,53.6219599,-7.8150722,Garda Síochána,Kenagh,,node,1935178501
+Kendal Police Station,54.3324313,-2.7476694,,Kendal,LA9 4RJ,way,156240706
+Kendray Police Station,53.5390512,-1.4599887,,,,way,332573001
+Kenmare Garda Station,51.8784926,-9.5816255,Garda Síochána,Kenmare,V93 WY91,node,473565144
+Kenneth Steele House,51.4493564,-2.5660501,,Bristol,BS2 0TQ,way,268069335
+Kensington Police Station,51.4970783,-0.197719,,London,W8 6EQ,way,828546818
+Kensington Police Station,51.4973641,-0.1979313,,,,relation,11329263
+Kent Police,51.2240595,1.1986483,Kent Police,,,node,769830685
+Kent Police,51.1287934,1.3098236,Kent Police,,,way,55400309
+Kent Police,51.2898377,0.4639891,Kent Police,,,way,55840287
+Kent Police,50.9558593,0.9149151,Kent Police,Lydd,TN29 9LL,way,1387188367
+Kent Police Headquarters,51.2486776,0.5422482,Kent Police,,,way,55385067
+Kentish Town Police Station,51.5497002,-0.1420078,,London,NW5 3AE,way,1306564033
+Kesh Police Station,54.5202352,-7.7194592,Police Service of Northern Ireland,Kesh,,way,206096866
+Kettering Customer Service Centre,52.395704,-0.7259479,,Kettering,NN15 7QX,node,4580900822
+Kevin Street Garda Station,53.3388157,-6.2699729,Garda Síochána,Dublin,D08 PW26,way,350497557
+Keynsham Police Centre,51.4127543,-2.4790722,,,,way,747151197
+Kidderminster Police Station,52.3906329,-2.2651438,,,,way,55787816
+Kilbeggan Garda Station,53.3687805,-7.50014,Garda Síochána,Kilbeggan,,way,224958202
+Kilbrittain Garda Station,51.6735302,-8.6900457,Garda Síochána,Kilbrittain,P72 HE29,way,508915729
+Kilburn Police station,51.5348469,-0.2052757,,,,way,62111345
+Kilcock Garda Station,53.4037537,-6.6725524,Garda Síochána,Kilcock,W23DW22,way,1563332843
+Kilcolgan Garda Station,53.2113162,-8.8697214,Garda Síochána,Kilcolgan,,relation,11613391
+Kilconnell Garda Station,53.3313823,-8.4016076,Garda Síochána,Kilconnell,,way,264223236
+Kilcormac Garda Station,53.1762001,-7.7288143,Garda Síochána,Kilcormac,,way,241874363
+Kilcullen Garda Station,53.1291375,-6.7466089,Garda Síochána,Kilcullen,,node,648067736
+Kildorrery Garda Station,52.2454279,-8.429604,Garda Síochána,Kildorrery,,node,1804069519
+Kilkee Garda Station,52.682383,-9.6447688,Garda Síochána,Kilkee,,node,1801581016
+Kilkeel Police Station,54.0646863,-6.0091724,Police Service of Northern Ireland,Kilkeel,,way,942257956
+Kilkenny Garda Station,52.6525164,-7.2594394,Garda Síochána,Kilkenny,,way,231401119
+Killala Garda Station,54.2141777,-9.2203323,Garda Síochána,Killala,,node,1017034835
+Killaloe Garda Station,52.8066522,-8.4437776,Garda Síochána,Killaloe,,node,388385838
+Killarney Garda Station,52.0624277,-9.5123631,Garda Síochána,Killarney,,way,232570880
+Killashandra Garda Station,54.0115707,-7.526134,Garda Síochána,Killashandra,,way,1248932517
+Killeagh Garda Station,51.9398091,-7.9949269,Garda Síochána,Killeagh,,way,840318388
+Killenaule Garda Station,52.5685326,-7.672821,Garda Síochána,Killenaule,,node,9408091473
+Killimor Garda Station,53.1656271,-8.2943352,Garda Síochána,,,way,1512124692
+Killin Police Station,56.4679603,-4.3173974,,,,way,89971755
+Killorglin Garda Station,52.1064746,-9.7871426,Garda Síochána,Killorglin,V93 K571,way,841985676
+Killucan Garda Station,53.5145657,-7.1395908,Garda Síochána,Killucan,,way,1545871505
+Killybegs Garda Station,54.6365741,-8.4444981,Garda Síochána,Killybegs,,way,837191820
+Kilmacow Garda Station,52.3144465,-7.1746535,Garda Síochána,,,way,1231942995
+Kilmacrenan Garda Station,55.0294903,-7.778484,Garda Síochána,,,way,1058678463
+Kilmacthomas Garda Station,52.2063253,-7.4216083,Garda Síochána,Kilmacthomas,,way,149433499
+Kilmaganny Garda Station,52.460944,-7.3292701,Garda Síochána,Kilmaganny,,way,174303675
+Kilmainham Garda Station,53.3420187,-6.30474,Garda Síochána,Dublin,,way,57404516
+Kilmallock Garda Station,52.3983926,-8.5757397,Garda Síochána,Kilmallock,,way,1424396790
+Kilmarnock Police Station,55.6070844,-4.498664,,Kilmarnock,KA1 1TJ,way,320221914
+Kilmessan Garda Station,53.5586857,-6.6599979,Garda Síochána,Kilmessan,,node,1693862782
+Kilmore Quay Garda Station,52.1786794,-6.5837284,Garda Síochána,,,way,510327959
+Kilnaleck Garda Station,53.8584635,-7.3179342,Garda Síochána,Kilnaleck,,way,158456106
+Kilreekill Garda Station,53.2305593,-8.4526791,Garda Síochána,Kilreekill,,way,1356670477
+Kilronan Garda Station,53.121271,-9.6678278,Garda Síochána,,,node,7913712168
+Kilrush Garda Station,52.6410778,-9.4810964,Garda Síochána,Kilrush,,way,481292802
+King's Lynn Police Station,52.751909,0.4000033,,,,way,219414365
+Kings Heath Police Station,52.4379964,-1.8935253,,Birmingham,B14 7SP,way,85516490
+Kingsbridge Police Station,50.288479,-3.7774703,,Kingsbridge,,node,733812230
+Kingscourt Garda Station,53.9043173,-6.8067231,Garda Síochána,,,way,1180434306
+Kingston Police Station,51.4081627,-0.3068361,,Kingston upon Thames,KT1 1LB,way,126979326
+Kinlough Garda Station,54.445853,-8.2869636,Garda Síochána,Kinlough,,way,1091177819
+Kinnegad Garda Station,53.4559778,-7.1027424,Garda Síochána,Kinnegad,,way,1429159029
+Kinsale Garda Station,51.7063632,-8.5255961,Garda Síochána,Kinsale,P17 N525,way,877893450
+Kinvara Garda Station,53.1404722,-8.9397265,Garda Síochána,Kinvara,,way,768556079
+Kirk Ella Police Station,53.756382,-0.44705,,Hull,HU10 7UE,way,819407771
+Kirkburton Police Station,53.6089944,-1.7017676,West Yorkshire Police,Huddersfield,HD8 0SJ,way,710058148
+Kirkby Police Station,53.4819647,-2.8835619,Merseyside Police,,,way,507331151
+Kirkby Stephen Police Station,54.4748272,-2.3505598,,,,way,1210107414
+Kirkcaldy Police Station,56.1119129,-3.1620143,Police Scotland,Kirkcaldy,KY1 1EU,way,402234225
+Kirkham Police Station,53.7815674,-2.8706005,,,,node,559784936
+Kirkintilloch Police Station,55.9356909,-4.1577208,,,,way,86840754
+Kirkwall Police Station,58.9834331,-2.9640281,,Kirkwall,KW15 1AH,way,114253190
+Kirriemuir Police Station,56.6738756,-3.003985,,,,way,548034715
+Kirton Police Station,52.9280638,-0.0561387,,,,node,765664329
+Kittybrewster Police Station,57.1644371,-2.1139533,Police Scotland,Aberdeen,AB24 3PT,way,1308021956
+Knaresborough Police Station,54.0075418,-1.4677548,North Yorkshire Police,Knaresborough,HG5 8AR,way,541618590
+Knocknagoney Police Station,54.6192987,-5.8568058,Police Service of Northern Ireland,Belfast,,way,5293099
+Knutsford Police Station,53.3028542,-2.3747832,,,,way,1588085054
+Kyle Police Station,57.2835841,-5.7125467,,,,way,318242509
+Ladas Drive Police Station,54.5802789,-5.8944364,Police Service of Northern Ireland,Belfast,,way,848333228
+Lahinch Garda Station,52.9333838,-9.3440148,Garda Síochána,Lehinch,,node,736336969
+Laindon Traffic Police HQ,51.5867083,0.4395309,Essex Police,Basildon,,way,607472962
+Laird Street Community Police Station,53.4013386,-3.0567048,Merseyside Police,,,node,14031073994
+Lampeter Police Station,52.1134275,-4.0824147,,,,way,55213792
+Lanark Police Station,55.6740485,-3.783968,Police Scotland,Lanark,ML11 9HB,way,152400518
+Lancashire Constabulary Headquarters,53.7300072,-2.7568832,,Preston,PR4 5SA,way,81211704
+Lancaster Police Station,54.0465176,-2.7989705,,Lancaster,LA1 1YB,way,23473606
+Lane End Farm,53.1872467,-2.5622975,,,,way,52039277
+Lanesborough Garda Station,53.6710037,-7.9852891,Garda Síochána,Lanesborough,,node,1469505201
+Langholm Police Station,55.1505382,-2.9982855,Police Scotland,Langholm,DG13 0JQ,node,721435368
+Larbert Police Office,56.0332801,-3.835872,Police Scotland,,FK5 4RU,way,484364839
+Larkhall Police Station,55.7384288,-3.974156,,,,node,469764356
+Larkswood & Valley Police,51.6081759,-0.0251885,,,,node,8693867429
+Larne Harbour Police,54.8481363,-5.7984394,Larne Harbour Police,,,node,4343725955
+Larne Police Station,54.8508647,-5.8124376,Police Service of Northern Ireland,,,way,572762268
+Lauder Police Station,55.7173987,-2.743495,,,,way,98298359
+Launceston Police Station,50.6295793,-4.3724071,,Launceston,PL15 7HY,relation,6236527
+Lavender Hill Police Station,51.4646663,-0.1622142,Metropolitan Police,London,SW11 1JX,way,93750137
+Laytown Garda Station,53.6892368,-6.2440498,Garda Síochána,Laytown,,way,301644128
+Leacht Seoirse (Loughgeorge) Garda Station,53.3570163,-8.9312565,Garda Síochána,Claregalway,H91D867,node,14267554659
+Leamington Police Station,52.2886753,-1.5338556,Warwickshire Police,,,relation,9415443
+Ledbury Police Station,52.0364026,-2.4193346,,,,way,424432747
+Leeds Central Police Station,53.8003617,-1.5527326,West Yorkshire Police,,,node,357751903
+Leek Police Station,53.1055347,-2.0186748,,,,way,238916627
+Leicestershire Police,52.4829943,-0.9277316,Leicestershire Police,,,way,57394413
+Leicestershire Police,52.650315,-1.0723497,Leicestershire Police,,,way,190439401
+Leicestershire Police Headquarters,52.5911172,-1.1829855,Leicestershire Police,,,way,495738392
+Leith Police Station,55.9736688,-3.1675716,,,,node,574812517
+Leixlip Garda Station,53.3676119,-6.498349,Garda Síochána,Leixlip,,way,135270116
+Lemybrien Garda Station,52.1693786,-7.5216851,Garda Síochána,,,way,765788511
+Leominster Police Station,52.2163114,-2.7302425,,,,way,359160564
+Lesmahagow Police Station,55.6441707,-3.8872172,Police Scotland,Lanark,ML11 0DT,node,2063875070
+Letchworth Police Station,51.9809708,-0.2307096,,Letchworth Garden City,SG6 4ER,way,91941978
+Letterfrack Garda Station,53.5541986,-9.9476104,Garda Síochána,Letterfrack,,node,1809833419
+Letterkenny Garda Siochana,54.95472,-7.7360505,Garda Síochána,Letterkenny,,way,1175822681
+Lettermore Garda Station,53.2894692,-9.6551002,Garda Síochána,Lettermore,,node,850273513
+Levenmouth Police Station,56.181382,-3.0246882,,,,way,171254356
+Lewisham Police Station,51.4633998,-0.0098697,Metropolitan Police,London,SE13 5JZ,way,244887255
+Leyburn Police Station,54.3108262,-1.8292341,North Yorkshire Police,,,way,986137498
+Leyland Police Station,53.6904538,-2.7002214,Lancashire Constabulary,Leyland,PR25 2EX,way,406744215
+Limavady Police Station,55.0506651,-6.9482649,Police Service of Northern Ireland,Limavady,,way,369940110
+Limehouse Police Station,51.5105317,-0.0260027,Metropolitan Police,London,E14 8EZ,way,194401487
+Limes Farm Police Office,51.608004,0.0850636,,,,node,843653375
+Lincoln North Police Station,53.2533552,-0.5393239,Lincolnshire Police,Lincoln,LN1 3TN,way,991183909
+Lincolnshire Police,53.3832341,-0.3359886,,Market Rasen,LN8 3QE,node,373501320
+Lincolnshire Police,53.1487224,0.3447666,Lincolnshire Police,,,way,147663440
+Lincolnshire Police Headquarters,53.2677973,-0.4984918,,,,way,320427889
+Linlithgow Police Station,55.9763783,-3.600863,Police Scotland,,,node,8186786488
+Lisburn Police Station,54.5089002,-6.0449705,Police Service of Northern Ireland,,BT28 1TJ,way,475294972
+Lisburn Road Police Station,54.5771348,-5.9523227,Police Service of Northern Ireland,Belfast,,way,148489397
+Liscarroll Garda Station,52.2595654,-8.8062337,Garda Síochána,Liscarroll,,way,418974416
+Lisdoonvarna Garda Station,53.0286285,-9.2896334,Garda Síochána,Lisdoonvarna,,way,490993841
+Liskeard Police Station,50.4573099,-4.4643861,,Liskeard,PL14 3DX,way,715152013
+Lislea Drive Police Station,54.5726077,-5.9639213,Police Service of Northern Ireland,Belfast,,way,942257953
+Lismore Garda Station,52.1366613,-7.9354255,Garda Síochána,,,way,844512833
+Lisnasharragh Police Station,54.5784136,-5.884287,Police Service of Northern Ireland,Belfast,,way,163175932
+Lisnaskea Police Station,54.2481298,-7.4416793,Police Service of Northern Ireland,Lisnaskea,BT92 0LT,way,133320463
+Listowel Garda Station,52.4473657,-9.4841112,Garda Síochána,,,way,840549167
+Little Hulton Police Station,53.5294291,-2.4185931,,,,way,900410704
+Littlehampton Police Station,50.8123767,-0.5373294,Sussex Police,Littlehampton,BN17 6AR,way,519390287
+Littleton Garda Station,52.640772,-7.7347716,Garda Síochána,,,way,1240805354
+Lixnaw Garda Station,52.4040734,-9.6165185,Garda Síochána,Lixnaw,,way,855844602
+Llandrindod Wells Police Station,52.2518521,-3.369874,Dyfed–Powys Police,Llandrindod Wells,LD1 5DF,node,301031666
+Llandudno Police Station,53.3204593,-3.8255036,North Wales Police,Llandudno,LL30 1DH,way,608611189
+Llangollen Police Station,52.9702569,-3.1710315,North Wales Police,,,way,102744109
+Llanishen Police Station,51.5295506,-3.1877072,,,,way,1306876038
+Llanrwst Police,53.1394557,-3.8006168,,,,node,14227191834
+Llantwit Major Police Station,51.4092426,-3.4857451,,Llantwit Major,,way,639366806
+Lochcarron Police Station,57.3982466,-5.4987983,,,IV54 8YD,way,315150569
+Lochearnhead Police Station,56.3860593,-4.2819755,,Lochearnhead,FK19 8PT,way,203793170
+Lochee Police Office,56.4743132,-3.0138247,,Dundee,DD2 3DQ,way,769727402
+Lockerbie Police Station,55.1197461,-3.3555518,Police Scotland,Lockerbie,DG11 2DQ,way,1063222145
+Loftus Police Station,54.554477,-0.8930516,,Saltburn-by-the-Sea,TS13 4RJ,node,1585597725
+London Road Police Station,55.849383,-4.2170458,,,,way,37132379
+Long Eaton Section Police Station,52.901061,-1.2716261,,Nottingham,NG10 1NY,way,145472761
+Long Stratton Police Station,52.4830628,1.2334835,Norfolk Constabulary,,,way,652475629
+Longford Garda Station,53.7325192,-7.8012679,Garda Síochána,Longford,,way,177232885
+Longforgan Police Station,56.4588878,-3.1122791,,,,way,136852285
+Longport Police Station,51.0917162,1.1203809,Kent Police,,,way,1091281712
+Longsight Police Station,53.4609464,-2.2089377,,,,way,28005361
+Longton Police Station,52.9884547,-2.13207,,,,relation,5234207
+Longtown Police Station,55.0102983,-2.9703832,Cumbria Constabulary,Longtown,CA6 5NR,way,1001568510
+Longwood Garda Station,53.4545689,-6.926962,Garda Síochána,Longwood,,way,330154358
+Looe Police Station,50.3592008,-4.4561456,,Looe,PL13 1HN,way,268260607
+Lorrha Garda Station,53.0935878,-8.1220338,Garda Síochána,,,way,835550935
+Lossiemouth Police Station,57.7181282,-3.2841412,Police Scotland,Lossiemouth,IV31 6DJ,way,1272191983
+Loughborough Police Station,52.7677648,-1.2048623,,,,way,1337812425
+Loughrea Garda Station,53.1974023,-8.569974,Garda Síochána,Loughrea,,node,1256240529
+Lowestoft Police Station,52.4788876,1.7563471,Suffolk Constabulary,Lowestoft,NR32 1PE,way,211906589
+Lucan Garda Station,53.3559638,-6.4506755,Garda Síochána,Lucan,,way,298145592
+Lurgan Police Station,54.4646306,-6.333506,Police Service of Northern Ireland,Lurgan,BT66 6HD,way,929004519
+Lusk Garda Station,53.5233507,-6.1668917,Garda Síochána,Lusk,,way,1145457436
+Luton Police Station,51.8785224,-0.4213101,Bedfordshire Police,Luton,LU1 1SD,way,71511457
+Lutterworth Police Station,52.457809,-1.198856,,Lutterworth,LE17 4DY,way,153157556
+Lymm Police Station,53.3826472,-2.4773267,,Lymm,WA13 9DP,way,1151083040
+Lyndhurst Police Station,50.8776783,-1.5783115,,,,way,828977052
+Macclesfield Police Station,53.2616813,-2.1247867,Cheshire Constabulary,,,way,251155219
+Machynlleth Police Station,52.5930965,-3.8547746,Dyfed–Powys Police,,,way,835112766
+Macroom Garda Station,51.9062585,-8.9637469,Garda Síochána,Macroom,,node,4433187691
+Macroom Garda Station,51.9069094,-8.9636875,Garda Síochána,Macroom,P12 YD93,way,1244089255
+Madeley Police Station,53.0027933,-2.3400863,,,,node,581949397
+Maesteg Police Station,51.6068714,-3.6569539,,Maesteg,CF34 9HJ,way,1490609055
+Magherafelt Police Station,54.7535886,-6.6054847,Police Service of Northern Ireland,Magherafelt,,way,1181353189
+Magor Police Station,51.5795765,-2.8248532,Gwent Police Severnside Neighbourhood Team,Magor,NP26 3EB,way,926305607
+Mahon Road Police Station,54.4064803,-6.453647,Police Service of Northern Ireland,Portadown,,way,762130074
+Maidstone Police Station,51.2718126,0.5228141,Kent Police,Maidstone,,way,405922847
+Main Guard Room,53.2561958,-4.5344657,,,,way,270248385
+Maindee Police Station,51.5905129,-2.9824153,Gwent Police,Newport,NP19 8XD,node,487082689
+Malahide Garda Station,53.4511744,-6.1519892,Garda Síochána,Malahide,K36 NH50,way,345071984
+Maldon Police Station,51.728859,0.6807977,Essex Police,,,node,11547106021
+Malinsgate Police Station,52.6774551,-2.4525753,,,,relation,964218
+Mallaig,57.0060821,-5.8301889,,,,way,94926995
+Mallow Garda Station,52.1387686,-8.6459912,Garda Síochána,Mallow,,way,190746812
+Maltby Police Station,53.4239348,-1.2300897,,Rotherham,S66 8ER,way,54514171
+Malton Police Station,54.1379504,-0.7903862,North Yorkshire Police,Malton,YO17 7EY,way,218874254
+Malvern Police Station,52.1148819,-2.3247937,West Mercia Police,,,way,92905692
+Manchester Airport Police Station,53.3622136,-2.2699845,Greater Manchester Police,,,way,1237567392
+"Manor Park, East Ham North and Little Ilford Wards",51.5500253,0.0633096,Metropolitan Police Service,,,way,1158011609
+Manorhamilton Garda Station,54.3044082,-8.1785176,Garda Síochána,Manorhamilton,,way,736216831
+Mansfield House,52.6390749,-1.1320906,Leicestershire Police,,,way,1292790437
+Mansfield Police Station,53.1417393,-1.1905123,,,,way,544914306
+March Police Station,52.5474875,0.0864009,Cambridgeshire Constabulary,March,PE15 9RB,way,232142354
+Marfleet & Southcoates Police,53.7586411,-0.2865001,Humberside Police,Hull,HU9 3RN,way,186892470
+Margate Police Station,51.3909731,1.3841484,Kent Police,Margate,CT9 1HL,way,562714764
+Market Deeping Police Station,52.6742513,-0.3104066,Lincolnshire Police,Peterborough,PE6 8PA,way,885491182
+Marlborough Police Touchdown Point,51.4184687,-1.72946,Wiltshire Police,,,way,295802540
+Marlow Neighbourhood Police Team,51.5742969,-0.7774699,,Marlow,SL7 3AB,way,1213270461
+Marston and Northway Neighbourhood Police Office,51.7692493,-1.2234226,Thames Valley Police,Oxford,,node,13042213062
+Maryhill Police Station,55.8894511,-4.2875416,Police Scotland,Glasgow,G20 9TX,way,25420392
+Mastrick Police Station,57.1554936,-2.1616962,,Aberdeen,AB16 6JR,node,8815852310
+Maydown Police Station,55.0279566,-7.2570732,Police Service of Northern Ireland,Londonderry,BT47 6SJ,way,398792786
+Mayfield Garda Station,51.909661,-8.4290095,Garda Síochána,Cork,,way,153233802
+Maynooth Garda Station,53.3808523,-6.5926697,Garda Síochána,Maynooth,,way,881642106
+Mayorstone Park Garda Station,52.6738359,-8.6447762,Garda Síochána,Limerick,,way,128252746
+MDP Wethersfield,51.9729463,0.5073773,,Braintree,CM7 4AZ,way,470152955
+Medway Police Station,51.3968651,0.5469651,Kent Police,,,way,233148321
+Meigle Police Station,56.590153,-3.1648321,,,,way,89961910
+Melbourne Community Policing Team,51.7497162,0.4525885,Essex Police,Chelmsford,CM1 2EN,way,307752420
+Melksham Police Station,51.3536208,-2.1430157,Wiltshire Police,,,way,76654382
+Melrose Police Station,55.5991266,-2.7250499,,,,way,755467052
+Melton Police Station,53.7227371,-0.53899,,North Ferriby,HU14 3BQ,way,445651351
+Mersey Tunnels Police,53.3906961,-3.0152434,Mersey Tunnels Police,,,node,4112851097
+Merseyside Police,53.3899808,-2.8517764,Merseyside Police,,,node,26544104
+Merthyr Tydfil Police Station,51.7396224,-3.3827537,,Merthyr Tydfil,,way,1575785892
+Metropolitan Police,51.5297,-0.3776763,,,,node,2295993540
+Metropolitan Police,51.5795393,-0.124811,Metropolitan Police,London,,node,3662044364
+Metropolitan Police,51.5229274,-0.1712033,,London,,node,6493661730
+Metropolitan Police,51.4648942,-0.2138526,Metropolitan Police,London,SW15 2PD,way,451257600
+Metropolitan Police (Sudbury Ward),51.5590719,-0.3172381,,,,way,229152797
+Metropolitan Police Coldharbour Ward,51.4615275,-0.1129081,Metropolitan Police,,,way,900952254
+Metropolitan Police Forensic Science Laboratory,51.4943747,-0.117609,Metropolitan Police,London,,relation,15804303
+Metropolitan Police Service,51.5285545,0.1047151,Metropolitan Police Service,,,node,13475138021
+Metropolitan Police Service Boat Yard,51.5028052,-0.060038,Metropolitan Police,London,E1W 2NE,way,997904639
+Metropolitan Police Service Marine Unit,51.503133,-0.0585781,Metropolitan Police,London,E1W 2NE,way,208086302
+Metropolitan Police Upminster & Cranham Wards,51.5554021,0.2491248,Metropolitan Police,Upminster,RM14 2AP,way,317007120
+Metropolitan Police ward office,51.5488953,-0.3674718,,,,node,3208749516
+Middlesbrough HQ,54.5802208,-1.2370114,Cleveland Police,,,relation,13772753
+Middleton Police Station,53.5475753,-2.1978432,,,,node,1865698140
+Middleton Police Station,53.5476441,-2.1980236,,Manchester,M24 1AA,way,166743466
+Middlewich Custody Suite,53.190057,-2.4324191,,Middlewich,CW10 0GY,way,326907735
+Middlewich Police Station,53.1915033,-2.4449498,,Middlewich,CW10 9AR,way,328224770
+Midhurst Police Station,50.9850207,-0.7410505,,,,way,747218543
+Midleton Garda Station,51.9167309,-8.1735298,Garda Síochána,Midleton,,way,877355926
+Milford Garda Station,52.3424321,-8.8564992,Garda Síochána,Milford,P56 NN96,way,1502705506
+Mill Street Garda Station,53.2713484,-9.057575,Garda Síochána,Galway,,way,970316238
+Mill Street Station,55.8461902,-4.4170949,,,,node,2505093639
+Millstreet Garda Station,52.0600742,-9.0615294,Garda Síochána,Millstreet,,way,992807570
+Milltown Garda Station,53.6112515,-8.896899,Garda Síochána,Milltown,,way,1389771228
+Milton Keynes Police Station,52.0415875,-0.7664681,Thames Valley Police,,,relation,18417616
+Milton Police Station,52.2442119,0.1486921,Cambridgeshire Police,,,way,1552398551
+Minehead Police Station,51.2008049,-3.4635337,Avon and Somerset Police,Minehead,TA24 5EB,way,662930180
+Minster Police Office,53.9624391,-1.0815244,York Minster Police,York,YO1 7HH,node,4205059843
+Mintlaw Police Station,57.5254768,-2.0010746,Police Scotland,Mintlaw,AB42 5EH,way,1272371486
+Mitchelstown Garda Station,52.2635748,-8.2705461,Garda Síochána,Mitchelstown,,way,316307807
+Moate Garda Station,53.395771,-7.7345425,Garda Síochána,Moate,,way,816214416
+MoD Police,51.6038021,-1.6441453,,,,way,62057859
+MOD Police,52.3684923,0.4854948,MOD Police,Mildenhall,,way,115540674
+MOD Police Garlogie,57.1379441,-2.3847727,Ministry of Defence Police,,AB32 6US,way,297094445
+Mohill Garda Station,53.9207686,-7.8679914,Garda Síochána,Mohill,,way,251266474
+Mold Police Station,53.1683239,-3.1398598,North Wales Police,Mold,CH7 1EF,way,89501596
+Monaghan Garda Station,54.2513688,-6.9672957,Garda Síochána,Monaghan,,way,259805907
+Monasterevin Garda Station,53.1383993,-7.0544978,Garda Síochána,Monasterevin,,way,1269099218
+Monivea Garda Station,53.3739734,-8.7022792,Garda Síochána,Monivea,,way,188242377
+Monk's Wood (Cambs Police Training Centre),52.4020594,-0.2350567,Cambridgeshire Police,,,way,108928520
+Monmouth Police Station,51.8109223,-2.7138943,Gwent Police,Monmouth,NP25 3DG,node,7827996617
+Mooncoin Garda Station,52.294822,-7.2574533,Garda Síochána,,,way,1134992980
+Morecambe Police Station,54.0735116,-2.8577107,,Morecambe,LA4 5PZ,way,772889299
+Morley Police Station,53.7442926,-1.6057306,,Leeds,LS27 9NB,way,286250789
+Moseley Police Station,52.4484608,-1.8868466,,,,way,62237925
+Moss Way Police Station,53.3434443,-1.3630925,,,,relation,1532557
+Mostyn Police Station,53.3066841,-3.2567732,North Wales Police,,,way,290750897
+Motherwell Police Station,55.7841535,-3.9814385,,Motherwell,ML1 1RZ,way,322831466
+Motorway Police Unit,53.764257,-2.6371863,,Preston,PR5 0UJ,way,330401363
+Mottisfont Court,51.0637646,-1.3185195,Hampshire Constabulary,,,way,102224784
+Mountain Ash Police Station,51.6832922,-3.381659,,,,node,1566548409
+Mountbellew Garda Station,53.4709477,-8.5001956,Garda Síochána,Mountbellew,,node,1173104867
+Mountjoy Garda Station,53.3605118,-6.2668268,Garda Síochána,Dublin,,way,135583244
+Mountmellick Garda Station,53.1187876,-7.3351967,Garda Síochána,Mountmellick,,way,393559314
+Mountrath Garda Station,52.9981301,-7.4780942,Garda Síochána,Mountrath,,node,308132482
+Mountshannon Garda Station,52.9320673,-8.428233,Garda Síochána,Mountshannon,,way,40398403
+Moville Garda Station,55.1916472,-7.0285839,Garda Síochána,Moville,,way,231264621
+MPS Acton,51.5087666,-0.2748733,,London,W3 9BH,way,318887955
+Muff Garda Station,55.0685981,-7.2686054,Garda Síochána,,,way,949053958
+Muir of Ord Police Station and Council Service Point,57.5133727,-4.4566781,Northern Constabulary,,,node,391966704
+Mullagh Garda Station,53.8111496,-6.9431812,Garda Síochána,,,way,1152707966
+Mullinahone Garda Station,52.5101524,-7.5055463,Garda Síochána,,,way,782236781
+Mullinavat Garda Station,52.3663712,-7.1721498,Garda Síochána,Mullinavat,,node,1039795859
+Mullingar Garda Station,53.5256555,-7.3458812,Garda Síochána,Mullingar,,way,289235417
+Multi-Agency City Centre Hub,52.9240853,-1.4749909,,Derby,DE1 3AF,node,8937709223
+Mumbles Police Station,51.5757167,-4.0015965,South Wales Police,Swansea,SA3 4BD,way,1084322439
+Murroe Garda Station,52.6498039,-8.3990903,Garda Síochána,Murroe,,way,819186738
+Musgrave Police Station,54.5988071,-5.9232883,Police Service of Northern Ireland,Belfast,,way,396190220
+Musgrave Police station,54.5985669,-5.9233633,Police Service of Northern Ireland,,,way,1433602716
+Musselburgh Police Station,55.9419007,-3.0525347,Police Scotland,,,way,1485381297
+Naas Garda Station,53.2108764,-6.665855,Garda Síochána,Naas,,way,987707170
+Nairn Police Station,57.5853022,-3.871152,,,,node,459667487
+Nantwich Police Station,53.0692572,-2.51919,,,CW5 5NE,way,160124131
+National Crime Agency,51.4901625,-0.120769,,London,SE11 5EF,way,1165080619
+National Police Air Service - Newcastle,55.0344411,-1.6949645,,,,way,157332837
+National Visual Forensics Centre,51.4877866,-0.148687,British Transport Police,London,SW1W 8RP,way,536465371
+Navan Garda Station,53.6546069,-6.6904271,Garda Síochána,,,way,151248886
+Neath Police Station,51.6621573,-3.7997936,,Neath,SA11 3BG,way,1365849962
+Nechells Police Station,52.4946373,-1.8704023,West Midlands Police,,,way,81252056
+Nelson Police Station,53.8356107,-2.21366,,Nelson,,way,771026589
+Nelson Street Police Station,57.1554648,-2.0965923,Police Scotland,Aberdeen,AB24 5EQ,way,1102423240
+Nenagh Garda Station,52.8642046,-8.1997411,Garda Síochána,Nenagh,,way,362131330
+New Parks Police Station,52.6436475,-1.1817121,Leicestershire Police,Leicester,LE3 6RJ,way,199018079
+New Ross Garda Station,52.3877131,-6.9506095,Garda Síochána,,,way,1228019206
+New Scotland Yard,51.5027583,-0.124274,Metropolitan Police Service,London,SW1A 2JL,way,31117060
+Newbridge Garda Station,53.1813625,-6.7953005,Garda Síochána,Newbridge,,way,269405124
+Newbury Police Station,51.4009458,-1.3194834,Thames Valley Police,Newbury,RG14 5QU,way,706128970
+Newcastle City Centre Police Station,54.9661734,-1.6182853,Northumbria Police,Newcastle upon Tyne,NE1 3PH,way,145317106
+Newcastle Police Station,54.2002897,-5.891202,Police Service of Northern Ireland,Newcastle,,way,942257955
+Newcastlewest Garda Office,52.4525151,-9.061654,Garda Síochána,Newcastle West,V42 YX31,way,1302530512
+Newmarket Garda Station,52.2146243,-8.9969153,Garda Síochána,Newmarket,,node,9963872975
+Newmarket-on-Fergus Garda Station,52.7633397,-8.8990317,Garda Síochána,Newmarket-on-Fergus,,node,289107021
+Newport Central Police Station,51.5813676,-2.9927361,,Newport,NP20 2EH,node,7447379249
+Newport Garda Station,53.8899346,-9.5464118,Garda Síochána,Newport,,node,1524872100
+Newport Pagnell Police Station,52.0858445,-0.7275122,Thames Valley Police,,,way,512580810
+Newport Police Station,50.7003473,-1.2902626,,Newport,PO30 1SZ,node,5117760164
+Newquay Police Station,50.4148562,-5.0745395,Devon and Cornwall Police,,,node,1927630856
+Newton Abbot Police Station,50.5277099,-3.6127873,,,,node,1807957405
+Newton-le-Willows Police Station,53.4534668,-2.6436465,,,,node,13891375401
+Newtown Police Station,52.4937489,-1.8992666,,Birmingham,B19 2YT,way,83916566
+Newtownabbey Police Station,54.6690979,-5.9025424,Police Service of Northern Ireland,,,way,588416278
+Newtownards Police Station,54.5912783,-5.6988969,Police Service of Northern Ireland,Newtownards,,way,787558327
+Newtownhamilton Police Station,54.191424,-6.5756024,Police Service of Northern Ireland,Newtownhamilton,,way,810361839
+Newtownmountkennedy Garda Station,53.0969659,-6.1094162,Garda Síochána,Newtownmountkennedy,,way,176804229
+Nigg Police Station,57.1168306,-2.0903912,Police Scotland,Aberdeen,AB12 3JD,way,1271277907
+Nobber Garda Station,53.8209605,-6.7466205,Garda Síochána,Nobber,,way,1124406190
+Norfolk Constabulary,52.7617212,1.1096937,Norfolk Constabulary,,,node,8330726008
+Normanton Police Station,53.698748,-1.3874949,West Yorkshire Police,Normanton,WF6 1FD,node,422085422
+North Division Headquarters,53.2338673,-1.4259799,Derbyshire Constabulary,,,way,415297407
+North Hykeham Police Office,53.1904481,-0.5897753,,,,node,567502989
+North Kent Police Station,51.4354773,0.3383398,,Gravesend,DA11 8BD,way,123809922
+North Lynn Police Station,52.7656234,0.4131137,,,,way,1531013086
+North Norfolk Police Station,52.6679085,1.2890385,,Norwich,NR6 6HL,way,147938074
+North Street Police Station,53.9576955,-1.0854114,North Yorkshire Police,York,YO1 6JD,node,3082420180
+North Swindon Police Point,51.5965416,-1.8058032,,,,node,483797785
+North Wales Police,53.2809096,-3.8309688,North Wales Police,,,way,52468011
+North Wales Police,53.2274776,-4.1279151,North Wales Police,Bangor,LL57 1DT,way,105744096
+North Wales Police,53.2583008,-3.4787035,North Wales Police,,,way,114541284
+North Wales Police,53.2582209,-3.4776399,North Wales Police,,,way,114541288
+North Wales Police,53.2579828,-3.4790801,North Wales Police,,,way,114541292
+North Wales Police,53.251267,-3.4786354,North Wales Police,,,way,132927694
+North Wales Police,52.9286217,-4.1340274,North Wales Police,Porthmadog,LL49 9NU,way,140066994
+North Wales Police,53.2929446,-3.4627332,North Wales Police,,,way,275675508
+North Wales Police,52.98109,-3.3801327,North Wales Police,,,way,1104476185
+North Wales Police,53.0103936,-3.0585247,North Wales Police,,,way,1454034467
+North Wales Police - Wrexham Town,53.0482074,-2.9935164,North Wales Police,,,way,695876230
+North Yorkshire Police,54.338059,-1.4295609,North Yorkshire Police,Northallerton,,way,372162638
+Northallerton Police Station,54.3376516,-1.428468,North Yorkshire Police,Northallerton,DL6 1BF,node,5193736424
+Northampton One Stop Shop,52.2373388,-0.8938676,,Northampton,NN1 1DE,node,4581429486
+Northumbria Police,54.9814177,-1.3987681,Northumbria Police,,,node,8868405832
+Northumbria Police,55.0108357,-1.4427086,Northumbria Police,North Shields,,way,378056038
+Northumbria Police Headquarters,55.0107426,-1.5026029,Northumbria Police,Wallsend,NE28 9NT,way,175007794
+Northwich Police Station,53.2614499,-2.5102486,Cheshire Constabulary,Northwich,CW9 5EP,way,317076353
+Norton Community Police Post,53.0637778,-2.1619539,,,,node,4839066841
+Norwich Police Station,52.6283062,1.2910202,Norfolk Constabulary,Norwich,NR2 1NN,way,119744293
+Notting Hill Police Station,51.5087014,-0.2029356,,London,,way,765498217
+Nottingham Station (British Transport Police),52.9465726,-1.146304,British Transport Police,Nottingham,NG2 3AS,way,165120802
+Nottinghamshire Police,52.9758986,-1.1760862,Nottinghamshire Police,,,way,23055233
+Nottinghamshire Police,52.9761265,-1.1762772,Nottinghamshire Police,Nottingham,NG7 7NG,way,1286209095
+NPAS St Athan,51.4022135,-3.4392096,National Police Air Service,,,way,422232166
+O'Connell Street Garda Station,53.3508504,-6.2602774,Garda Síochána,Dublin,,node,10726110594
+Oakley Police Station,56.0836317,-3.5684463,,,,way,733981156
+Oban Police Station,56.4112438,-5.4737767,Police Scotland,,,node,972090116
+Odiham Police Station,51.253011,-0.9400162,,,,node,1809909273
+Okehampton Police Station,50.7397561,-3.995865,,,,node,332582867
+Old Police House,60.7626668,-0.85946,,,,node,846864684
+Oldcastle Garda Station,53.769325,-7.1619136,Garda Síochána,Oldcastle,,way,303235101
+Ollerton Police Station,53.2017013,-1.0179434,,,,node,898002018
+Omagh Police Station,54.6031871,-7.3090792,Police Service of Northern Ireland,Omagh,,way,1058181930
+Omeath Garda Station,54.0865607,-6.2561883,Garda Síochána,Omeath,,way,1028454689
+Operations Department (North),51.5490034,-2.5706011,Avon & Somerset Constabulary,,,way,309320834
+Oranmore Garda Station,53.2720316,-8.931885,Garda Síochána,Oranmore,,way,80338837
+Orchard Park Police,53.7840373,-0.3883749,,Hull,HU6 8AW,way,83912480
+Ormskirk Police Station,53.5690256,-2.8842921,,,,way,183489536
+Osborne Street Police Station,53.7423738,-0.343203,,Hull,HU1 2NW,way,1196922894
+Ossett Police Station,53.6783921,-1.5815664,West Yorkshire Poilce,Ossett,WF5 8NW,way,676590742
+Oswestry Police Station,52.8552443,-3.0508176,West Mercia Police,,,way,127212778
+Otley Police Station,53.9074449,-1.6948288,,Otley,LS21 3BA,way,36991885
+Oughterard Garda Station,53.427424,-9.3245915,Garda Síochána,Oughterard,,way,374323697
+Oulart Garda Station,52.5033516,-6.391319,Garda Síochána,Oulart,,way,830417202
+Oundle Police Station,52.4854686,-0.4721935,,Peterborough,PE8 4JA,way,142820675
+Overseas Visitors Records Office,51.4995953,-0.0956861,,London,SE1 1JL,node,1944287042
+Oxclose Lane Police Station,52.9967355,-1.1534055,,,,relation,1351421
+Oxgangs Police Station,55.9076375,-3.2280705,Police Scotland,,,way,75399536
+Oxhey Police Station,51.6258643,-0.3892175,,,,node,308506500
+Pallasgreen Garda Station,52.5687656,-8.3381467,Garda Síochána,Pallasgreen,,node,13061405449
+Pallaskenry Garda Station,52.6405456,-8.8666046,Garda Síochána,Pallaskenry,,way,1534763791
+Pangbourne,51.4834534,-1.0815078,,,RG8 7JD,way,170109283
+Pangbourne,51.4833714,-1.0813831,,,RG8 7JB,way,697547903
+Park Gate Police Station,50.8734878,-1.2742183,,,,node,321677620
+Park Police,51.4807695,-0.163449,,,,node,759899458
+Parks Police,51.5014236,-0.2035509,,London,W8 6LU,node,255469607
+Parkside Police Station,52.2032794,0.1303108,Cambridgeshire Constabulary,Cambridge,CB1 1JG,way,47379890
+Partick Police Station,55.8701779,-4.3182044,,,,way,1353161380
+Partington Police Station,53.4178218,-2.4261696,,,,node,946073433
+Partry Garda Station,53.6986708,-9.2795383,Garda Síochána,Partry,,way,178162824
+Passage East Garda Station,52.2391653,-6.9728025,Garda Síochána,Passage East,,node,475099618
+Passage West Garda Station,51.8652021,-8.3317683,Garda Síochána,Passage West,,node,324180255
+Patchway Police Centre,51.5264364,-2.5704746,Avon and Somerset Police,Bristol,BS34 6PY,way,1527500689
+Pateley Bridge Police Station,54.0873918,-1.7592435,North Yorkshire Police,,,way,366318405
+Pear Tree Police Station,52.9050004,-1.4760477,Derbyshire Constabulary,Derby,DE23 8NQ,way,56188643
+Pearse Street Garda Station,53.3457043,-6.2562407,Garda Síochána,Dublin,,way,51245099
+Peckham Police Station,51.4744501,-0.064691,,London,SE15 5SL,way,27562101
+Peebles Police Station,55.657248,-3.1963029,Police Scotland,,,way,772273227
+Peel Police Station,54.2220399,-4.6899747,,Peel,IM5 1HH,way,68245523
+Pelton Police Station,54.8730891,-1.6086527,,Chester-le-Street,DH2 1DE,way,1053041325
+Penarth Police Station,51.4404665,-3.1789387,,Penarth,CF64 1JF,way,1302059717
+Pendle Police Station,53.8396525,-2.2231088,,,,way,1498340614
+Pendleton Police Station,53.4902593,-2.284589,Greater Manchester Police,Salford,M6 5JA,way,209615833
+Penistone Police Station,53.5274602,-1.6321429,South Yorkshire Police,Sheffield,S36 6AJ,way,274782711
+Penketh Police Station,53.3878083,-2.654031,Cheshire Constabulary,Warrington,WA5 2BG,way,61186519
+Penrith Police Station,54.666549,-2.7533117,,Penrith,CA11 7UT,way,118842666
+Penygroes Police Station,53.0518482,-4.2820001,,,,way,475472145
+Pershore Police Station,52.1141561,-2.0787677,,,,way,436265369
+Perth Police Station,56.3993155,-3.4379294,Police Scotland,Perth,PH1 5SF,way,1377646355
+Peterhead Police Station,57.5052362,-1.7833042,Police Scotland,Peterhead,AB42 1QF,node,11815179516
+Peterlee Police Station,54.7557988,-1.3369477,Durham Constabulary,Peterlee,SR8 1QR,node,7892365175
+Pickering Police Station,54.2417478,-0.7759852,North Yorkshire Police,Pickering,YO18 7JJ,way,577688457
+Pickering Road Police Station,53.7391521,-0.4003249,,,,node,253056247
+Pillgwenlly Police Station,51.5801549,-2.9854068,Gwent Police,Newport,NP20 2BL,way,612743971
+Piltown Garda Station,52.3498631,-7.3254239,Garda Síochána,,,way,766770582
+Pinner Police Station,51.5958008,-0.3849823,Metropolitan Police,Pinner,HA5 3LA,node,530772605
+Pitlochry Police Station,56.701627,-3.7281519,Police Scotland,,,way,1550906330
+Pitsea Police Station,51.5667466,0.509947,,,,node,509421624
+Plaistow Police Station,51.5228449,0.0253456,Metropolitan Police,London,E13 8HJ,way,1039055394
+Plumstead Police Station,51.4864982,0.095623,Metropolitan Police,,,way,1087950133
+Pocklington Police Station,53.9317841,-0.7817844,Humberside Police,York,YO42 2DH,node,455306156
+Police & Highland Council Service Point,57.9742627,-3.9742958,,,,way,970735926
+Police aux Frontières Douane Française,51.0958785,1.1236506,,,,way,125479021
+Police Beat Post,51.2856778,-3.0120177,,,,node,2160926416
+Police Centre,51.3797985,-0.5192096,Surrey Police,Chertsey,KT16 9QN,way,138397582
+Police dog training center,53.2864743,-0.5438943,Lincolnshire Police,Lincoln,LN2 2NA,way,351194555
+Police Dog Training School,53.4164663,-1.5047106,South Yorkshire Police,,,node,9529694655
+Police enquiry office,54.0979005,-4.6307635,,,,node,12454152612
+Police Garage,53.2515401,-3.4786154,North Wales Police,,,way,132927692
+Police Headquarters,52.5921227,-1.1853739,,,,node,18668105
+Police Headquarters,51.4916797,-0.1490332,British Transport Police,London,SW1W 9TJ,node,618695462
+Police Headquarters,52.2101701,-0.9012953,Northamptonshire Police,,,node,1214239703
+Police Headquarters,53.2908733,-3.7084092,North Wales Police,Colwyn Bay,LL29 8AW,way,59510664
+Police Headquarters,54.1678577,-4.4740467,,Douglas,IM2 4RG,way,1284115155
+Police HQ,53.2578607,-3.4781419,North Wales Police,,,way,114540524
+Police Information Point,52.3431413,0.5007966,Suffolk Constabulary,,,node,10219726487
+Police Investigation Centre,52.2360486,0.7303772,,Bury St Edmunds,IP33 2RT,way,153076564
+Police Investigation Centre,52.5973562,1.7168235,,,,way,210113579
+Police Investigation Centre,52.7278914,0.3868267,,,,way,493946071
+Police Investigation Centre,52.7279709,0.3875474,"Norfolk, Suffolk and Cambridgeshire",,,way,493946072
+Police Investigation Centre,52.4254081,-0.7284462,,Kettering,NN14 1UE,way,700120587
+Police Motorway Post,51.8878029,-0.2055716,Hertfordshire Constabulary,,,node,598305289
+Police municipala,50.7799946,1.6231468,,,,node,12985973468
+Police Municipale,50.2146408,1.6259833,,,,node,5041749812
+Police Municipale,49.7561937,0.3826711,Commune de Fécamp,Fécamp,76400,node,5501156125
+Police Municipale,49.7077046,0.2052182,Ville d'Étretat,Étretat,76790,node,5809092536
+Police municipale,50.5167467,1.6425102,Commune d'Étaples,Étaples,62630,node,8305870744
+Police municipale,50.9872555,2.1257248,,,,node,9187654717
+Police Municipale,49.8685939,0.7122102,Ville de Saint-Valery-en-Caux,Saint-Valery-en-Caux,76460,node,12294499693
+Police municipale,50.2735233,1.667846,Mairie de Rue,Rue,80120,node,13123901506
+Police Municipale,49.7871181,0.6389306,,,,node,13587426201
+Police municipale,50.7079555,1.5767855,,,,way,95923215
+Police municipale,50.951863,1.8491165,,,,way,104543304
+Police Nationale,50.10583,1.8359553,Police nationale,,,node,3740405372
+Police nationale,50.7384156,1.6175064,Police nationale,Boulogne-sur-Mer,62200,node,5131957381
+Police nationale,50.7074652,1.5839342,Police nationale,,,node,6039386211
+Police nationale,50.4022038,1.5670329,Police nationale,Berck,62600,node,6096003531
+Police nationale,50.7207797,1.6062721,,,,node,10725829305
+Police nationale,50.720962,1.60602,Police nationale,,,way,96089769
+Police nationale,50.957274,1.854892,Police nationale,,,way,104688566
+Police nationale,49.756562,0.380288,Police nationale,,,way,135944330
+Police nationale,50.9864255,2.128525,Police nationale,,,way,178164937
+Police rurale,49.9659753,1.2246644,,,,node,12996109024
+Police Scotland,56.3398666,-2.795854,Police Scotland,St Andrews,,node,2408936528
+Police Scotland,56.1537813,-3.9439936,Police Scotland,Bridge of Allan,,node,5058700925
+Police Scotland,57.1488348,-2.0962922,Police Scotland,Aberdeen,,node,9547972412
+Police Scotland,57.1530651,-2.1481894,Police Scotland,,,node,14049324551
+Police Scotland,55.835599,-5.0546337,Police Scotland,,,way,124190380
+Police Scotland,55.8458372,-4.4176615,Police Scotland,,,way,243069277
+Police Scotland,55.6342772,-4.7838704,Police Scotland,Saltcoats,,way,301364814
+Police Scotland,56.4112009,-5.4737782,Police Scotland,,,way,301660683
+Police Scotland,56.4110664,-5.4740728,Police Scotland,,,way,301660704
+Police Scotland,55.4687236,-4.6316294,Police Scotland,Ayr,KA8 8BH,way,358907298
+Police Scotland,57.3657115,-2.0740963,Police Scotland,Ellon,AB41 9AX,way,376850061
+Police Scotland,57.0616266,-2.1293444,Police Scotland,Portlethen,AB12 4PT,way,486881424
+Police Scotland,55.8861396,-4.073341,Police Scotland,,,way,737917891
+Police Scotland,57.0727585,-2.7810444,Police Scotland,,,way,1090624616
+Police Scotland,56.411411,-5.4729586,Police Scotland,,,way,1092164057
+Police Scotland,55.7558118,-4.6870231,Police Scotland,Kilbirnie,KA25 7AY,way,1173958994
+Police Scotland,55.9555559,-4.9275788,Police Scotland,,,way,1450883692
+Police Scotland Cowdenbeath,56.1087812,-3.3428986,,,,node,1895320966
+Police Scotland Highlands & Islands Divisional Headquarters,57.4708983,-4.1920737,Police Scotland,,,way,1259514342
+Police Scotland Montrose,56.708783,-2.4663527,Police Scotland,,,way,69922140
+Police Scotland Operational Support Division,55.8524,-4.3173804,Police Scotland,,,way,130584515
+Police Scotland The Lothians & Scottish Borders Divisional Headquarters,55.8847566,-3.0755017,Police Scotland,,,way,72419423
+Police Service of Northern Ireland,54.7026763,-5.8484954,Police Service of Northern Ireland,,,way,548770560
+Police Service of Northern Ireland Headquarters,54.588907,-5.858252,Police Service of Northern Ireland,Belfast,,way,942257952
+Police Services,58.9639147,-3.2973408,,,,node,9537642612
+Police Station,58.5265918,-4.2219982,,,,node,6591385140
+Police Station,52.3677132,-2.7127716,,,SY8 1SA,way,278587489
+Police Station,53.2135966,-3.0482259,North Wales Police,,,way,298862138
+Police Station,54.5780562,-2.4885696,,Appleby-in-Westmorland,CA16 6XN,way,339541115
+Police Station,52.1487053,-3.4063327,,,LD2 3AR,way,892374163
+Police Station (Bradford West),53.8077227,-1.778243,,Bradford,BD9 5AF,way,231431995
+Police Training College,50.8679038,-1.3350649,Hampshire Constabulary,Southampton,SO31 4TS,way,358529348
+Pollards Hill Police Station,51.3994688,-0.1305014,,,,way,640373735
+Pontefract & Knottingley Neighbourhood Policing Team,53.7010955,-1.2882887,West Yorkshire Police,Pontefract,WF8 2DQ,node,8020955880
+Pontypool Police Station,51.7016916,-3.0412713,Gwent Police,Pontypool,NP4 6JU,node,7827996634
+Port of Bristol Police Station,51.4895846,-2.7203094,,Bristol,BS20 7XL,way,335394002
+Port of Dover Police,51.1272687,1.3280123,Port of Dover Police,,,way,148440649
+Port of Tilbury Police,51.4634735,0.348718,,,,way,486838378
+Portarlington Garda Station,53.1591469,-7.1877418,Garda Síochána,,,way,860427067
+Porth Police Station,51.6131485,-3.4096515,South Wales Police,Porth,CF39 9RT,way,998038806
+Porthcawl Police Station,51.4793137,-3.7029229,,Porthcawl,CF36 3DT,node,614081583
+Portlaoise Garda Station,53.0316531,-7.3031809,Garda Síochána,Port Laoise,,way,149486673
+Portlaoise Garda Station,53.0316959,-7.3033832,Garda Síochána,Port Laoise,,way,1524983339
+Portlaw Garda Station,52.2862585,-7.3176561,Garda Síochána,,,way,1588442498
+Portmagee Garda Station,51.8850908,-10.361767,Garda Síochána,Portmagee,,way,785975704
+Portree Police Station,57.4127017,-6.194444,,,,node,540457745
+Portroe Garda Station,52.8819184,-8.3536661,Garda Síochána,Portroe,,node,1809705921
+Portrush Police Station,55.1989567,-6.6536262,Police Service of Northern Ireland,Portrush,,way,200934803
+Portsmouth & South sea Station,50.7987123,-1.0905706,British Transport Police,,PO1 1EQ,node,13319354112
+Portsmouth Central,50.795895,-1.0891747,Hampshire Constabulary,,,way,71404787
+Portswood Police Station,50.9255875,-1.3902778,,Southampton,SO17 2GN,way,167071533
+Portumna Garda Station,53.0899819,-8.2204057,Garda Síochána,Portumna,,node,1611216722
+Preesall Police Post,53.9249986,-2.9717051,,Poulton-le-Fylde,FY6 0EJ,node,1133841139
+Prestatyn Police Station,53.3350731,-3.4029375,North Wales Police,Prestatyn,LL19 9LH,node,13278637599
+Prestatyn Police Station,53.3366834,-3.416722,,,,way,374748785
+Presteigne Police Station,52.272565,-3.0050457,,,,node,1108832819
+Preston Police Divisional Headquarters,53.7646132,-2.7026625,Lancashire Constabulary,Preston,PR1 2SA,way,74077734
+Prestonpans Police Station,55.9586415,-2.9846834,Police Scotland,Prestonpans,EH32 9JN,way,1354289383
+Pudsey Police Station,53.8065678,-1.6800664,,Pudsey,LS28 5TA,way,90200396
+Punchestown Garda Station,53.186436,-6.6300825,Garda Síochána,Punchestown,,node,4030315259
+Quicksilver Patrol Base,51.595329,-0.1166835,Metropolitan Police,London,N22 6UH,way,1030692520
+Radford Road Police Station,52.9706984,-1.1750552,,,,relation,6393965
+Radstock Police Station,51.2895781,-2.4561395,Avon and Somerset Police,Radstock,BA3 3SG,way,300073304
+RAF Police,51.2411771,-0.9462763,,,,way,91272722
+RAF Police,51.557005,-0.4163662,RAF Police,,,way,165892462
+RAF Police Dog Section,51.2297894,-0.9376451,,,,way,91272763
+Raglan Police Station,51.7649261,-2.8544835,Gwent Police,Monmouth,NP15 2DR,node,668086704
+Raheny Garda Station,53.3790034,-6.1779439,Garda Síochána,Dublin,,way,341152233
+Rainham Police Station,51.5205323,0.1912685,Metropolitan Police,Rainham,RM13 9YZ,node,1960173841
+Ramsey Police,54.3226173,-4.386406,,,,node,1774059194
+Ramsgate Police Station,51.3324461,1.4197399,,Ramsgate,CT11 9DS,way,958651937
+Rathangan Garda Station,53.2221896,-6.9974991,Garda Síochána,Rathangan,,way,153028550
+Rathcoole Garda Station,53.2816163,-6.4645089,Garda Síochána,Rathcoole,,way,670589633
+Rathcormack Garda Station,52.0760839,-8.2843235,Garda Síochána,Rathcormack,,way,400976324
+Rathdowney Garda Station,52.8566496,-7.5977576,Garda Síochána,Rathdowney,,way,149070889
+Rathfarnham Garda Station,53.2973879,-6.2880734,Garda Síochána,Dublin,,way,970282117
+Rathfriland Police Station,54.2372863,-6.1583644,Police Service of Northern Ireland,Rathfriland,,way,1167319946
+Rathkeale Garda Station,52.5233565,-8.9390651,Garda Síochána,Rathkeale,,node,1143156894
+Rathmines Garda Station,53.3212217,-6.2669036,Garda Síochána,,D06 YW20,way,51734771
+Rathmore Garda Station,52.0844327,-9.2142595,Garda Síochána,Rathmore,,way,1135218387
+Rawmarsh Police Station,53.460495,-1.3408296,,Rotherham,S62 6JW,way,701353666
+Rayleigh Police Station,51.5848259,0.6045122,,,,way,117980004
+Reading Police Station,51.4199754,-0.9736662,Thames Valley Police,,,node,13648575863
+Recess Garda Station,53.4653177,-9.7213842,Garda Síochána,Recess,,way,299864489
+Redcar & Cleveland HQ,54.593513,-1.0848328,,,,node,4034011763
+Reddish Police Station,53.4438464,-2.157148,,,SK5 6XD,way,456093854
+Regional Office for the Dublin Metropolitan Region,53.3427664,-6.2656435,Garda Síochána,Dublin,,node,10936810017
+Reigate Police Station,51.2368241,-0.1873297,Surrey Police,Reigate,,node,26832451
+Renfrew Police Office,55.8800323,-4.383014,Strathclyde Police,Renfrew,PA4 8RP,way,1279730136
+Rhayader Police Station,52.3021822,-3.5064738,Dyfed–Powys Police,,,way,451373207
+Rhyl Police Station,53.3195533,-3.4909709,,,,way,154067522
+Rhymney Police Station,51.7596251,-3.2858018,Gwent Police,Tredegar,NP22 5LP,way,1291160442
+Richmond Police Station,54.4076027,-1.732852,North Yorkshire Police,Richmond,DL10 4ND,way,271672006
+Rickmansworth Police Station,51.639597,-0.4685187,,,,node,212847922
+Riddings Police Station,53.565436,-0.6758738,,,,way,101091890
+Ridgepoint House,52.4993672,-1.8276617,,Birmingham,B8 2RU,way,31977065
+Ringwood Neighbourhood Police Office,50.8438854,-1.787678,Hampshire Constabulary,Ringwood,BH24 1DH,node,11184715720
+Ripley Police Station,53.0552831,-1.3955823,Derbyshire Constabulary,,,way,196193954
+Ripon Police Station,54.1384821,-1.5178307,North Yorkshire Police,Ripon,HG4 1LH,node,6951944749
+Risca Police Station,51.6064587,-3.0995327,Gwent Police,Risca,NP11 6YA,node,7827962971
+Riseley Police Station,52.2513476,-0.4807155,,Riseley,MK44 1DX,way,616186544
+Risley Police Station,53.422147,-2.5285743,Cheshire Police,Warrington,WA3 6AN,way,1086309306
+Riverstown Garda Station,54.1295085,-8.3998339,Garda Síochána,Riverstown,,way,218439856
+Road Policing/Accomodation,55.9559191,-4.927708,Police Scotland,,,way,1157046238
+Roads and Transport Policing Command West Garage (TDV),51.4084774,-0.1865419,Metropolitan Police,London,SW19 3YX,way,1333600101
+Robertstown Garda Station,53.2702025,-6.81638,Garda Síochána,Robertstown,,node,708742984
+Rochfortbridge Garda Station,53.4131462,-7.3018136,Garda Síochána,Rochfortbridge,,way,881583571
+Rogerstone Police Station,51.5854395,-3.0485961,Gwent Police,Newport,NP10 9BY,node,10977959251
+Romford Police Station,51.5820255,0.1862069,,Romford,RM1 3BJ,way,134237109
+Romsey Police Station,50.9886726,-1.4930795,,Romsey,SO51 8BZ,way,240841810
+Ronanstown Garda Station,53.3380698,-6.4063282,Garda Síochána,Ronanstown,,way,937548979
+Roosky Garda Station,53.8330897,-7.9229818,Garda Síochána,Roosky,,way,1179695404
+Roscommon Garda Station,53.629869,-8.1936656,Garda Síochána,Roscommon,,way,813627569
+Roscrea Garda Station,52.9561594,-7.7987845,Garda Síochána,Roscrea,,node,906165016
+Rose Hill Headquarters,53.4155013,-2.9806239,Merseyside Police,Liverpool,,way,876270537
+Ross Cromarty & Skye Command Area Headquarters,57.5957495,-4.4347008,Northern Constabulary,,,node,746892695
+Rosscarbery Garda Station,51.5775815,-9.0314831,Garda Síochána,Rosscarbery,,way,468793911
+Rossendale Police Station,53.6934129,-2.2613161,,,BB4 7JA,way,362364669
+Rosslare Garda Station,52.2696764,-6.3848289,Garda Síochána,Rosslare,,node,1820344877
+Rothes Police Station,57.5274216,-3.2085099,Police Scotland,Rothes,AB38 7BQ,way,1272190775
+Rothwell Police Station,53.7550165,-1.4798471,,Leeds,LS26 0LP,node,5407594206
+Roundstone Garda Station,53.3935844,-9.9211002,Garda Síochána,Roundstone,H91 FY09,way,264056400
+Roundwood Garda Station,53.0631292,-6.224651,Garda Síochána,Roundwood,,way,389424354
+Roxboro Garda Station,52.650757,-8.6150187,Garda Síochána,Limerick,,node,279176716
+Royal Air Force Police,53.2559395,-4.5337186,,,,way,270248386
+"Royal Air Force Police, Brize Norton",51.75318,-1.5898413,,,,way,1327539615
+Royal Navy Police,50.3942091,-4.1799959,Royal Navy Police,,,way,1218119595
+Royal Wootton Bassett Police Station,51.544973,-1.9006578,Wiltshire Police,Swindon,SN4 7JJ,way,1111004498
+Royston Police Station,53.6003349,-1.4570407,,Barnsley,S71 4EU,way,806059082
+Royston Police Station,52.0487813,-0.0212649,,,,way,1463180625
+Rubery Police Station,52.3933634,-2.0180563,,Birmingham,B45 9JA,node,5849998598
+Rugby Police Station,52.3770811,-1.264166,,,,relation,5405958
+Rugeley Police Station,52.7616908,-1.9362516,Staffordshire Police,,WS15 2BQ,way,490662468
+Ruislip Police Station,51.5760382,-0.4274802,Metropolitan Police,Ruislip,HA4 7LE,way,1065379307
+Rumney Police Station,51.5070688,-3.1348043,,,,way,620090270
+Runcorn Police Station,53.3285942,-2.6960288,,,,way,32227025
+Rush Garda Station,53.5226619,-6.0999918,Garda Síochána,Rush,,way,273489119
+Ruskington Community Police Box,53.0478581,-0.3840312,,Ruskington,,node,665652851
+Ruthin Police Station,53.113684,-3.3088396,North Wales Police,Ruthin,LL15 1DS,way,391472498
+Ryde Police Station,50.7272315,-1.1638026,,,,node,1671297664
+Rye Police Station,50.952078,0.7326921,,Rye,,way,244334228
+Ryehill Police Station,56.4561934,-2.9921229,,Dundee,DD2 1AR,way,1330197231
+Saddleworth Police Station,53.5499242,-2.0054775,,Uppermill,OL3 6BD,way,939795610
+Safer Neighbourhoods,51.643233,-0.1621063,,,,node,4603423060
+Saint Mary's Wharf Police Station,52.9278084,-1.4698844,Derbyshire Constabulary,Derby,DE1 3AB,way,30249701
+Salfords Custody,51.2002535,-0.1652985,Surrey Police,Redhill,RH1 5DY,way,386761798
+Saltash Police Station,50.4104838,-4.2221054,,Saltash,PL12 6ER,node,262174166
+Salthill Garda Station,53.2587893,-9.0795012,Garda Síochána,Galway,,way,971415378
+Saltney Police Station,53.1790547,-2.9236059,,Chester,CH4 8SF,way,1100648284
+Sandhurst Community Police Point,51.3447692,-0.7914231,,,,way,65047811
+Santry Garda Station,53.3899131,-6.2507418,Garda Síochána,Dublin,D09X329,way,531608396
+Saracen Police Station,55.8834219,-4.2527193,Police Scotland,Glasgow,G22 5BY,way,81083885
+Saxmundham Police Station,52.214219,1.4819947,Suffolk Constabulary,,,way,1022119230
+Scarborough Police Station,54.2811906,-0.4072855,North Yorkshire Police,Scarborough,YO12 7AD,way,124025432
+Schull Garda Station,51.5287406,-9.5413071,Garda Síochána,Schull,,way,284802391
+Scunthorpe North Police Station,53.5981982,-0.6636459,Humberside Police,Scunthorpe,DN15 8LY,way,979658889
+Scunthorpe Police Station,53.5888144,-0.6499918,,,,node,1737343515
+Seaham Police Station,54.8376437,-1.3491503,,,,node,1957296021
+Seapark Police Station,54.702843,-5.8482479,Police Service of Northern Ireland,Carrickfergus,,way,403187807
+Seaton Police Station,50.7065963,-3.0725176,,,,node,471526596
+Seaton Police Station,57.1703111,-2.0932985,,Aberdeen,AB24 1XE,node,7613536849
+Sedbergh Police Station,54.3235981,-2.5208681,,,,node,469216206
+Sedgefield Police Office,54.654694,-1.4515869,Durham Constabulary,Stockton-on-Tees,TS21 2AZ,way,561215357
+Sedgley Park Centre,53.5211642,-2.2705235,Greater Manchester Police,,,way,548393146
+Selby Police Station,53.7774225,-1.0796926,North Yorkshire Police,Selby,YO8 9FT,node,6546966731
+Selkirk Police Station,55.5502944,-2.8362162,Police Scotland,Selkirk,TD7 4DR,way,1020784425
+Settle Police Station,54.0676133,-2.2765509,North Yorkshire Police,Settle,BD24 9DU,way,338328005
+Seven Sisters Police Station,51.7673442,-3.709494,,,,node,1625946249
+Shaftesbury Police Station,51.006854,-2.193667,,,SP7 8DF,way,207720377
+Shankill Garda Station,53.2334955,-6.1208988,Garda Síochána,Shankill,,way,791068557
+Shanklin Police,50.6322148,-1.1793712,,Shanklin,,node,430641967
+Shannon Garda Station,52.7078516,-8.8773722,Garda Síochána,Shannon,,way,1139079564
+Shard End Police Station,52.49408,-1.7716218,,,,way,128202767
+Sheerness Police Station,51.4403624,0.7588878,Kent Police,Sheerness,ME12 1PA,way,60792276
+Sheldon Police Station,52.47063,-1.784566,,,,way,58704121
+Shepcote Lane Police Station,53.4025832,-1.4095335,South Yorkshire Police,Sheffield,S9 1TX,relation,17808809
+Shepton Mallet Police Station,51.1889234,-2.5496181,Avon and Somerset Police,,,node,8159291311
+Sherburn in Elmet Police Station,53.8000059,-1.2522506,North Yorkshire Police,,,way,366489151
+Sherburn Road Police Station,54.7782399,-1.5534402,,,,way,499655189
+Shercock Garda Station,53.9921841,-6.9009392,Garda Síochána,Shercock,,way,507702357
+Shettleston Police Office,55.8519409,-4.1689879,Police Scotland,Glasgow,G32 7PE,way,80249124
+Shinrone Garda Station,52.9846741,-7.9341144,Garda Síochána,,,way,787930071
+Shipley Police Station,53.8310022,-1.7785478,,,,node,430980768
+Shirebrook Police Station,53.2032674,-1.2086088,,,,node,1265517196
+Shoreham Police Station,50.8335974,-0.2720563,Sussex Police,,,way,1334797551
+Shrewsbury Police Station,52.7163977,-2.7261075,,,,node,256313487
+Shrule Garda Station,53.519858,-9.0875883,Garda Síochána,Shrule,,node,11801744008
+Sidmouth Police Station,50.6868645,-3.2372161,,Sidmouth,EX10 9BA,node,595136860
+Sittingbourne,51.3384858,0.7339617,,,ME10 4NR,way,56228806
+Sixmilebridge Garda Station,52.740066,-8.7778844,Garda Síochána,,,way,698014435
+Skelmersdale Police Station,53.5496934,-2.7755671,Lancashire Constabulary,Skelmersdale,WN8 6NH,way,759233670
+Skelmersdale Police Station,53.5493758,-2.7751398,Lancashire Constabulary,,,way,1208182499
+Skerries Garda Station,53.5795602,-6.1067894,Garda Síochána,Skerries,,node,599393337
+Sketty,51.618903,-3.9879521,,Swansea,SA2 9BT,way,226616168
+Skibbereen Garda Station,51.548585,-9.2641205,Garda Síochána,Skibbereen,,way,692232897
+Skipton Police Station,53.9616927,-2.0110735,North Yorkshire Police,,,relation,18505358
+Slane Garda Station,53.7098158,-6.5474096,Garda Síochána,,,way,670624222
+Sleaford Police Station,52.9994202,-0.3952988,,,,way,165392322
+Sligo Garda Station,54.2692876,-8.4710427,Garda Síochána,Sligo,,way,1531713589
+Slough Police Station,51.5072737,-0.5981091,Thames Valley Police,,,way,1335836587
+Smethwick Police Station,52.493674,-1.967578,,,,way,242513634
+Sneem Garda Station,51.8389372,-9.9038936,Garda Síochána,Sneem,,node,1830721515
+Snig Hill Police Station,53.3851336,-1.4658693,South Yorkshire Police,Sheffield,S3 8LY,way,1213732669
+Snow Hill Police Station,51.5170576,-0.1028074,City Of London Police,,,way,98979970
+Solihull Police Station,52.4122256,-1.7806765,,,B91 3QL,relation,552226
+Somerton Police Station,51.0537302,-2.7247024,,Somerton,TA11 7NN,node,3996188050
+South Bank Police Station.,54.5760638,-1.1722497,,,,node,1736147195
+South Kirkby Police Station,53.5939146,-1.3180027,West Yorkshire Police,,,relation,12411570
+South Moor Police Station,54.8588322,-1.7045988,,Stanley,DH9 7ED,way,1106787677
+South Ockendon Police Station,51.5088238,0.2832202,Essex Police,South Ockendon,RM15 5LJ,relation,6601911
+South Park,53.2173045,-0.538664,,,,node,10614512114
+South Queensferry,55.9906464,-3.3987766,,,,way,580489086
+South Shields Police Station,54.9930542,-1.4373135,,South Shields,NE33 1RR,way,226933123
+South Wales Police,51.4944692,-3.5562758,South Wales Police,,,way,1165406785
+South Wales Police Reynoldston,51.5886014,-4.1970681,South Wales Police,,,node,6806314245
+South Woodham Ferrers Police Station,51.6438075,0.6207437,Essex Police,South Woodham Ferrers,CM3 5XD,way,88196282
+South Yorkshire Police,53.3171077,-1.2828687,,,,node,426617844
+South Yorkshire Police,53.3979249,-1.425838,South Yorkshire Police,,,way,25419881
+South Yorkshire Police,53.429843,-1.3611533,South Yorkshire Police,,,way,153571783
+South Yorkshire Police,53.5373358,-1.1668752,South Yorkshire Police,,,way,1575388472
+South Yorkshire Police Command Centre,53.3960073,-1.3994604,South Yorkshre Police,Sheffield,S9 1XX,way,115888956
+South Yorkshire Police Mexborough,53.4937418,-1.2803707,,,,node,1704171175
+South Yorkshre Police Operations Complex,53.3958285,-1.3979004,South Yorkshre Police,Sheffield,S9 1XX,way,115888969
+Southall Police Station,51.5110849,-0.3720718,,Southall,UB1 3HG,way,85484699
+Southampton Central Police Station,50.9062377,-1.4164167,Hampshire Constabulary,,,way,190710068
+Southend Police Station,51.5443195,0.7102046,,,,way,58326864
+Southmead Police Enquiry Office,51.4988961,-2.594537,,,,node,7076064235
+Southminster Community Police Station,51.6653811,0.8304376,,Southminster,,way,161426206
+Southwark Police Station,51.499324,-0.0959438,,London,SE1 1JL,way,100275529
+Southwell Police Station,53.0803746,-0.9502407,,,,way,828857169
+Southwick Police Station,54.9188017,-1.4056198,,,,way,159181841
+Southwold Police Station,52.3307379,1.6747675,Suffolk Constabulary,Southwold,IP18 6BB,way,499879390
+Spalding Police Station,52.7898389,-0.1475967,,,,node,550389928
+Sparkhill Police Station,52.4505966,-1.8645458,,Birmingham,B11 4EA,way,63942081
+Spiddal Garda Station,53.2454726,-9.3056185,Garda Síochána,An Spidéal,,way,200995260
+Spilsby Police Station,53.1732767,0.0908487,,Spilsby,PE23 5HU,way,322934177
+Spinney Hill Park Police Station,52.6347736,-1.1040201,Leicestershire Police,Leicester,LE5 5GY,way,460837958
+Spitalfields and Bangaltown and Weaversguards,51.5182294,-0.0714098,Metropolitan Police,London,E1 6PU,way,267565295
+St Aldate's Police Station,51.7481721,-1.2557335,Thames Valley Police,Oxford,OX1 1SZ,way,1052426562
+St Andrews Police Station,56.3314626,-2.800298,,St. Andrews,KY16 8JW,way,282326729
+St Ann's Police Station,52.9612207,-1.1384383,,Nottingham,NG3 3HR,way,37042106
+St Austell Police Station,50.3396879,-4.787032,Devon and Cornwall Police,St Austell,,way,1296721398
+St Clears Police Station,51.821379,-4.4934715,,Carmarthen,SA33 4BL,way,935177757
+St Helens,53.4740797,-2.7239757,Merseyside Police,,,node,11008349130
+St Helens Police Station,53.4560918,-2.7371859,Merseyside Police,St Helens,WA10 1TG,way,913576482
+St Ives Police Station,52.3275944,-0.074022,,,,node,247651174
+St Leonard's Police Station and Divisional Headquarters,55.9431625,-3.1790247,,Edinburgh,EH8 9QW,relation,3897592
+St Neots Police Station,52.2308525,-0.2630463,,,,way,434976841
+Stafford Police Station,52.8062625,-2.1137818,,,,way,80458631
+Staffordshire Police Headquarters,52.8154705,-2.0799917,Staffordshire Police,,,way,127104351
+Stainbeck Police Station,53.8278956,-1.5457918,,,,way,609574472
+Stalybridge Police Post,53.4843858,-2.0573488,,,,node,2689551794
+Stanhope Police,51.1314786,0.8526101,,,,node,29042087
+Stanley Police Station,54.8702363,-1.6949805,Durham Constabulary,Stanley,DH9 0BL,way,1105444931
+Stanley Road Police Station,53.4295338,-2.9824318,Merseyside Police,Liverpool,L5 7QQ,way,308966316
+Stansted Airport Police Station,51.8881194,0.2587996,Essex Police,,,node,1904797298
+Stechford Police Station,52.4784423,-1.8069695,,,,way,1304608873
+Steeple Police Station,54.717887,-6.2083348,Police Service of Northern Ireland,,,way,1164445206
+Stepaside Garda Station,53.2534677,-6.2146312,Garda Síochána,Stepaside,,way,479625944
+Stevenage Police Station,51.8996825,-0.2049867,Hertfordshire Constabulary,Stevenage,SG1 1HF,way,23623244
+Steyning Police Station,50.8879231,-0.3303695,,,,way,711700580
+Stockton Heath Police Station,53.3708814,-2.5807754,Cheshire Constabulary,Warrington,WA4 2AF,way,759864062
+Stockton Police station,54.5660384,-1.3104042,,Stockton-on-Tees,TS18 1TZ,way,99274808
+Stoke Newington Police Station,51.5578425,-0.0751047,,London,N16 8DS,way,1005028779
+Stokesley Police Station,54.4696649,-1.1933833,North Yorkshire Police,,,way,157277500
+Stonyford Garda Station,52.5363859,-7.2285049,Garda Síochána,Stonyford,,node,12811667626
+Store Street Garda Station,53.3505636,-6.2522002,Garda Síochána,Dublin,,way,610558798
+Stornoway Police Station,58.2102661,-6.3873201,Police Scotland,Stornoway,HS1 2JD,way,1315962406
+Stow-on-the-Wold Police Station,51.9313207,-1.7237753,,,,way,118726232
+Stowmarket Police Station,52.1925257,0.9899296,Suffolk Constabulary,Stowmarket,IP14 1NJ,way,1207271732
+Strabane Police Station,54.8259194,-7.4598825,Police Service of Northern Ireland,,,way,261719183
+Stradbally Garda Station,53.0176013,-7.1514837,Garda Síochána,Stradbally,,way,1511785248
+Strand Road Police Station,55.0021404,-7.3233892,Police Service of Northern Ireland,Derry,BT48 7AA,way,939447217
+Strandtown Police Station,54.5991134,-5.8818754,Police Service of Northern Ireland,Belfast,,way,362861232
+Stranraer Police Station,54.9052249,-5.0220414,Police Scotland,,,way,166967671
+Stranraer Police Station,54.9052642,-5.0222223,,Stranraer,DG9 8EG,way,947462471
+Stratford Police Station,51.539098,0.0038806,,London,E15 4SG,way,144350979
+Stratford-upon-Avon Police Station,52.1914371,-1.7117956,,,,way,154997395
+Strathclyde Police,55.7719364,-3.917409,,Wishaw,ML2 8AG,way,302747715
+Street Police Station,51.1231036,-2.7478655,Avon and Somerset Police,Street,BA16 0LG,way,1351609257
+"Stretford, Greater Manchester Police",53.4578848,-2.2896121,,,,way,952761939
+Strokestown Garda Station,53.7808443,-8.1034677,Garda Síochána,Strokestown,,way,1194373863
+Strontian Police Station,56.6945729,-5.5703852,Police Scotland,Acharacle,PH36 4HZ,way,495706288
+Stroud Police Station,51.7455132,-2.2142306,,,GL5 1QQ,way,232800891
+Stáisiún Gardaí an Rinn,52.0483566,-7.5930825,Garda Síochána,An Rinn,,way,45859499
+Sudbury Police Station,52.042716,0.7340479,Suffolk Police,,CO10 1AJ,way,684514565
+Suffolk Constabulary,52.3474894,1.5045997,Suffolk Constabulary,,,way,107301044
+Summerfield Police Station,52.4862505,-1.9376975,,,,way,107303970
+Summerfield Police Station,52.4861558,-1.9366485,,,,way,338486930
+Summerhill Garda Station,53.4819672,-6.7333668,Garda Síochána,Summerhill,,way,362659876
+Sundrive Garda Station,53.3302598,-6.2988338,Garda Síochána,Dublin,,way,274701984
+Surrey Police Headquarters (Mount Browne),51.2213117,-0.5864824,Surrey Police,,,way,409586002
+Surrey Police Station,51.3160326,-0.5588066,Surrey Police,Woking,GU22 7SY,way,188921850
+Sussex Police,50.7685653,0.279268,Sussex Police,Eastbourne,BN21 4TL,node,392372959
+Sussex Police,50.8555356,0.5801391,Sussex Police,,,node,12320520266
+Sussex Police,50.8520659,-0.5513559,Sussex Police,,,way,515431224
+Sussex Police,50.8130561,-0.3693977,Sussex Police,Worthing,BN11 1LY,way,1088541259
+Sussex Police Headquarters,50.8833354,0.0117123,Sussex Police,Lewes,BN7 2DZ,way,256098974
+Sussex Police HQ,50.8827096,0.0137257,Sussex Police,Lewes,BN7 2JQ,way,256098978
+Sutton Coldfield Police Station,52.5677496,-1.8238261,West Midlands Police,,,way,1530319654
+Sutton Community Police Station,53.4359213,-2.7089964,Merseyside Police,,,way,1557661839
+Sutton Police Station,51.3611567,-0.1904805,Metropolitan Police,,,way,24771676
+Sutton Police Station,51.3612245,-0.1910007,,,,way,97601971
+Swadlincote Police Station,52.774774,-1.5602452,,Swadlincote,DE11 0AE,way,549638037
+Swaffham Police Station,52.6565528,0.6850295,,,,way,949949296
+Swanage Enquiry Office,50.6083326,-1.9593373,,,,node,12199408820
+Swanley Police Station,51.3979747,0.1709412,,,,way,103364376
+Swanlinbar Garda Station,54.1960294,-7.7038214,Garda Síochána,Swanlinbar,,way,481289643
+Swansea Central Police Station,51.6223992,-3.9461551,South Wales Police,Swansea,SA1 5DF,way,1233443971
+Swinford Garda Station,53.9406676,-8.9521988,Garda Síochána,Swinford,F12 VR92,way,1263238940
+Swinton Police Station,53.5133365,-2.3426059,,,,way,1230642407
+Swords Garda Station,53.45604,-6.2210966,Garda Síochána,Swords,,way,49625592
+Tadcaster Police Station,53.8825181,-1.2713447,North Yorkshire Police,Tadcaster,LS24 9JR,way,390796288
+Tadley Neighbourhood Police Office,51.3544767,-1.1416623,Hampshire Constabulary,,RG26 3HZ,way,411811494
+Taghmon Garda Station,52.3220423,-6.6517046,Garda Síochána,Taghmon,,way,998840314
+Talbot Green Police Station,51.5369502,-3.3836845,South Wales Police,Pontyclun,CF72 8AJ,way,178878321
+Tallaght Garda Station,53.2868044,-6.367721,Garda Síochána,Tallaght,,way,430703976
+Tallow Garda Station,52.0938027,-8.0074544,Garda Síochána,Tallow,,way,482004374
+Tarbert Garda Station,52.5728097,-9.3757637,Garda Síochána,,,way,840549173
+Taunton Police Station,51.0210058,-3.1064348,Avon and Somerset Police,Taunton,TA1 1HE,node,6132454684
+Taverham Police Station,52.6823238,1.2073741,,,,way,283175744
+Tavistock Police Station,50.5462986,-4.1455423,,,,node,3450397130
+Tayside Police,56.5601223,-2.585014,,,,way,352329644
+Tayside Police HQ,56.4627785,-2.9781194,,,,relation,400816
+Teernakill Garda Station,53.5107803,-9.5649795,Garda Síochána,Teernakill,,node,2097999523
+Templederry Garda Station,52.7741583,-8.0748473,Garda Síochána,,,node,11592728951
+Templemore Garda Station,52.7966358,-7.8350304,Garda Síochána,Templemore,,node,2549629190
+Templetuohy Garda Station,52.790311,-7.7200771,Garda Síochána,,,way,894278331
+Tenby Police Station,51.6722953,-4.7030985,,,,way,1318529867
+Tennent Street Police Station,54.6078641,-5.9555634,Police Service of Northern Ireland,Belfast,,way,468718435
+Terenure Garda Station,53.3097475,-6.2879877,Garda Síochána,Dublin,,relation,7248931
+Termonbarry Garda Station,53.7422236,-7.9193514,Garda Síochána,Termonbarry,,node,1659366007
+Terrington Saint John Police Station,52.7067312,0.2737818,,,,way,394206916
+Tewkesbury Police Station,51.9870507,-2.1648193,Gloucestershire Constabulary,,,node,1933793693
+Thames Valley Polic,51.7603725,-1.5952694,,Carterton,OX18 3AG,way,625746565
+Thames Valley Police,51.7267293,-0.8326006,Thames Valley Police,,,node,506669513
+Thames Valley Police,51.7067306,-0.6135272,Thames Valley Police,,,node,10154005971
+Thames Valley Police,51.4588049,-1.0387633,Thames Valley Police,Reading,,way,70461883
+Thames Valley Police,51.6048799,-1.4435652,Thames Valley Police,,,way,92478791
+Thames Valley Police,51.5246875,-0.7142434,Thames Valley Police,,,way,1348624915
+Thames Valley Police (Finchampstead Base),51.3792084,-0.8616035,,,,node,702594795
+Thames Valley Police Headquarters North,51.8313981,-1.3084505,Thames Valley Police,,,way,217703286
+Thames Valley Police Headquarters South,51.8134551,-1.2781912,Thames Valley Police,,OX5 2NX,way,163440656
+Thames Valley Police Taplow,51.5224753,-0.6795537,Thames Valley Police,,,way,559856265
+Thames Valley Police Traffic Base and Vehicle Workshops,51.9100265,-1.1732669,Thames Valley Police,Bicester,,way,87532095
+The Bridewell Police Station,51.4575882,-2.5935004,,Bristol,BS1 2AA,way,123978456
+"The Garda Complex, Santry",53.3899357,-6.2513748,Garda Síochána,Dublin,D09X329,way,27202387
+The Old Police House,51.1346866,-0.1232879,,,,node,787116635
+The Old Police House,51.5081119,-0.1655843,,,,relation,2513347
+The Old Police Station,52.7457831,-1.4722699,,,,node,716938914
+The Pyramids,53.3888301,-3.0263345,,,,node,1126202837
+Thetford Police Station,52.4164136,0.750499,Norfolk Constabulary,Thetford,IP24 2HU,way,96682608
+Thirsk Police Station,54.2326498,-1.3438209,North Yorkshire Police,Thirsk,YO7 1HD,node,838450708
+Thomastown Garda Station,52.5289755,-7.1399948,Garda Síochána,Thomastown,,way,593142814
+Thornaby Police Station,54.540195,-1.3009661,,,,node,703149758
+Thorpe Wood Police Station,52.5702942,-0.2956656,,,,node,3371705666
+Thurles Garda Station,52.6757882,-7.811656,Garda Síochána,Thurles,,way,775581029
+Thurso Police Station,58.5960503,-3.523794,,,,way,61349170
+Tidworth Police Station,51.2389498,-1.6631789,Wiltshire Police,Tidworth,SP9 7QQ,node,13647033206
+Tidworth Police Station,51.2387666,-1.6633042,Wiltshire Police,Tidworth,SP9 7QQ,way,1488892886
+Tillydrone Police Office,57.1704958,-2.1118577,Police Scotland,Aberdeen,AB24 2TG,way,285595836
+Timoleague Garda Station,51.6426753,-8.7662599,Garda Síochána,Timoleague,,way,690708573
+Tinahely Garda Station,52.7970844,-6.46738,Garda Síochána,,,node,5777609255
+Tipperary Town Garda Station,52.4759509,-8.1629213,Garda Síochána,Tipperary,E34Y402,way,579969180
+Tipton Police Station,52.5292216,-2.0515706,West Midlands Police,,,way,1306029200
+Tipton Police Station,52.5292422,-2.0516423,,,,way,1306029211
+Tiverton Police Station,50.9038199,-3.4830899,,,,way,161706896
+Tobercurry Garda Station,54.0515807,-8.7342445,Garda Síochána,Tobercurry,,way,179754118
+Todmorden Police Station,53.7168708,-2.0982459,,Todmorden,OL14 5EY,way,102874992
+Togher Garda Station,51.8763522,-8.4860704,Garda Síochána,Cork,,way,761402876
+Tonbridge Police Station,51.1897405,0.2703303,Kent Police,Tonbridge,,way,380585029
+Toomyvara Garda Station,52.8500345,-8.0358292,Garda Síochána,Toomyvara,,node,321896957
+Torpoint Police Station,50.3748095,-4.1943178,,,,way,905052336
+Torquay Police Station,50.4703943,-3.5404836,,Torquay,TQ2 5AH,way,196684287
+Totnes Police Station,50.4355418,-3.6927931,,,,way,136378301
+Tottenham Police Station,51.5908309,-0.0696347,Metropolitan Police,,,way,138165983
+Totton Police Station,50.9199991,-1.4881912,,,,way,23134479
+Trafalgar House - Bradford (South) HQ,53.7881848,-1.7509691,West Yorkshire Police,,,way,201227470
+Tralee Garda Station,52.2693911,-9.708821,Garda Síochána,Tralee,,way,230894317
+Tramore Garda Station,52.1614892,-7.1534455,Garda Síochána,Tramore,,way,48663488
+Tranent Police Station,55.9432714,-2.9501425,,,,node,2544418353
+Transport Police,51.5178898,-0.081174,Transport Police,,,node,1390303288
+Tredegar Police Station,51.771785,-3.2441053,Gwent Police,Tredegar,NP22 3YD,way,1359965008
+Treharris Police Station,51.6636646,-3.3047622,,Treharris,CF46 5ER,way,544353237
+Trim Garda Station,53.5530734,-6.7892389,Garda Síochána,Trim,,way,1331226972
+Trowbridge Police Station,51.32077,-2.2028075,,,,node,1118714921
+Truro Police Station,50.2659941,-5.0556262,,,,way,656023418
+Tuam Garda Station,53.515456,-8.8562498,Garda Síochána,Tuam,,way,1076988725
+Tuebrook Police Station,53.4234173,-2.9359496,,,,way,564108751
+Tullamore Garda Station,53.2760563,-7.494911,Garda Síochána,Tullamore,,way,172047253
+Tullow Garda Station,52.803815,-6.733411,Garda Síochána,,,way,687572426
+Tulsk Garda Station,53.7774939,-8.2517642,Garda Síochána,Strokestown,,node,3559568504
+Tunbridge Wells Police Station,51.1324453,0.2649251,,,,way,138477827
+Turnpike Parade Safer Neighbourhood Team Base,51.5897657,-0.1024403,,,,node,4360622780
+Twickenham Police Station,51.4479308,-0.3293772,Metropolitan Police,Twickenham,TW1 3SY,way,311753729
+Uckfield Police Station,50.9669809,0.0961335,,Uckfield,TN22 5DL,way,449581736
+Uddingston Police Station,55.8170806,-4.082064,,,,way,1290903137
+Ullapool Police Station,57.8964581,-5.1590831,,,,way,1453171114
+University Police Station,54.7744645,-1.5752877,,,,way,574792494
+Upton Police Station,53.3800435,-3.0989601,Merseyside Police,,,node,2245135439
+Urlingford Garda Station,52.7221054,-7.5801001,Garda Síochána,Urlingford,,way,302041499
+Urmston Police Station,53.4505641,-2.3541579,,,,node,666481395
+Usk Police Station,51.7016714,-2.9062885,Gwent Police,Usk,NP15 1AT,node,7835976666
+Uttoxeter Police Station,52.8969932,-1.8657413,Staffordshire Police,,,way,414465096
+Uxbridge Police Station,51.5491359,-0.480806,,,,way,841888722
+Vale House,54.2319762,-1.3287172,North Yorkshire Police,Thirsk,YO7 3BX,way,157269793
+Virginia Garda Station,53.8344404,-7.0819805,Garda Síochána,Virginia,A82 X086,way,1083281218
+Waddesdon Police Station,51.8457683,-0.9216519,,,,node,781499045
+Wainfleet Police Station,53.1084479,0.2348948,,,,node,2324458873
+Wallasey Police Station,53.4222055,-3.0406056,Merseyside Police,,,node,2441813957
+Walter Scott House,53.3442246,-6.2960418,Garda Síochána,Dublin,,way,232325731
+Walton Lane Police Station,53.4421533,-2.9606459,Merseyside Police,Liverpool,L4 5XF,way,172504423
+Walton Lane Police Station,53.4422036,-2.9606964,Merseyside Police,,,way,1350870576
+Walworth Police Station,51.4893643,-0.0975503,,London,SE17 3BB,way,69216982
+Wareham Police Station,50.6842895,-2.1155323,Dorset Police,Wareham,BH20 4PW,way,332913535
+Warrington Police Station,53.3861537,-2.6010266,Cheshire Constabulary,Warrington,WA1 1LL,way,786293271
+Warsop Town Hall,53.2062478,-1.1531966,,Mansfield,NG20 0AL,node,2788775634
+Warwickshire Police,52.2764317,-1.5658865,Warwickshire Police,Warwick,CV34 6DA,way,56875606
+Warwickshire Police,52.4781615,-1.4723723,Warwickshire Police,,,relation,2030621
+Warwickshire Police Leek Wootton Force Communications Centre,52.320411,-1.5840618,Warwickshire Police,,,relation,9118951
+Washington Police Station,54.898521,-1.5301972,,Washington,NE38 7RY,way,394377992
+Waterford Garda Station,52.2605508,-7.1153169,Garda Síochána,,,way,42744134
+Watergrasshill Garda Station,52.013473,-8.3420004,Garda Síochána,,T56 HN44,node,9434176929
+Waterlooville Police Station,50.8796229,-1.0335222,,,,way,23803631
+Waterside Police Station,54.9899721,-7.2922952,Police Service of Northern Ireland,Derry,,way,160670875
+Watling Street Police Station,52.6916697,-2.1272109,Staffordshire Police,,,way,821772558
+Watton Police Station,52.5710956,0.8207759,,Thetford,IP25 6AW,node,4353301458
+Wednesbury Police Station,52.550942,-2.0231872,,,,way,1299561489
+Wednesfield,52.5989472,-2.0803858,,,,node,441217648
+Wellingborough police station,52.3009971,-0.6888047,,Wellingborough,NN8 1HF,way,321560270
+Wellington Police Station,50.9798856,-3.2318665,Avon and Somerset Police,Wellington,TA21 8HR,way,435768389
+Wellington Police Station,52.697959,-2.5166736,,,,way,1299292485
+Wells-next-the-Sea Police Station,52.9541241,0.8550871,,Wells-next-the-Sea,NR23 1ED,way,1384422243
+Welshpool Police Station,52.657537,-3.1432025,Dyfed–Powys Police,,SY21 7AR,way,303992654
+Welton Police Station,53.3072595,-0.4788832,Lincolnshire Police,Lincoln,LN2 3LU,way,506182999
+Wembley Police Station,51.5515355,-0.3056749,Metropolitan Police,,,way,80186354
+West Bromwich Police Station,52.5172103,-1.9985289,West Midlands Police,West Bromwich,B70 8HS,way,1336648044
+West Calder Police Station,55.8523433,-3.568676,Police Scotland,West Calder,EH55 8BH,way,93334754
+West Didsbury Police Station,53.4252622,-2.2494485,,,M20 2ES,way,4609434
+West Division Police Headquarters,53.7958285,-2.9950455,Lancashire Constabulary,Blackpool,FY4 4FG,way,639834087
+West End Central Police Station,51.5114746,-0.1413097,,,,way,38432589
+West End Police Station,55.9466681,-3.2139844,Police Scotland,Edinburgh,,node,1951176079
+West Hampstead Police Station,51.5536723,-0.196224,Metropolitan Police,,,way,77251083
+West Mercia Constabulary,52.2098736,-2.186959,,,,node,1074314158
+West Mercia Police,52.5385263,-2.804149,West Mercia Police,,,node,1317491771
+West Mercia Police,52.8543515,-2.7218333,West Mercia Police,,,node,14139752175
+West Mercia Police HQ Hindlip Hall,52.2259904,-2.1758334,,,,way,582888308
+West Midlands Police,52.4899316,-2.0849669,West Midlands Police,,,node,370011399
+West Midlands Police,52.4510109,-1.7308456,West Midlands Police,,,node,5206218360
+West Midlands Police - Bloxwich OCU,52.6140873,-2.0069293,West Midlands Police,,,way,53569663
+West Midlands Police Custody Suite,52.521114,-1.8920029,West Midlands Police,,,way,455534365
+West Midlands Police Dog Training School,52.3777364,-1.6526026,,,,way,140129397
+West Midlands police room,52.4510901,-1.9320911,West Midlands Police,Birmingham,B15 2TT,node,2542462530
+West Putney Ward Metropolitain Police,51.4552902,-0.2295834,,London,SW15 3BB,node,706611753
+West Swindon Police Point,51.5598215,-1.8304329,,,,way,150169717
+West Wickham Ward,51.3757313,-0.0151663,Metropolitan Police,,,node,9979583131
+West Yorkshire Police,53.6571628,-1.5231432,West Yorkshire Police,Wakefield,WF2 7UA,way,266375300
+West Yorkshire Police,53.6506316,-1.7800431,West Yorkshire Police,Huddersfield,,way,1560434744
+West Yorkshire Police - Wakefield Divisional HQ,53.6990981,-1.3876316,West Yorkshire Police,Normanton,WF6 1FD,way,695836824
+West Yorkshire Police Bishopgarth House,53.7125026,-1.5362931,,Wakefield,WF2 0QD,way,338295147
+West Yorkshire Police Carr Gate Complex,53.7111213,-1.5375341,West Yorkshire Police,,,relation,9591446
+West Yorkshire Police Data Centre,53.7756589,-1.7257974,,,,node,1122562173
+West Yorkshire Police Force HQ,53.6859556,-1.501527,West Yorkshire Police,,,way,825990712
+west yorkshire police Inner East,53.809416,-1.4644873,West Yorkshire Police,,,way,546136530
+West Yorkshire Police Learning & Development Centre,53.7126629,-1.5389902,,,,way,450630235
+West Yorkshire Police Leeds District Headquarters,53.775198,-1.5751514,West Yorkshire Police,,,way,182605276
+Westcliff Police Station,51.5438542,0.6937293,Essex Police,,,node,3124930525
+Wester Hailes Police Station,55.9186036,-3.2728675,,Edinburgh,,way,359963557
+Western Custody Facility,53.2066579,-2.9077525,Cheshire Constabulary,Chester,CH1 5BD,way,302401202
+Westhill Police Station,57.15335,-2.2809097,Police Scotland,Westhill,AB32 6RL,way,1272376706
+Weston Favell Police Station,52.2595416,-0.8375252,,Northampton,NN3 8NZ,way,462802579
+Weston-Super-Mare Town Hall Police Station,51.3454825,-2.9770593,Avon and Somerset Police,Weston-super-Mare,BS23 1UJ,node,8159291304
+Westport Garda Station,53.7990833,-9.5195956,Garda Síochána,,,way,530763962
+Wetherby Police Station,53.9245222,-1.3849746,,Wetherby,LS22 5HE,way,80180433
+Wexford Garda Station,52.3307609,-6.4577454,Garda Síochána,Wexford,,relation,3388458
+Weymouth East Police Station,50.626522,-2.4588946,Dorset Police,Weymouth,DT4 7LW,way,713066357
+Weymouth Police Station,50.6204341,-2.4841295,Dorset Police,,,way,323709963
+Weymouth Police Station,50.6202569,-2.4828244,Dorset Police,,,way,323709965
+Whickham Police Station,54.9449877,-1.6677344,,Newcastle upon Tyne,NE16 4HE,way,956967132
+Whinhill Police Station,57.134818,-2.1086307,,Aberdeen,AB11 7XH,node,10897234778
+Whitburn Police Station,55.8663875,-3.6881608,,Bathgate,EH47 0QU,way,363818704
+Whitby Police Station,54.4841701,-0.6155906,North Yorkshire Police,Whitby,YO21 1ED,way,117237176
+Whitefield Police Station,53.5494857,-2.2941231,Greater Manchester Police,,,way,802968683
+Whitehaven Police Station,54.5476342,-3.5852955,,Whitehaven,CA28 7BJ,node,253039973
+Whitley Bay Police Office,55.0420363,-1.4477334,Northumbria Police,Whitley Bay,NE26 2HY,node,5291391197
+Wick Police Station,58.4421236,-3.0973212,,Wick,KW1 5LB,way,209632636
+Wicklow Garda Station,52.9814407,-6.0427291,Garda Síochána,Wicklow,,way,1217843854
+Widnes Police Station,53.3658884,-2.7279009,Cheshire Constabulary,Widnes,WA8 6BT,way,25533147
+Wigan Police Station,53.5437222,-2.6564346,Greater Manchester Police,Wigan,WN5 0UP,way,284800495
+Wigston Police Station,52.5830652,-1.1045484,Leicestershire Police,Wigston,LE18 1PB,way,1376894345
+Wilfred Fuller VC Operational Training Centre,51.4229257,-2.8350161,,Clevedon,BS21 6TF,way,136335071
+Williton Police Station,51.1613429,-3.3198008,Avon and Somerset Police,Taunton,TA4 4QA,node,803987347
+Wilmslow Police Station,53.3259583,-2.2397668,Cheshire Constabulary,,,way,1155231274
+Wiltshire Constabulary Springfield Campus,51.4316589,-2.1925829,Wiltshire Police,Corsham,SN13 9DN,node,3411954793
+Wiltshire Police,51.0726637,-1.7913885,Wiltshire Police,Salisbury,SP1 3UZ,node,9218522775
+Wimbledon Police Station,51.4212091,-0.2034278,Metropolitan Police,London,SW19 8NN,way,1181890118
+Wimborne Police Station,50.8008288,-1.9835519,,,,way,246358249
+Wimborne Police Station,50.8009095,-1.9835132,,,,way,246358252
+Wincanton Police Station,51.0563534,-2.4106147,Avon and Somerset Police,Wincanton,BA9 9LH,node,8159291310
+Windermere Police Station,54.3691478,-2.9122199,,Windermere,LA23 2JD,way,170171405
+Wing Police Office,51.8972325,-0.7151888,,,,way,79128200
+Winsford Police Station,53.1935271,-2.5255156,,,,way,317313213
+Winton Police Station,50.747138,-1.8771953,,,,way,233059913
+Wisbech Police Station,52.6678057,0.1598337,,,,way,406681326
+Withernsea Police Station,53.7288894,0.0327081,,Withernsea,HU19 2JH,way,531832714
+Witney Police Station,51.7866633,-1.4895955,,Witney,OX28 6JN,way,140654555
+Wolverton Police Station,52.061876,-0.8205395,,,,way,512580578
+Wombourne Police Station,52.5362387,-2.1813448,,,,node,1510712892
+Wombwell Police Station,53.5210275,-1.3962007,,,,node,945187400
+Wood Green Police Station,51.602959,-0.1124761,Metropolitan Police,London,N22 8HU,way,683679686
+Woodbourne Police Station,54.5676507,-6.0122056,Police Service of Northern Ireland,Belfast,BT11 9NB,way,516585473
+Woodford Police Station,51.6118361,0.0228722,,,,node,292225574
+Woodhall Spa Police Office,53.1521989,-0.2149874,,Woodhall Spa,LN10 6ST,way,109787596
+Woodseats Police Station,53.3442049,-1.4778768,South Yorkshire Police,,,way,101264371
+Woodstock Police Station,51.8483806,-1.3520524,Thames Valley Police,,,way,1061190750
+Wragby Police Station,53.2872881,-0.2973455,,,,node,4131550207
+Wycombe Police Station,51.6276237,-0.7497346,Thames Valley Police,High Wycombe,HP11 1BE,way,97871240
+Wythenshawe Police Station,53.3800267,-2.2671732,Greater Manchester Police,,,way,1212132023
+Yateley Police Station,51.3392942,-0.8193243,Hampshire Constabulary,Yateley,GU46 7UD,way,922758773
+Yeovil Police Station Enquiry Office,50.9375419,-2.639051,Avon and Somerset Police,Yeovil,BA20 1SN,way,1036625463
+Youghal Garda Station,51.9480708,-7.8426557,Garda Síochána,Youghal,P36 DV79,way,482913977
+Ystrad Mynach Police Station,51.6364253,-3.2347374,Gwent Police,Hengoed,CF82 7EP,node,7827962973
+Ystrad Mynach Police Station,51.6364183,-3.2347737,Gwent Police,,,way,462573049

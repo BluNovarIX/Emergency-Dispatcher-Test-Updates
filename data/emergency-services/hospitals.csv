@@ -1,0 +1,545 @@
+﻿name,latitude,longitude,operator,city,postcode,osm_type,osm_id
+Aberdeen Royal Infirmary,57.1541307,-2.1376126,NHS Grampian,,,way,1098060452
+Aberdeen Royal Infirmary,57.1551587,-2.1349362,NHS Grampian,,,relation,1121510
+Adamson Hospital,56.3238396,-3.0178848,NHS Fife,,,way,490214798
+Addenbrooke's Hospital,52.1740297,0.1411717,Cambridge University Hospitals NHS Foundation Trust,,,relation,2048374
+Addenbrooke's Hospital (Main building),52.1746965,0.1407129,Cambridge University Hospitals NHS Foundation Trust,Cambridge,CB2 0DA,relation,2046318
+Addenbrooke's Hospital (Outpatients Block),52.1752519,0.1432302,Cambridge University Hospitals NHS Foundation Trust,Cambridge,CB2 0ST,relation,7236200
+Addenbrooke's Treatment Centre,52.1737944,0.1378982,Cambridge University Hospitals NHS Foundation Trust,Cambridge,CB2 0SL,way,367357191
+Airey Close,52.4974356,1.7188478,NHS,Lowestoft,NR32 3JQ,node,767454959
+Alfred Bean Community Hospital,54.0121698,-0.423233,York Teaching Hospital NHS Foundation Trust,Driffield,YO25 5JR,node,92011983
+Alloway Centre,56.4800538,-2.9477032,NHS Tayside,Dundee,DD4 8UA,way,848989445
+Altrincham Health and Wellbeing Centre,53.3867896,-2.3528684,NHS,,,node,8558360037
+Altrincham Hospital,53.38496,-2.3514937,Manchester University NHS Foundation Trust,Altrincham,WA14 2RQ,node,3883558410
+Andover War Memorial Hospital,51.2155631,-1.494556,Hampshire Hospitals NHS Foundation Trust,Andover,SP10 3LB,node,688156267
+Annan Hospital,54.9885217,-3.2469035,NHS Dumfries and Galloway,Annan,DG12 6NQ,way,423707617
+Archways,53.9724826,-1.0799568,York NHS Trust,York,YO31 8YZ,way,182285359
+Ardenleigh Hospital,52.5158786,-1.8337866,Birmingham and Solihull Mental Health NHS Foundation Trust,Birmingham,B24 9SB,way,169925598
+Armagh Community Hospital (CLOSED),54.3502603,-6.6428699,Southern Health and Social Care Trust,,,way,918648436
+Arnold Lodge Regional Secure Unit,52.6474554,-1.09137,Nottinghamshire Healthcare NHS Foundation Trust,Leicester,LE5 0LE,way,522936168
+Arran War Memorial Hospital,55.5429877,-5.1156523,NHS Ayrshire & Arran,Isle of Arran,KA27 8LF,way,252141063
+Ashford Hospital,51.4443852,-0.4733728,Ashford and St. Peter's Hospitals NHS Foundation Trust,Ashford,TW15 3AA,way,20184882
+Aspen Wood,53.5162296,-2.9088893,Mersey Care NHS Foundation Trust,,,way,1000926331
+Atrium Health,52.408831,-1.518724,NHS,,,way,25427066
+Aubrey Lewis House,51.4692498,-0.0897929,South London and Maudsley NHS Foundation Trust,,,way,67012941
+Ayr & Ailsa Hospitals,55.4324393,-4.5972454,Ayrshire NHS trust,,,way,119567092
+Badenoch and Strathspey Community Hospital,57.1983086,-3.8223906,NHS Highland,,,way,865404236
+Baring Road Medical Centre,51.435425,0.0194302,NHS,London,SE12 0DS,way,1157931537
+Barlborough NHS Treatment Centre,53.2820001,-1.2831239,NHS,Chesterfield,S43 4XE,way,319227318
+Basildon University Hospital,51.5581629,0.4513565,NHS;Mid and South Essex NHS Foundation Trust,Basildon,SS16 5NL,way,500206277
+Basingstoke and North Hampshire Hospital,51.2805716,-1.1100803,NHS England,,,relation,1197767
+Bassetlaw Hospital,53.3169918,-1.1103571,Doncaster and Bassetlaw Hospitals NHS Trust,Worksop,S81 0BD,way,549825366
+Beckford Lodge,55.782513,-4.0519709,NHS Lanarkshire,Hamilton,ML3 0AL,way,552179557
+Belfast City Hospital,54.587348,-5.9443858,Belfast Health and Social Care Trust,Belfast,BT9 7AB,way,323634415
+Belford Hospital,56.8192484,-5.1049163,NHS Highland,Fort William,PH33 6BS,relation,3665556
+Bellsdyke Hospital,56.0354604,-3.8173108,NHS,Larbert,FK5 4WS,way,139776216
+Berkshire Healthcare NHS Foundation Trust,51.4736381,-0.61348,Berkshire Healthcare NHS Foundation Trust,Windsor,SL4 3DP,way,116134284
+Berrywood Hospital,52.2473407,-0.9599197,Northamptonshire Healthcare NHS Foundation Trust,Northampton,NN5 6UD,relation,5281781
+Berwick Infirmary,55.7735054,-2.0045008,Northumbria NHS,,,way,71319892
+Bexhill Hospital,50.8500377,0.4752018,NHS,Bexhill-on-Sea,TN40 2DZ,way,398362699
+Biggleswade Hospital,52.0989802,-0.2470496,Essex Partnership University NHS Foundation Trust,Biggleswade,SG18 0EL,way,100110412
+Biomass Boiler,57.4754771,-4.1910441,NHS Highland,,,way,513344867
+Blackridge Health Centre,55.8853058,-3.7594465,NHS Lothian,,,way,376526326
+Block A,57.1534916,-2.116033,NHS Grampian,Aberdeen,AB25 2ZH,relation,12885712
+Bo'ness Community Hospital,56.0114076,-3.614091,NHS,Bo'ness,EH51 0DH,way,321333846
+Bo'ness Hospital,56.0113377,-3.6136519,NHS Forth Valley,Bo'ness,EH51 0DQ,way,321333833
+Borders General Hospital,55.5953572,-2.7438817,NHS Borders,,TD6 9BS,way,146760351
+Borders General Hospital,55.5953322,-2.7416558,NHS Borders,,,relation,1026714
+Bradford Royal Infirmary,53.8066968,-1.7974488,Bradford Teaching Hospitals NHS Foundation Trust,Bradford,BD9 6RJ,way,50509730
+Braid Valley Care Complex,54.8749648,-6.272589,Northern Health and Social Care Trust,Ballymena,BT43 6HL,way,228836431
+Braintree Community Hospital,51.8795775,0.5408639,NHS,Braintree,,way,715548760
+Bridgwater Community Hospital,51.1405633,-2.9740809,NHS,Bridgwater,TA6 4GU,way,256248056
+Brighton General Hospital,50.8306388,-0.1145203,NHS Trust,Brighton,BN2 3EW,way,122748834
+Broadmoor Hospital,51.3687608,-0.7774648,NHS,Crowthorne,,way,134067230
+Brooke House,54.8368414,-1.4684659,NHS,Houghton-le-Spring,DH5 8NB,way,363840307
+Broomfield Hospital,51.7754476,0.4646736,NHS;Mid and South Essex NHS Foundation Trust,Chelmsford,CM1 7ET,way,726517293
+Broughton Clinic,53.1660088,-2.9864656,NHS,,,way,1038779484
+Bryn Y Neuadd Hospital,53.2539244,-3.9847225,NHS,Llanfairfechan,LL33 0HH,way,252167756
+Burnley General Hospital,53.8089043,-2.2284133,National Health Service,Burnley,BB10 2PQ,way,479911178
+Buxton Health Centre,53.2541476,-1.9174624,Chesterfield Royal Hospital NHS Foundation Trust,Buxton,SK17 6HH,way,117858050
+Caldecot Centre,51.4696774,-0.0938642,King's College Hospital NHS Foundation Trust,London,,way,102265907
+Camborne Redruth Community Hospital,50.229006,-5.2454763,Cornwall Partnership NHS Foundation Trust,Redruth,TR15 3ER,way,545023986
+Cambridge Biomedical Campus,52.173692,0.1384769,Cambridge University Hospitals NHS Foundation Trust,,,way,4040865
+Cambridge University Hospitals NHS Foundation Trust,52.1741006,0.1411888,Cambridge University Hospitals NHS Foundation Trust,,,way,83142214
+Cambridge University Hospitals NHS Foundation Trust,52.175086,0.1387061,Cambridge University Hospitals NHS Foundation Trust,,,way,83383864
+Cambridge University Hospitals NHS Foundation Trust,52.1743913,0.1428486,Cambridge University Hospitals NHS Foundation Trust,Cambridge,CB2 0QN,way,151375054
+Cambridge University Hospitals NHS Foundation Trust,52.1756725,0.1400478,Cambridge University Hospitals NHS Foundation Trust,,,way,151375063
+Cambridge University Hospitals NHS Foundation Trust,52.1754706,0.1408309,Cambridge University Hospitals NHS Foundation Trust,,,way,151375069
+Cambridge University Hospitals NHS Foundation Trust,52.1746924,0.1418686,Cambridge University Hospitals NHS Foundation Trust,,,way,151375074
+Cambridge University Hospitals NHS Foundation Trust,52.1733718,0.1394111,Cambridge University Hospitals NHS Foundation Trust,,,way,151375408
+Cambridge University Hospitals NHS Foundation Trust,52.173737,0.1405176,Cambridge University Hospitals NHS Foundation Trust,,,way,151375417
+Cameron Hospital,56.1865595,-3.0570042,NHS Fife,,,way,261121365
+Campbeltown Hospital,55.4211731,-5.6036889,NHS Highland.,Campbeltown,,way,399059642
+Campsie View,55.8937439,-4.2222452,NHS Greater Glasgow and Clyde,,,way,82259955
+Canada House,51.379581,0.5579802,Kent and Medway NHS and Social Care Partnership Trust,Gillingham,ME7 4JL,way,1467082695
+Cardiff North Dialysis Unit,51.5311076,-3.1373021,NHS,,,way,27828776
+Carnegie Centre,52.4971516,-1.9154948,NHS,Birmingham,B19 1DU,way,84354521
+Cassel Hospital,51.4324112,-0.3090559,West London NHS Trust,Richmond,TW10 7JF,way,463924137
+Castle Douglas Hospital,54.9391809,-3.9249525,NHS Dumfries and Galloway,Castle Douglas,,way,119050018
+Causeway Hospital,55.1244292,-6.6508943,Northern Health and Social Care Trust,Coleraine,BT52 1HS,way,439605802
+Central Decontamination Unit,57.1535049,-2.1289859,NHS Grampian,,,way,1092734026
+Chalkhill,50.9911428,-0.0938111,NHS,Haywards Heath,RH16 4NQ,way,477949969
+Chalmers Centre,55.9445195,-3.1983556,NHS Lothian,Edinburgh,EH3 9HQ,way,1408706268
+Chapel Allerton Hospital,53.8224209,-1.5302961,The Leeds Teaching Hospitals NHS Trust,Leeds,LS7 4SA,way,115377554
+Charles Clifford Dental Hospital,53.3797212,-1.493634,Sheffield Teaching Hospitals NHS Foundation Trust,,,way,1153383484
+Charlton Lane Hospital,51.8808774,-2.0735083,Gloucestershire Health and Care NHS Foundation Trust,Cheltenham,GL53 9DZ,relation,20955313
+Cheadle Hosptal,52.9844926,-1.9906276,NHS,,,way,157395198
+Chelmsford and Essex (C&E) Centre,51.731008,0.4708996,NHS,Chelmsford,CM2 0QH,way,90874424
+Chesterfield Royal Hospital,53.2364539,-1.3982786,Chesterfield Royal Hospital NHS Foundation Trust,Chesterfield,S44 5BL,way,279243877
+Chesterman Wing,53.4112447,-1.455786,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,,way,686557731
+Child Development Centre,52.1741384,0.1385575,Cambridge University Hospitals NHS Foundation Trust,,,way,151375050
+Child Development Centre,50.2679824,-5.0946687,Royal Cornwall Hospitals NHS Trust,,,relation,14572101
+Chipping Norton War Memorial Community Hospital,51.9447793,-1.5365102,Oxford Health NHS Trust,,,way,415081498
+Christchurch Hospital,50.7451615,-1.790275,Royal Bournemouth & Christchurch Hospitals NHS Foundation Trust,,,way,29088011
+City Hospital,52.9906388,-1.1574913,Nottingham University Hospitals NHS Trust,Nottingham,NG5 1PB,way,229426168
+City Hospital,57.1540881,-2.0881282,NHS Grampian,Aberdeen,AB24 5AU,way,814568642
+Clackmannanshire Community Healthcare Centre,56.1247115,-3.7843976,NHS Forth Valley,Sauchie,FK10 3JQ,way,92425883
+Clatterbridge Cancer Centre - Wirral,53.3313824,-3.0285966,The Clatterbridge Cancer Centre NHS Foundation Trust,,,node,142717684
+Clerkseat Building,57.1538432,-2.1167947,NHS Grampian,Aberdeen,AB25 2ZH,relation,9321523
+Clevedon Community Hospital,51.4375862,-2.8469817,NHS,Clevedon,BS21 6BS,way,900761980
+Clifton Park Treatment Centre,53.9785561,-1.1135184,NHS,York,YO30 5RA,way,162363492
+Clinical Microbiology,50.2665902,-5.0942918,Royal Cornwall Hospitals NHS Trust,,,relation,9122759
+Clinical Research Facility,51.5227136,-0.1360165,University College London Hospitals NHS Foundation Trust,London,W1T 7HA,node,12924662500
+Clinical Treatment Centre,51.4685767,-0.090744,South London and Maudsley NHS Foundation Trust,,,way,8090441
+Clipstone Health Centre,53.1574024,-1.1381223,"NHS, Well",,,way,543007376
+Clitheroe Community Hospital,53.8830903,-2.3735001,East Lancashire Hospitals NHS Trust (ELHT),,,way,661422963
+Colchester General Hospital,51.9090022,0.8997515,East Suffolk and North Essex NHS Foundation Trust,,,way,640367242
+Colwyn Bay Community Hospital,53.2881609,-3.7101564,NHS,Colwyn Bay,LL29 8AY,way,398812894
+Community Diagnostic Centre,52.6212541,1.2172924,Norfolk and Norwich University Hospitals NHS Foundation Trust,Norwich,NR4 7UQ,way,1506800945
+Connolly House,50.8478033,-0.7758343,Sussex Partnership NHS Trust,Chichester,PO19 6PG,node,10754445090
+Corbett Hospital,52.4653241,-2.1467971,The Dudley Group NHS Foundation Trust,Stourbridge,DY8 4JB,way,1577257888
+Corby Community Hospital,52.4909646,-0.7121361,Northamptonshire Healthcare NHS Foundation Trust,Corby,NN17 2UN,way,478363042
+Coronary Care Unit (CCU) and Cardiology Ward,51.2816292,-1.1114254,Hampshire Hospitals NHS Foundation Trust,,,node,11255122474
+County Hospital Louth,53.3713673,-0.0091146,United Lincolnshire Hospitals NHS Trust,Louth,LN11 0EU,way,115399880
+Crewkerne Hospital,50.8811208,-2.7981764,NHS,,,way,362222577
+Crieff Community Hospital,56.3702671,-3.8425715,NHS Tayside,Crieff,PH7 3HR,way,134894438
+Cumberland Infirmary,54.8959998,-2.9575216,North Cumbria University Hopsitals NHS Trust,,,way,584742612
+Daisy Hill Hospital,54.1797795,-6.3508635,Southern Health and Social Care Trust,Newry,BT35 8DR,way,56176912
+Dalriada Hospital,55.2004365,-6.257831,Northern Health and Social Care Trust,Ballycastle,BT54 6EY,way,664887482
+Danetre Community Hospital,52.2520408,-1.1607954,Northamptonshire Healthcare NHS Foundation Trust,Daventry,NN11 4DY,way,765751750
+Darwin Centre,52.1858276,0.2045516,NHS,,CB21 5EE,way,23104220
+Deeside Community Hospital,53.202396,-3.0415833,NHS,,,way,1038783164
+Denbigh Infirmary,53.1859512,-3.4098599,NHS,Denbigh,LL16 3ES,way,100002225
+Dene Barton Community Hospital,51.038548,-3.1810977,Somerset NHS Foundation Trust,Taunton,TA4 1DE,way,333802437
+Dene Barton Community Hospital,51.038326,-3.181774,Somerset NHS Foundation Trust,Taunton,TA4 1DD,way,333802482
+Dereham Hospital,52.6901022,0.9463421,NHS,Dereham,NR19 2EX,way,338468720
+Dermatology,57.4756058,-4.1936172,NHS Highland,,,way,998028875
+Dermatology,50.2654802,-5.0907726,Royal Cornwall Hospitals NHS Trust,,,way,1094120323
+Dermatology Clinic,57.4754559,-4.1937447,NHS Highland,,,way,998028876
+Desborough House,50.9690792,-1.3552959,NHS,Eastleigh,SO50 5NY,way,1345197761
+Dewsbury & District Hospital,53.7022943,-1.6504132,The Mid Yorkshire Hospitals NHS Trust,Dewsbury,WF13 4HS,way,46158455
+Diabetes Centre and Family Planning Clinic,53.5659887,-2.8762492,Mersey and West Lancashire Teaching Hospitals NHS Trust,,,way,1246947851
+Dolgellau and Barmouth Hospital,52.7408487,-3.8815198,NHS,Dolgellau,LL40 1NT,way,332654031
+Dolphin House,50.2670473,-5.0932785,Royal Cornwall Hospitals NHS Trust,,,relation,9122758
+Dumfries and Galloway Royal Infirmary,55.0580725,-3.6587197,NHS Dumfries and Galloway,Dumfries,DG2 8RX,way,606817383
+Duncan Macmillan House,52.9794761,-1.1276605,NHS,Nottingham,NG3 6AA,way,216674163
+Duncan Macmillan House,52.9793235,-1.1264193,NHS,Nottingham,NG3 6AA,way,334439047
+Duncan Street Dental Centre,55.9349234,-3.1778978,NHS,,,way,249188040
+East Lothian Community Hospital,55.9574128,-2.7972731,NHS Scotland,,,way,56300048
+Eastbourne District General Hospital,50.7862192,0.2699972,NHS England,Eastbourne,BN21 2UD,way,23280159
+Eileen Skellern House,51.4690077,-0.0909599,South London and Maudsley NHS Foundation Trust,,,way,171300316
+Ellen's Glen Community Hospital,55.9094642,-3.1494516,NHS Lothian,Edinburgh,EH16 6FF,way,1396547033
+Elmwood,57.1573193,-2.1256457,NHS Grampian,Aberdeen,AB25 3BW,way,1244050557
+Emergency Department,50.266069,-5.0920692,Royal Cornwall Hospitals NHS Trust,,,way,1093668922
+Estate Management Dept,57.4741117,-4.1904521,NHS Highland,,,way,259430114
+Estuary View Medical Centre,51.3416366,1.0131637,NHS,Whitstable,CT5 3SE,way,167355183
+Evelina London Children's Hospital,51.4983235,-0.1183943,Guy's & St Thomas' NHS Foundation Trust,London,SE1 7EH,way,116629214
+Eyemouth Day Hospital,55.8711758,-2.0908808,NHS Borders,Eyemouth,,way,1505414825
+Falkirk Community Hospital,55.9973504,-3.7955357,NHS Forth Valley,Falkirk,FK1 5QE,way,134787817
+Felix Post Unit,51.4694694,-0.0892302,South London and Maudsley NHS Foundation Trust,,,way,67012944
+Ferndene - Children and Young Peoples Inpatient Service,54.9495596,-1.8404929,NHS,Prudhoe,NE42 5PB,way,350980969
+Fieldhead Hospital,53.6979013,-1.4934922,South West Yorkshire Partnership NHS Foundation Trust,Wakefield,WF1 3SP,way,945142173
+Findlay House,55.9680261,-3.1442661,NHS Lothian,,EH6 7LG,way,1411852267
+Flatts Lane Centre,54.5456837,-1.1469793,nhs,,TS6 0SZ,way,316122317
+Fleetwood Hospital,53.9267965,-3.0090102,Blackpool Teaching Hospitals NHS Foundation Trust,Fleetwood,FY7 6BE,node,1666968720
+Forest of Dean Community Hospital,51.8313467,-2.5056502,Gloucestershire Health and Care NHS Foundation Trust,,,way,486677762
+Forest of Dean Community Hospital,51.8310552,-2.5050912,Gloucester Health and Care NHS Foundation Trust,,,way,1289143487
+Forest of Dean Community Hospital,51.8315458,-2.5052205,Gloucester Health and Care NHS Foundation Trust,,,way,1289143488
+Foresterhill Health Campus,57.154737,-2.1367295,NHS Grampian,,,way,1091926992
+Forster Green Hospital,54.562309,-5.906021,Belfast Health and Social Care Trust,,,way,193454551
+Forth Valley Royal Hospital,56.0255487,-3.8475665,NHS Forth Valley,Larbert,FK5 4WR,way,193401714
+Foss Park Hospital,53.9814584,-1.0723051,"NHS Tees, Eask and Wear Valleys",York,YO31 8TA,way,110520952
+Galloway Community Hospital,54.898989,-5.0214561,NHS Dumfries and Galloway,Stranraer,DG9 7DQ,way,1419309913
+Gilbert Bain Hospital,60.1510306,-1.1559637,NHS Shetland,,,way,563148939
+Girvan Community Hospital,55.2490704,-4.8465411,NHS Ayrshire & Arran,Girvan,KA26 9HQ,way,1211785714
+Glan Clwyd Hospital,53.2714033,-3.4969096,NHS,Rhyl,LL18 5UJ,way,132283014
+Glasgow Dental Hospital,55.8660617,-4.2655792,NHS Greater Glasgow and Clyde,Glasgow,G2 3JZ,node,738860488
+Glenfield Hospital,52.655242,-1.1796047,University Hospitals of Leicester NHS Trust,Leicester,LE3 9QP,way,199524348
+Glenrothes Hospital,56.2052251,-3.1821703,NHS Fife,,,way,384247373
+Gloucestershire NHS Procurement Shared Service,51.8636084,-2.2510279,NHS,,,node,14170941599
+Gloucestershire Royal Hospital,51.8660903,-2.2324907,NHS,Gloucester,GL1 3NN,way,30851505
+Golden Jubilee National Hospital,55.9062986,-4.4258804,NHS Scotland,,G81 4HX,way,119335655
+Goodmayes Hospital,51.5773934,0.1112317,North East London NHS Foundation Trust,Ilford,IG3 8XJ,way,780482089
+Gorse Hill Hospital,52.6630447,-1.1759996,Leicestershire Partnership NHS Trust,Leicester,LE7 7GX,way,199614461
+Grange Building,54.3510487,-6.6421386,Southern Health and Social Care Trust,,,way,918648430
+Gransha Park Hospital,55.015507,-7.278551,Western Health and Social Care Trust,,,way,123393076
+Great Ormond Street Hospital for Children,51.5224739,-0.1204028,Great Ormond Street Hospital for Children NHS Foundation Trust,London,WC1N 3JH,way,548533106
+Great Western Hospital,51.5388882,-1.7267794,Great Western Hospitals NHS Foundation Trust,Swindon,SN3 6BB,way,122393683
+Grenoside Grange,53.4358579,-1.4965662,Sheffield Health Partnership University NHS Foundation Trust,Sheffield,S35 8QS,way,1486166462
+Guild Park,53.8202607,-2.6559306,NHS,Preston,PR3 2JH,way,730173331
+Guy's Hospital,51.5032347,-0.0868297,Guy's and St Thomas' NHS Foundation Trust,London,SE1 9RT,way,707322577
+Hafan Derwen Psychiatric Unit,51.8565844,-4.337879,NHS (Hywel Dda Health Board),,,way,295543300
+Hallam Street Hospital,52.5277547,-1.9858472,Black Country Partnership NHS Foundation Trust,West Bromwich,B71 4NH,way,130085798
+Halton General Hospital,53.323296,-2.6945135,NHS,Runcorn,WA7 2DA,relation,277211
+Haltwhistle War Memorial Hospital,54.9700621,-2.4630937,Northumbria Healthcare NHS Foundation Trust,Haltwhistle,NE49 9AJ,node,349265089
+Hampton Surgery,52.4239013,-1.7021597,NHS,Solihull,B92 0AH,way,162064330
+Hanover Centre,53.5033668,-2.5126034,NHS,,,node,13350771900
+Harefield Hospital,51.6071139,-0.4852044,Guy's and St Thomas' NHS Foundation Trust,Uxbridge,UB9 6JH,way,352120259
+Harpenden Memorial Hospital,51.818736,-0.3531437,NHS,Harpenden,AL5 4TA,way,1364321095
+Harrison House,53.5506125,-0.073695,NHS,Grimsby,DN32 9RP,way,1288531192
+Harrogate District Hospital,53.9938335,-1.5178004,NHS,Harrogate,HG2 7SX,relation,1459507
+Hartley Hospital,53.6384373,-2.986559,Mersey Care NHS Foundation Trust,Southport,PR8 6PL,way,1269298081
+Hastings & St Leonards Children's Services,50.8733249,0.6097757,NHS,Hastings,TN35 5BH,way,1089120578
+Haywood Community Hospital,53.0570662,-2.1912189,NHS,Stoke-on-Trent,ST6 7AG,way,299506598
+Hellesdon Hospital,52.6596883,1.2507838,NHS,Norwich,NR6 5BE,relation,1864166
+Henderson Ward,55.8820497,-4.3148393,NHS Greater Glasgow and Clyde,,,way,1266777770
+Hertford County Hospital,51.796569,-0.088713,East and North Hertfordshire NHS Trust,Hertford,SG14 1LP,way,992922367
+Hexham General Hospital,54.9694553,-2.0937415,Northumbria Healthcare NHS Foundation Trust,Hexham,NE46 1QJ,way,1510401911
+Highbury Hospital,52.9930641,-1.1913482,NHS,Nottingham,NG6 9DR,way,338402098
+Highgate Mental Health Centre,51.5667363,-0.1425875,Camden and Islington NHS Foundation Trust,London,N19 5NX,way,492083208
+Hillingdon Hospital,51.5255502,-0.4614635,The Hillingdon Hospitals NHS Trust,Uxbridge,UB8 3NN,way,31927218
+Hollins Park,53.4281273,-2.6080642,Mersey Care NHS Foundation Trust,Warrington,WA2 8WA,way,964332178
+Holmeside and Parkway Medical Groups,54.995976,-1.7165006,NHS,,,way,482803846
+Holywell Community Hospital,53.2691355,-3.2163459,NHS,Holywell,CH8 7TZ,way,1038783165
+Hopewood,52.9901921,-1.1414044,NHS,,,way,430653948
+Hopewood Park Hospital,54.863965,-1.3702645,"Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",,SR2 0NB,way,813295370
+Horncastle War Memorial Hospital,53.2104998,-0.1137645,Lincolnshire Community Health Services NHS Trust,Horncastle,LN9 5DX,node,7001101423
+Horsham Hospital,51.0701027,-0.3244136,NHS,Horsham,RH12 2DR,way,124316277
+Horton Midwifery-led Unit,52.053652,-1.3335016,NHS,Banbury,OX16 9AL,node,442016760
+Hospital Car Park,52.0661488,-1.6229243,NHS,,,node,13045346494
+Hospital Laundry,57.1535645,-2.1281064,NHS Grampian,Aberdeen,AB25 2ZR,way,71958179
+Houghton Day Unit,54.8372827,-1.4688416,NHS,Houghton-le-Spring,DH5 8PF,way,363840347
+Huddersfield Royal Infirmary Acre Mills Outpatents,53.655383,-1.8193201,Calderdale and Huddersfield NHS Foundation Trust,,,way,1058964650
+Huntlyburn House,55.5938144,-2.7466197,NHS Borders,Melrose,TD6 9BD,relation,1980709
+Insch War Memorial Hospital,57.3404063,-2.6139924,NHS Grampian,Insch,AB52 6JJ,way,143919321
+Invergordon County Community Hospital,57.6961647,-4.1521091,NHS,Invergordon,IV18 0JR,way,718145904
+Isebrook Hospital,52.298008,-0.6831254,Northamptonshire Healthcare NHS Foundation Trust,Wellingborough,NN8 1LP,way,73529721
+Isla Ward,55.8939519,-4.2268952,NHS Greater Glasgow and Clyde,,,way,1302540265
+Jane Atkinson Health and Wellbeing Centre,51.5908869,-0.0070046,North East London NHS Foundation Trust,London,E17 3HP,way,1306349223
+Jessop Wing,53.379042,-1.4948104,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2SF,way,59630751
+John Coupland Hospital,53.4115992,-0.7849152,United Lincolnshire Hospitals NHS Trust,Gainsborough,DN21 2TJ,way,507088411
+John Howard Centre,51.5480322,-0.0391378,East London NHS Foundation Trust,London,E9 5TD,way,326277354
+Johnson Community Hospital,52.8017808,-0.1502269,Lincolnshire Community Health Services NHS Trust,Spalding,PE11 3DT,relation,3690110
+Jura Ward,55.8940645,-4.2252575,NHS Greater Glasgow and Clyde,Glasgow,G21 3UR,way,1184478279
+Kello Hospital,55.6225558,-3.5203916,NHS Scotland,,,way,219875199
+Kelso Hospital,55.6026313,-2.4357014,Borders Primary Care NHS Trust,,TD5 7JP,way,71331417
+Kent and Canterbury Hospital,51.2659343,1.0868392,East Kent Hospitals University NHS Foundation Trust,Canterbury,CT1 3NG,way,146810350
+Kettering General Hospital,52.4019041,-0.7414354,Kettering General Hospital NHS Foundation Trust,Kettering,NN16 8UZ,way,59384919
+KFM,51.4687985,-0.09759,King's College Hospital NHS Foundation Trust,London,SE5 9NY,way,583371357
+Kidderminster Hospital,52.3851602,-2.2613636,Worcestershire Acute Hospitals NHS Trust,,,way,55752215
+King's College Hospital,51.4684289,-0.093654,King's College Hospital NHS Foundation Trust,London,SE5 9RS,way,277432734
+King's Wood Centre,51.9117859,0.9014152,Essex Partnership University NHS Foundation Trust,,CO4 5JY,way,1550758168
+Kings Cross Hospital,56.4767928,-2.9871666,NHS Tayside,Dundee,DD3 8EA,way,26923897
+Kingsway Care Centre,56.4770234,-3.0005991,NHS Tayside,Dundee,DD2 3PT,way,770697748
+Kingsway Care Centre,56.4770983,-3.0002077,NHS Tayside,,,way,1449925471
+Knockbracken Healthcare Park,54.5394881,-5.9060059,Belfast Health and Social Care Trust,,,way,404087257
+Lagan Valley Hospital,54.505106,-6.0448879,South Eastern Health and Social Care Trust,Lisburn,BT28 1JP,way,428428719
+Lauriston Building,55.9443708,-3.1967679,NHS Lothian,Edinburgh,EH3 9EN,way,1408952953
+Leckhampton Lodge Health Centre,51.8805146,-2.0730327,NHS,,,way,865679693
+Leeds General Infirmary,53.8023566,-1.5528519,NHS,Leeds,LS1 3EX,way,23196317
+Leeds Nightingale Surge Hub,53.8072296,-1.5240645,NHS,,,way,1023407996
+Leigh Health Centre,53.5042134,-2.5107251,NHS,,,node,13350771898
+Leigh Moss Hospital,53.4176133,-2.8924606,Mersey Care NHS Foundation Trust,Liverpool,L14 5NX,way,507330939
+Leith Community Treatment Centre,55.9714237,-3.1760116,NHS Lothian,Edinburgh,EH6 5JQ,way,1408954466
+Leominster Community Hospital,52.2230756,-2.7388958,Wye Valley NHS Trust,Leominster,HR6 8JH,way,357397490
+Lincoln County Hospital,53.2334927,-0.5183928,United Linconshire Hospitals NHS Trust,,,way,38928754
+Lings Bar Hospital,52.9225556,-1.100055,Nottinghamshire Healthcare NHS Trust; Nottingham University Hospitals NHS Trust,Nottingham,NG2 6PR,relation,1152653
+Link Corridor,50.2668278,-5.0912459,Royal Cornwall Hospitals NHS Trust,,,relation,14575142
+Lister Hospital,51.9247379,-0.2139629,NHS,Stevenage,SG1 4AB,way,23574379
+Little Brook Hospital,51.4464212,0.2428038,Kent and Medway NHS and Social Care Partnership Trust,Dartford,DA2 6PB,way,498304824
+Lochmaben Hospital,55.127976,-3.4538507,NHS Dumfries and Galloway,,,way,118591368
+Lorn and Islands District General Hospital,56.4006821,-5.4752079,NHS Scotland,Oban,PA34 4HH,relation,1479664
+Ludlow Hospital,52.373655,-2.7144022,NHS,Ludlow,,way,270068099
+Lynebank Hospital,56.0778089,-3.4131347,NHS Fife,Dunfermline,,way,205170200
+MacKinnon House,55.8929244,-4.2236752,NHS Greater Glasgow and Clyde,,,way,82260005
+Maghull Health Park,53.5192197,-2.9099281,Mersey Care NHS Foundation Trust,Maghull,,way,1268781050
+Maidstone Hospital,51.2748229,0.4845095,Maidstone and Tunbridge Wells NHS Trust,Maidstone,ME16 9QQ,relation,13587171
+Main Entrance Building,51.4689226,-0.0912842,South London and Maudsley NHS Foundation Trust,,,way,67012932
+Manchester University Hospitals (central site),53.4615994,-2.2252393,Manchester University NHS Foundation Trust,,,way,31647541
+Manfield Health Campus,52.2651354,-0.8634889,Northamptonshire Healthcare NHS Foundation Trust,Northampton,NN3 6NP,node,5186988172
+Mardon Neuro-Rehabilitation Centre,50.7172588,-3.5135752,Royal Devon and Exeter NHS Foundation Trust,Exeter,EX2 4UD,way,38292011
+Market Harborough Medical Centre,52.4766523,-0.9252436,NHS,Market Harborough,LE16 9BX,way,54179144
+Marlborough House,51.5501117,-1.7975427,Oxford Health NHS Foundation Trust,Swindon,SN1 4JS,way,1195529629
+Marple Cottage Surgery,53.3923634,-2.0613871,NHS,Marple,SK6 6BW,way,546992434
+Mater Infirmorum Hospital,54.6087456,-5.9394251,Belfast Health and Social Care Trust,Belfast,BT14 6AB,way,397531416
+Maternity Hospital,54.5932644,-5.9558121,Belfast Health and Social Care Trust,,,way,871518843
+Maudsley Hospital,51.4690387,-0.0902554,South London and Maudsley NHS Foundation Trust,London,SE5 8AZ,relation,8286235
+Medway Maritime Hospital,51.3796228,0.5416333,Medway NHS Foundation Trust,Gillingham,ME7 5NY,way,92160471
+Mermaid Centre,50.267203,-5.0927689,Royal Cornwall Hospitals NHS Trust,,,relation,14571335
+Mersey Care NHS Foundation Trust,53.3806662,-2.9269182,Mersey Care NHS Foundation Trust,Liverpool,,relation,19439690
+Michael Rutter Centre,51.4698667,-0.0901264,South London and Maudsley NHS Foundation Trust,,,way,8083123
+Mid Argyll Community Hospital and Integrated Care Centre,56.0405829,-5.4229482,NHS Highland,Lochgilphead,PA31 8JZ,way,1196168936
+Mid Yorkshire Hospitals NHS Trust,53.6904262,-1.3079707,Mid Yorkshire Hospitals NHS Trust,Pontefract,WF8 1PL,relation,9856308
+Middle House,51.4691585,-0.0904249,South London and Maudsley NHS Foundation Trust,,,way,67012947
+Midhurst Community Hospital,50.99358,-0.7352055,Sussex Community NHS Foundation Trust,Midhurst,GU29 9AW,way,658241705
+Midpark Hospital,55.051495,-3.589031,NHS Dumfries and Galloway,,DG1 4TG,way,404594322
+Mile End Hospital,51.5250528,-0.0421703,Barts Health NHS Trust,London,E1 4DG,way,184154674
+Milford Hospital,51.1676833,-0.6251331,Surrey NHS Trust,Godalming,GU7 1UF,way,1016874739
+Mill Lodge,52.8373534,-1.2757244,Leicestershire Partnership NHS Trust,Derby,DE74 2EJ,relation,3787968
+Mill Lodge Hospital,53.9915372,-1.0649845,Leeds and York Partnership NHS Foundation Trust,York,YO32 9QA,way,765757134
+Mill View,53.777579,-0.4398342,Humber Mental Health NHS,,,node,581964588
+Moffat Hospital,55.3315729,-3.4302088,NHS Dumfries and Galloway,,,way,665507727
+Mold Hospital,53.1695752,-3.1476447,NHS,,,way,1265649210
+Molesey Community Hospital,51.3973376,-0.3725266,NHS,West Molesey,KT8 2LU,relation,17411010
+Mountfern Complex,55.1207975,-6.6575017,Northern Health and Social Care Trust,,,way,1025249383
+Munro Ward,55.8935562,-4.2252701,NHS Greater Glasgow and Clyde,Glasgow,G21 3UZ,way,82260014
+Murray Royal Hospital,56.4008372,-3.4133537,NHS Tayside,Perth,PH2 7BH,way,505893861
+Musgrave Park Hospital,54.5688696,-5.9781767,Belfast Health and Social Care Trust,,,way,384113385
+Musgrove Park Hospital,51.0114811,-3.1210308,Somerset NHS Foundation Trust,Taunton,TA1 5DA,way,119564405
+Nairn Town and County Hospital,57.57817,-3.8732972,NHS Highland,Nairn,IV12 5EE,way,117557911
+Nairn Ward,55.8935485,-4.2263371,NHS Greater Glasgow and Clyde,,,way,82259997
+National Hospital for Neurology and Neurosurgery,51.5221904,-0.1224698,NHS,London,WC1N 3BG,relation,21745109
+National Hospital for Neurology and Neurosurgery at Cleveland Street,51.5196573,-0.1380023,NHS,London,W1T 4AJ,node,12601902086
+National Rehabilitation Centre,52.8108691,-1.182704,NHS Nottingham University Hospitals,,,way,1457345390
+National Treatment Centre - Highland,57.4777468,-4.186815,NHS Highland,,,way,1144072495
+Netherton Health Centre,52.4891561,-2.0807795,NHS,Dudley,DY2 9PU,way,321465951
+Neurology/Service Improvement,53.3797081,-1.4923652,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2TA,way,1153383478
+Neurosciences Directorate/Department of Neurology,53.3794896,-1.4920288,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2TA,way,104592810
+Nevill Hall Hospital,51.8239518,-3.0339902,NHS,Abergavenny,NP7 7EG,way,116934463
+New Craigs Hospital,57.4702514,-4.2684119,NHS,Inverness,IV3 8NW,way,1352687254
+New Palatine House,53.4301566,-2.2312123,The Christie NHS Foundation Trust,,,way,662696314
+New Victoria Hospital,55.8286767,-4.2635952,NHS Greater Glasgow & Clyde,Glasgow,G42 9LL,relation,10147974
+Newham Centre for Mental Health,51.5202848,0.0388136,East London NHS Foundation Trust,London,E13 8SP,relation,3542120
+Newham University Hospital,51.5216743,0.0366399,Barts Health NHS Trust,,,way,32612277
+Newham University Hospital,51.5230322,0.0357306,Barts Health NHS Trust,London,E13 8SL,relation,105422
+Newquay Hospital,50.4109287,-5.0739946,Cornwall Partnership NHS Foundation Trust,,,way,118521679
+Newton Community Hospital,53.4462204,-2.6354844,NHS,Newton-le-Willows,WA12 8RB,way,877852968
+Newton Stuart Hospital,54.9511681,-4.4919239,NHS Dumfries and Galloway,Newton Stewart,DG8 6LZ,way,737723725
+NHS,50.8279291,-0.3750813,NHS,Worthing,BN14 8JF,way,249424412
+NHS,51.5837509,0.0290393,NHS,,,way,275414908
+NHS,51.4536315,-0.0173114,NHS,London,SE13 6LH,way,686413450
+NHS,53.667585,-2.636381,NHS,Chorley,PR7 1PS,way,689763144
+NHS,53.6675188,-2.6360437,NHS,Chorley,PR7 1PS,way,689763145
+NHS,51.4307807,-0.3395572,NHS,,,way,1416702354
+NHS,51.411925,-0.1251287,NHS,London,SW16 5PX,way,1458084061
+NHS Albany Lodge and St Albans Children Centre,51.7553469,-0.3439965,NHS,,,way,3997242
+NHS Atherleigh Park,53.5011944,-2.5234378,NHS,,,way,928103546
+NHS Breast Imaging Service,50.3685432,-4.1395609,NHS,Plymouth,PL1 2AG,node,13978890613
+NHS D&G Board Headquarters,55.0575053,-3.5993759,NHS,,,way,1432249106
+NHS D&G Board Headquarters,55.0575053,-3.5993759,NHS,,,way,1432252995
+NHS Dumfries and Galloway,55.1506671,-2.9998527,NHS Dumfries and Galloway,Langholm,DG13 0JX,way,275469319
+NHS Gloucestershire Local Counter Fraud Service,51.8636272,-2.2510157,NHS,,,node,14170941600
+NHS Grampian,57.6486841,-3.3437669,NHS Grampian,,,way,460059792
+NHS Highland,57.4760097,-4.1935396,NHS Highland,,,way,111998651
+NHS Highland,57.4745915,-4.1916315,NHS Highland,,,way,294151326
+NHS Highland,57.47438,-4.1903503,NHS Highland,,,way,998028902
+NHS Highland,57.4751023,-4.1905981,NHS Highland,,,way,1309962188
+NHS Highland,57.4758573,-4.1923571,NHS Highland,,,way,1310713079
+NHS Lanarkshire,55.8652192,-3.9980342,NHS Lanarkshire,Airdrie,,way,1544680367
+NHS Nightingale Hospital,50.7232417,-3.4664588,NHS,Exeter,EX2 7JG,way,1211591753
+NHS Treatment Centre,52.9423334,-1.1824804,NHS,Nottingham,NG7 2FT,way,30891414
+Ninewells Hospital,56.4636835,-3.0372742,NHS Tayside,,DD1 9SY,way,26794119
+Norfolk and Norwich University Hospital,52.6173977,1.2196316,East of England NHS Trust,,,way,1003092894
+North Tees Hospital,54.582608,-1.3474464,North Tees and Hartlepool NHS foundation trust,Stockton-on-Tees,TS19 8PE,way,43472275
+North Walsham and District War Memorial Hospital,52.8140692,1.3884824,East of England Community Health and Care NHS Trust,North Walsham,NR28 9AP,way,1358178240
+Northampton General Hospital,52.2360649,-0.8838202,Northampton General Hospital NHS Trust,Northampton,NN1 5BD,way,60911741
+Northern General Hospital,53.4103679,-1.4583046,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S5 7AU,way,23023146
+Occupational Health,50.2651219,-5.0899988,Royal Cornwall Hospitals NHS Trust,,,way,656019226
+Ogden Court Community Hospital,52.571981,1.1131764,Norfolk Community Health and Care NHS Trust,Wymondham,NR18 0ZP,way,1356927870
+Old Yorkshire Bank Clinic,53.9162952,-2.1879415,East Lancs NHS,,,way,895013492
+Orsett Hospital,51.5098825,0.3658239,NHS,Grays,RM16 3EU,way,371543320
+Oswestry Minor Injuries Unit,52.8625793,-3.0477774,NHS,,,way,526581521
+Outpatients,51.3803994,-0.1851013,ESTH NHS Trust,Sutton,SM5 1AA,way,22958460
+Outpatients,51.4693331,-0.0914498,South London and Maudsley NHS Foundation Trust,,,way,67012960
+Overton Unit,51.2810213,-1.1116876,NHS England,Basingstoke,,way,1366088475
+Paddington Community Diagnostic Centre,53.406053,-2.9586727,Merseycare NHS Trust,,,way,1135521894
+Park Road Children & Family Centre,52.4482984,-1.8680365,South Birmingham NHS,,,way,173637822
+Pendle Community Hospital,53.8385839,-2.2112804,NHSS,,,way,1563919730
+Pendragon Buildings,50.2661999,-5.0953552,Cornwall Partnership NHS Foundation Trust,,,way,1469813031
+Perth Royal Infirmary,56.39617,-3.4551643,NHS Tayside,Perth,PH1 1NX,way,59453979
+Phoenix Centre,52.1863992,0.2047667,NHS,,CB21 5EE,way,1144560327
+Pinderfields Hospital,53.6937292,-1.4883203,Mid Yorkshire Teaching NHS Trust,Wakefield,WF1 4DG,way,945142160
+Place of Safety,51.4687745,-0.0907154,South London and Maudsley NHS Foundation Trust,,,way,587068151
+Pontefract Hospital,53.6900574,-1.3078644,Mid Yorkshire Hospitals NHS Trust,Pontefract,WF8 1PL,relation,18083266
+Poole General Hospital,50.7213936,-1.9738157,Poole NHS Trust,,BH15 2JB,way,190448127
+Prestwich Hospital (Edenfield Centre),53.5285097,-2.3021888,NHS,Manchester,M25 3BL,way,265438060
+Princess Alexandra Eye Pavilion,55.94412,-3.1981965,NHS Lothian,Edinburgh,EH3 9HA,way,1408952952
+Princess Alexandra Wing,50.2658788,-5.0902509,Royal Cornwall Hospitals NHS Trust,,,way,1094116893
+Princess Royal Spinal Injuries Unit,53.4116674,-1.4542059,Shefield Teaching Hospitals NHS Foundation Trust,,,way,58116522
+Princess Royal University Hospital,51.3662017,0.0580564,King's College NHS Foundation Trust,Orpington,BR6 8ND,way,581607863
+Priory Pelham Woods,51.2250864,-0.3271596,NHS,,,way,813216144
+Procurement,57.4736793,-4.1907359,NHS Highland,,,way,300923440
+Psychotherapy Services,53.4764724,-3.0186441,Mersey Care NHS Foundation Trust,,,way,507325956
+Queen Alexandra Hospital,50.8501874,-1.0700386,NHS,Portsmouth,PO6 3LY,way,29234032
+Queen Elizabeth The Queen Mother Hospital,51.377117,1.3890081,NHS,,,way,30449842
+Queen Margaret Hospital,56.0820988,-3.4284653,NHS Fife,Dunfermline,KY12 0SU,way,122532145
+Queen Victoria Hospital,54.0727631,-2.8588556,Lancashire & South Cumbria NHS Foundation Trust,Morecambe,LA4 5NN,way,23636753
+Queen Victoria Hospital,51.1350888,-0.0021778,NHS,East Grinstead,RH19 3DZ,way,266016950
+Queens Hospital,51.5687233,0.1810182,"Barking, Havering and Redbridge University Hospitals NHS Trust",Romford,RM7 0AG,way,130345641
+Radiology management/Speech and language therapy,53.3795638,-1.4922878,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2TA,way,1153383477
+Raigmore Hospital,57.4748296,-4.1936057,NHS Highland,,,way,389036937
+Rampton Secure Hospital,53.2909055,-0.8391995,Nottinghamshire Healthcare NHS Foundation Trust,Retford,DN22 0PD,way,534147372
+Randolph Wemyss Memorial Hospital,56.1769982,-3.0274675,NHS Fife,,,way,490216512
+Ravenswood House,50.8832078,-1.2001141,NHS,,,relation,4466942
+Reaside,52.4004915,-2.0098579,Birmingham and Solihull Mental Health NHS Foundation Trust,,,way,132714853
+Rehabilitation Centre,53.4210312,-1.5204342,NHS,,,way,662125718
+Renal Dialysis Unit,51.4011388,0.014417,NHS Kings@Bromley,Bromley,BR1 1HX,way,540185923
+Restaurant,51.4694249,-0.0906995,South London and Maudsley NHS Foundation Trust,,,way,67012942
+Ripley Hospital,53.0479436,-1.4109774,Derbyshire Community Health Services NHS Foundation Trust,Ripley,DE5 3HE,way,64935280
+Rochford Hospital,51.5840089,0.7033457,NHS,Rochford,,way,486971361
+Romsey Hospital,50.9921739,-1.4818563,NHS,,,way,125866008
+Romsey Hospital,50.9920877,-1.4819646,NHS,,,way,696950339
+Rosie Maternity Hospital,52.1739625,0.139101,Cambridge University Hospitals NHS Foundation Trust,Cambridge,CB2 0SW,relation,2048373
+Ross Memorial Hospital,57.5945092,-4.4171014,NHS Highland,Dingwall,IV15 9QT,way,459653182
+Rotherham General Hospital,53.4138178,-1.3440131,Rotherham NHS Foundation Trust,,,way,23334194
+Rotherham Hospital Urgent Care Center/A&E,53.4147264,-1.3426273,NHS,,,node,6860589443
+Roxburghe House,57.1566007,-2.1251681,NHS Grampian,Aberdeen,AB25 3BX,way,158922265
+Roxburghe House,57.1564076,-2.1250216,NHS Grampian,Aberdeen,AB25 3BX,way,1244050558
+Royal Alexandra Hospital,53.3261347,-3.4806508,NHS,,,way,295305353
+Royal Berkshire Hospital,51.449191,-0.9580091,Royal Berkshire NHS Foundation Trust,Reading,RG1 5AN,way,31900608
+Royal Bournemouth Hospital,50.7474951,-1.8227757,Royal Bournemouth & Christchurch Hospitals NHS Foundation Trust,Bournemouth,BH7 7DW,way,124487975
+Royal Brompton Hospital,51.4891664,-0.170971,Guy's and St Thomas' NHS Foundation Trust,London,SW3 6PY,way,85472872
+Royal Cornhill Hospital,57.154806,-2.1170945,NHS Grampian,,,way,771008040
+Royal Edinburgh Hospital,55.9275818,-3.2182639,NHS Lothian,Edinburgh,EH10 5HF,way,496448221
+Royal Hallamshire Hospital,53.3786684,-1.4931511,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2JF,way,165971552
+Royal Hampshire County Hospital,51.0611719,-1.3294776,NHS,Winchester,SO22 5DG,relation,1411868
+Royal Hospital for Children and Young People,55.9208958,-3.1395955,NHS Lothian,Edinburgh,EH16 4TJ,way,922197122
+Royal Infirmary of Edinburgh (Little France),55.9221695,-3.1345976,NHS Lothian,Edinburgh,EH16 4SA,way,93536102
+Royal Jubilee Maternity Hospital,54.5936337,-5.9544413,Belfast Health and Social Care Trust,,,way,189332191
+Royal Lancaster Infirmary,54.0426284,-2.8005027,University Hospitals of Morecambe Bay NHS Foundation Trust,Lancaster,LA1 4RP,way,468391239
+Royal Liverpool University Hospital,53.4092539,-2.9629464,Liverpool University Hospitals NHS Foundation Trust,Liverpool,L7 8YE,relation,17778769
+Royal London Hospital,51.5174467,-0.0599244,Barts Health NHS Trust,London,E1 1BB,way,640495338
+Royal Northern Infirmary,57.470687,-4.2318532,NHS Highland,Inverness,IV3 5SF,way,252818578
+Royal Shrewsbury Hospital,52.7089859,-2.7937428,NHS,Shrewsbury,SY3 8XQ,way,23259029
+Royal Stoke University Hospital,53.0031261,-2.2135279,NHS,Stoke-on-Trent,ST4 6QG,way,9665868
+Royal Sussex County Hospital,50.8192399,-0.1188742,Brighton and Sussex University Hospitals NHS Trust,Brighton,BN2 5BE,way,1425431300
+Royal Sussex County Hospital,50.8194151,-0.1176977,Brighton and Sussex University Hospitals NHS Trust,Brighton,BN2 5BE,relation,19708042
+Royal Victoria Hospital,56.4625282,-3.0147066,NHS Tayside,Dundee,DD2 1SP,way,569141801
+Royal Victoria Hospital,54.5947622,-5.9544481,Belfast Health and Social Care Trust,,,relation,21238917
+Royal Victoria Hospital and Folkestone Minor Injury Unit,51.0860679,1.1715356,NHS,,,way,158039206
+Ruthin Community Hospital,53.1130599,-3.3033626,NHS,Ruthin,LL15 1PS,way,256200358
+"Rye, Winchelsea & District Memorial Hospital",50.9620726,0.7310913,NHS,Rye,TN31 7UD,way,1222553048
+S Block: Psychological Medicine Services and Cambridge Cancer Trials Centre,52.1753997,0.1388566,Cambridge University Hospitals NHS Foundation Trust,,,way,83383866
+Saint John's Hospital,55.8923826,-3.5225786,NHS Lothian,Livingston,EH54 6PP,way,87166982
+Saint Oswald's Hospital,53.0130185,-1.7393121,NHS,Ashbourne,DE6 1DR,way,265096053
+Salisbury District Hospital,51.0452151,-1.787898,Salisbury NHS Foundation Trust,Salisbury,SP2 8BJ,way,159183509
+Sandwell Park Hospital,54.6920863,-1.2129166,NHS,Hartlepool,TS24 8LN,relation,12010003
+Savernake Hospital,51.4153846,-1.7048791,Great Western Hospitals NHS Foundation Trust,,SN8 3HL,way,814853317
+Scunthorpe Community Diagnostic Centre,53.5900373,-0.6448618,NHS,Scunthorpe,DN15 6QU,way,157922276
+Scunthorpe General Hospital,53.5870022,-0.66719,NHS,Scunthorpe,DN15 7BH,way,143454754
+Sheffield Children's Hospital,53.3803898,-1.4908006,Sheffield Children's Hospital NHS Foundation Trust,Sheffield,S10 2TH,way,663317297
+Sheffield Children's Hospital A&E,53.3809483,-1.491128,NHS,,,node,6863263769
+Sheffield Teaching Hospitals NHS Foundation Trust,53.3801624,-1.4950103,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2SJ,relation,11916361
+Sheppey Community Hospital,51.4153207,0.7927107,NHS England;Kent Community Health NHS Foundation Trust,Minster-on-Sea,ME12 3LT,way,60789858
+Sherborne Building,51.2814681,-1.1112097,NHS England,Basingstoke,RG24 9NA,relation,16667688
+Skye House,55.8928363,-4.225706,NHS Greater Glasgow and Clyde,Glasgow,G21 3UZ,way,1100617080
+South Bristol NHS Community Hospital,51.4127584,-2.5831403,NHS,Bristol,BS14 0DE,way,178375603
+South Molton Hospital,51.0167441,-3.8383212,NHS,South Molton,EX36 4DP,way,620151377
+South Tyrone Hospital,54.5102054,-6.769264,Southern Health and Social Care Trust,Dungannon,BT71 4AU,way,549237263
+South West Acute Hospital,54.3664932,-7.6376731,Western Health and Social Care Trust,Enniskillen,BT74 6DN,way,180749233
+South Wing,51.4984236,-0.119699,Guy's & St Thomas' NHS Foundation Trust,,,way,822377413
+Southend University Hospital,51.5542474,0.6881358,NHS;Mid and South Essex NHS Foundation Trust,Southend-on-Sea,SS0 0RY,way,49654985
+Southern Health and Social Care Trust,54.3502251,-6.641851,Southern Health and Social Care Trust,,,way,918648435
+Southlands Hospital,50.8408728,-0.2563319,Western Sussex Hospitals NHS Foundation Trust,Shoreham-by-Sea,BN43 6TQ,way,122132368
+Southmead Hospital,51.4966722,-2.5914651,North Bristol NHS Trust,Bristol,BS10 5NB,way,25870023
+Springfield University Hospital,51.4370047,-0.1707934,NHS,London,SW17 0YF,way,1164672572
+St Albans City Hospital,51.7601479,-0.3439343,NHS,St Albans,AL3 5PN,way,34375218
+St Andrews Community Hospital,56.327619,-2.8052279,NHS Fife,,,way,399666745
+St Anne's Centre,50.8868127,0.564243,Sussex Partnership NHS Foundation Trust,St. Leonards-On-Sea,TN37 7PT,relation,20965714
+St Austell Community Hospital,50.3273746,-4.773206,Cornwall Partnership NHS Foundation Trust,,PL26 6AD,way,970367232
+St George's Hospital,51.4264422,-0.1752072,St George's University Hospitals NHS Foundation Trust,London,SW17 0QT,way,4536914
+St George's Hospital,55.1780576,-1.6825849,"Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",Morpeth,NE61 2NU,way,126813538
+St Helen's Rehabilitation Hospital,53.9433354,-1.1055697,York NHS Trust,York,YO24 1HD,way,765720776
+St James Hospital,50.7960102,-1.0458224,NHS,,,way,1280044141
+St Monicas Hospital,54.118399,-1.1892442,NHS,York,YO61 3JD,node,450567958
+St Peter's Hospital,51.3771098,-0.5269244,NHS,Chertsey,KT16 0PZ,way,1277790524
+St Thomas' Hospital,51.4991013,-0.1187323,Guy's and St Thomas' NHS Foundation Trust,London,SE1 7EH,way,122227536
+St. George's Health & Wellbeing Hub,51.5487002,0.2190364,NHS,Hornchurch,RM12 6RR,way,863401259
+St. Helier Hospital,51.3803771,-0.1845767,Epsom and St Helier University Hospitals NHS Trust,Carshalton,SM5 1AA,way,4822314
+St. James's University Hospital,53.8071812,-1.5215566,Leeds Teaching Hospitals NHS Trust,,,way,147096365
+St. Mary's Hospital,52.3937953,-0.7215578,Northamptonshire Healthcare NHS Foundation Trust,Kettering,NN15 7PW,way,1016902054
+Stirling Health and Care Village,56.1066222,-3.9348007,NHS Forth Valley,Stirling,FK8 2AU,way,86101122
+Stracathro Hospital,56.7760993,-2.61572,NHS Tayside,,,way,350683974
+Stratheden Hospital,56.3037062,-3.0536291,NHS Fife,Stratheden,KY15 5RR,way,389545669
+Sudbury Community Health Centre,52.048746,0.7491372,NHS,Sudbury,CO10 2DZ,way,900727126
+Sunrise Centre,50.2674497,-5.0923388,Royal Cornwall Hospitals NHS Trust,,,relation,9122757
+Sussex Orthopaedic Treatment Centre,50.9914706,-0.0929973,NHS,Haywards Heath,RH16 4EY,way,477949970
+Tessa Jowell Health Centre,51.459283,-0.0805327,NHS,,,way,1477757914
+Tewkesbury Community Hospital,51.9922873,-2.1523176,NHS,Tewkesbury,GL20 5QN,relation,13734106
+The Alders,53.4211043,-2.5938346,NHS,Warrington,WA2 9TN,way,1009691481
+The Arch - Sexual Health Services,53.4099167,-2.8452035,NHS,,L36 9GA,way,453088912
+The Balfour,58.9740948,-2.9655678,NHS Orkney,Kirkwall,KW15 1NZ,way,794884249
+The Beacon,51.7452472,-0.3536772,NHS,St Albans,AL3 4AU,way,169568256
+The Chalfonts and Gerrards Cross Hospital,51.6072855,-0.5614238,Buckinghamshire Healthcare NHS Trust,Gerrards Cross,SL9 9DR,node,9180793166
+The Christie,53.4296179,-2.230319,The Christie NHS Foundation Trust,Manchester,M20 4BX,way,383095578
+The Christie at Oldham,53.5520871,-2.1213768,The Christie NHS Foundation Trust,Oldham,OL1 2JH,node,4865874041
+The Cove,54.0351442,-2.8922193,Lancashire Care NHS Foundation,Heysham,LA3 2SL,way,1005532448
+The David Anderson Building,57.1550688,-2.1411995,NHS Grampian,Aberdeen,AB25 2ZP,way,71958347
+The Esk Centre,55.9435306,-3.055706,NHS Lothian,,,way,1429167603
+The Eye Unit,50.2665803,-5.0906838,Royal Cornwall Hospitals NHS Trust,,,node,10020766703
+The Horton General Hospital,52.0540058,-1.3358443,NHS,Banbury,OX16 9AL,way,53540791
+The James Cook University Hospital,54.5520503,-1.213327,South Tees Hospitals NHS Foundation Trust,Middlesbrough,TS4 3BW,way,1125512273
+The Lady Margaret Hospital,55.7612798,-4.9226837,NHS Ayrshire & Arran,,KA28 0HF,node,4003936929
+The Limes,50.7973152,-1.0452891,The National Health Service,,,way,1280044137
+The Minerva Health Centre,53.7718973,-2.6875434,Lancashire Care NHS Foundation Trust,Preston,PR1 6SB,way,353286309
+The Oaks Palliative Care Unit,57.6488502,-3.3437462,NHS Grampian,Elgin,IV30 6UN,way,1167803094
+The Oleaster National Centre for Mental Health,52.4478761,-1.940676,Birmingham and Solihull Mental Health NHS Foundation Trust,Birmingham,B15 2SY,relation,1811048
+The Orchards,50.7962216,-1.0455076,The National Health Service,,,way,1280044136
+The Queen Elizabeth University Hospital Campus,55.8622358,-4.3406979,NHS Greater Glasgow and Clyde,,,way,85265086
+The Royal Alexandra Children's Hospital,50.8199084,-0.1174446,Brighton and Sussex University Hospitals NHS Trust,Brighton,BN2 5BE,way,96987620
+The Royal Hospitals,54.5925259,-5.9550032,Belfast Health and Social Care Trust,Belfast,BT12 6BA,way,435769621
+The Shores,57.4758535,-4.1935,NHS Highland,,,way,1309962196
+The State Hospital,55.6951703,-3.6533231,NHS Scotland,Lanark,ML11 8RP,way,89034483
+The Wells Road Centre,52.9782937,-1.1279375,NHS,Nottingham,NG3 3AA,way,334439057
+The Willows,52.648691,-1.0938206,Leicestershire Partnership NHS Trust,Leicester,,way,534376001
+The Willows,52.6486338,-1.0937159,Leicester Partnership NHS Trust,Leicester,,way,534376002
+The Wilson Hospital,51.3975104,-0.1631461,NHS,Mitcham,CR4 4TP,way,4356408
+The Zinnia Centre,52.4490905,-1.8674131,Birmingham & Solihull Mental Health NHS Trust,Birmingham,B11 4HL,way,54172118
+Thirlestaine Breast Centre,51.8891873,-2.0699987,Gloucestershire Hospitals NHS Foundation Trust,,,way,783755539
+Thomas Hope Hospital,55.1506301,-2.9997754,NHS Dumfries and Galloway,Langholm,DG13 0JX,way,1191566546
+Thompson House Hospital,54.5186753,-6.0492655,South Eastern Health and Social Care Trust,,,way,470210097
+Thorneywood,52.9691662,-1.120909,Nottingham Healthcare NHS Trust,Nottingham,NG3 6LF,relation,4843549
+Thornhill Hospital,55.2359157,-3.7668589,NHS Dumfries and Galloway,,DG3 5AA,way,283783706
+Thurrock Community Hospital,51.4967681,0.3364899,NHS,Grays,RM16 2PX,way,7662788
+Tolworth Hospital,51.3794911,-0.2891912,NHS,Surbiton,KT6 7QU,way,23088561
+Torbay Hospital,50.4817898,-3.5540363,NHS,Torquay,TQ2 7AA,way,386272887
+Totnes Community Hospital,50.4327715,-3.6841293,South West NHS Trust,Totnes,TQ9 5GH,way,146179853
+Tower Block,50.266768,-5.0902268,Royal Cornwall Hospitals NHS Trust,,,relation,14575141
+Tower Hill - Main Building,54.3508767,-6.6428496,Health and Social Care Board;Southern Health and Social Care Trust,Armagh,BT61 9DH,way,918648427
+Townlands Memorial Hospital,51.5386736,-0.9090387,Oxford Health NHS Foundation Trust,Henley-on-Thames,RG9 2DR,way,26624836
+Trowbridge Community Hospital,51.3249147,-2.2100987,NHS,,,way,206381728
+Tyrone and Fermanagh Hospital,54.5917235,-7.2698206,Western Health and Social Care Trust,Omagh,BT79 0AP,relation,14374048
+Tywyn Hospital,52.5840743,-4.0812625,NHS,Tywyn,LL36 9HH,way,1263067247
+Tŷ Llywelyn Secure Unit,53.252555,-3.9868379,NHS,,,way,260515693
+Ulster Hospital,54.5970115,-5.8116589,South Eastern Health and Social Care Trust,Belfast,BT16 1RH,way,10297730
+University College Hospital,51.5249183,-0.1366792,University College London Hospitals NHS Foundation Trust,London,NW1 2BU,way,4960726
+University College Hospital,51.5248695,-0.1364433,National Health Service (NHS),London,NW1 2BU,way,440410278
+University College Hospital at Westmoreland Street,51.5196113,-0.1496412,University College London Hospitals NHS Foundation Trust,London,W1G 8PH,way,500811947
+University College Hospital at Westmoreland Street,51.5196063,-0.1496613,University College London Hospitals NHS Foundation Trust,London,W1G 8PH,way,833201881
+University Hospital Coventry & Warwickshire,52.4217727,-1.4370726,NHS,Coventry,CV2 2DX,way,154503970
+University Hospital of Hartlepool,54.7023471,-1.2277927,North Tees and Hartlepool Hospitals NHS Foundation Trust,Hartlepool,TS24 9AH,way,42348205
+Upton Hospital,51.5057102,-0.5933035,NHS,,,way,550410006
+Urgent & Emergency Care Centre,52.5831738,-1.9994007,National Health Service,Walsall,,way,1189871321
+Vale Community Hospital,51.6892653,-2.354853,Gloucestershire Care Services NHS Trust,Dursley,GL11 4BA,relation,19632652
+Victoria Hospital,56.1245891,-3.1579657,NHS Fife,Kirkcaldy,KY2 5AH,way,396768207
+Victoria Hospital,55.8302649,-5.0554888,NHS Highland,Rothesay,,way,1550517762
+Victoria Hospital Annex,55.8270242,-5.0547541,NHS Highland,,,way,845608442
+Walk-in Centre (Haywood Community Hospital),53.0568588,-2.1911569,NHS,Stoke-on-Trent,ST6 7AG,node,15034614
+Walsall Manor Hospital,52.5830475,-1.9984571,Walsall Healthcare NHS Trust,Walsall,WS2 9PS,way,262241259
+Warwick Hospital,52.2899653,-1.58321,South Warwickshire General Hospitals NHS Trust,,,relation,19069084
+Watford General Hospital,51.6485253,-0.4020442,NHS,Watford,,way,7989424
+Wensum Meadows,52.6579579,1.248654,NHS,Norwich,NR6 5NB,relation,1864167
+West Cornwall Hospital,50.1219092,-5.5429355,Royal Cornwall Hospitals NHS Trust,Penzance,TR18 2PF,way,308327216
+West Park Hospital,51.3405338,-0.3007611,NHS,,,way,1322377021
+Western General Hospital (Edinburgh),55.9623853,-3.2347813,NHS Lothian,Edinburgh,EH4 2XU,way,41676121
+Westmorland General Hospital,54.3064666,-2.7327012,University Hospitals of Morecambe Bay NHS Foundation Trust,Kendal,LA9 7RG,relation,3693332
+Weston Park Hospital,53.3802134,-1.4945267,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2SJ,way,1076414211
+Wexham Park Hospital,51.5322498,-0.5740083,Frimley Health NHS Foundation Trust,Slough,SL2 4HL,way,26006210
+White Cross Court Community Rehabilitation Hospital,53.97172,-1.0748087,York NHS Trust,York,YO31 8FT,relation,2947382
+Whyteman's Brae Hospital,56.1280149,-3.1606656,NHS Fife,,,way,661439833
+William Harvey Hospital (Ashford),51.1405834,0.9166115,NHS,Willesborough,TN24 0LZ,node,3546918700
+Williton Community Hospital,51.1628872,-3.3231847,NHS,Taunton,TA4 4RA,way,508460162
+Woodkirk House,53.7033885,-1.6508401,NHS Kirklees,,,way,46742386
+Woodlands Centre for Acute Care,50.8861134,0.5642601,Sussex Partnership NHS Foundation Trust,St. Leonards-On-Sea,TN37 7PT,relation,20965713
+Woodside Fountain Health Centre,57.1685716,-2.120922,NHS,Aberdeen,AB24 2AS,way,921486912
+Wrexham Maelor Hospital,53.0473285,-3.0089869,NHS,,,way,218436943
+Yeovil Hospital,50.9452361,-2.6341086,Somerset NHS Foundation Trust,Yeovil,BA21 4AT,way,1459625504
+York District Hospital,53.9703162,-1.084045,York Teaching Hospitals NHS Trust,York,YO31 8HE,way,851799019
+Ysbyty Abergele,53.2656722,-3.583035,NHS,Abergele,LL22 8DP,way,132370448
+Ysbyty Alltwen,52.9409079,-4.1498508,NHS,,,way,516498461
+Ysbyty Cefni,53.2566667,-4.3044953,NHS,Llangefni,LL77 7PP,way,94411636
+Ysbyty Eryri,53.1297278,-4.2633614,NHS,Caernarfon,LL55 2YE,way,296110304
+Ysbyty Gwynedd,53.2087603,-4.1607522,NHS,Bangor,LL57 2PW,way,364805892
+Ysbyty Llandudno,53.3111245,-3.8276544,NHS,Llandudno,LL30 1LB,way,132380873
+Ysbyty Penrhos,53.3042327,-4.6158757,NHS,,,way,478156971
+Zachary Merton Hospital,50.8079485,-0.5006716,NHS Sussex Community Trust,Rustington,BN16 2EB,node,310548312

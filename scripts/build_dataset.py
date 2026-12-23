@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Build a UK & Ireland emergency-services GeoJSON/CSV dataset from OpenStreetMap."""
+import csv, json, os, sys, time
+from datetime import datetime, timezone
+from urllib.request import Request, urlopen
+from urllib.error import URLError, HTTPError
+
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT=os.path.join(ROOT,'data','emergency-services')
+os.makedirs(OUT,exist_ok=True)
+# Broad UK + Ireland bounding box; OSM results are community-mapped, not authoritative.
+BBOX='49.7,-11.0,61.2,2.2'
+QUERY=f'''[out:json][timeout:180];(
+ node["amenity"="fire_station"]({BBOX}); way["amenity"="fire_station"]({BBOX}); relation["amenity"="fire_station"]({BBOX});
+ node["amenity"="police"]({BBOX}); way["amenity"="police"]({BBOX}); relation["amenity"="police"]({BBOX});
+ node["amenity"="ambulance_station"]({BBOX}); way["amenity"="ambulance_station"]({BBOX}); relation["amenity"="ambulance_station"]({BBOX});
+ node["emergency"="ambulance_station"]({BBOX}); way["emergency"="ambulance_station"]({BBOX}); relation["emergency"="ambulance_station"]({BBOX});
+ node["amenity"="hospital"]({BBOX}); way["amenity"="hospital"]({BBOX}); relation["amenity"="hospital"]({BBOX});
+ node["healthcare"="hospital"]({BBOX}); way["healthcare"="hospital"]({BBOX}); relation["healthcare"="hospital"]({BBOX});
+ node["building"="hospital"]({BBOX}); way["building"="hospital"]({BBOX}); relation["building"="hospital"]({BBOX});
+);out center tags;'''
+ENDPOINTS=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass.private.coffee/api/interpreter']
+def fetch():
+    body=QUERY.encode()
+    last=None
+    for attempt in range(3):
+        for endpoint in ENDPOINTS:
+            try:
+                req=Request(endpoint,data=body,headers={'User-Agent':'EmergencyDispatchGameData/1.0 (OpenStreetMap data build)','Content-Type':'application/x-www-form-urlencoded'})
+                with urlopen(req,timeout=240) as r: return json.loads(r.read().decode('utf-8'))
+            except Exception as e:
+                last=e; print(f'Overpass attempt failed: {endpoint}: {e}',file=sys.stderr);time.sleep(3)
+    raise RuntimeError(f'All Overpass endpoints failed: {last}')
+def classify(t):
+    """Keep only primary operational emergency services and explicitly NHS-operated hospitals."""
+    a=t.get('amenity'); h=t.get('healthcare'); b=t.get('building'); e=t.get('emergency')
+    # Museums and heritage displays are not operational stations, even if mis-tagged.
+    name=t.get('name','').casefold()
+    if (t.get('tourism')=='museum' or a=='museum' or t.get('historic')=='museum'
+        or t.get('police','').casefold()=='museum' or 'museum' in name):
+        return None
+    # Only retain sites that are mapped as operational. OSM is community data,
+    # so explicitly reject lifecycle/status tags that indicate a closed or future site.
+    inactive={'closed','not_operational','not operational','disused','abandoned',
+              'demolished','removed','razed','construction','proposed','planned'}
+    lifecycle=(t.get('lifecycle','')+' '+t.get('operational_status','')+' '+
+               t.get('status','')).casefold().replace('-','_')
+    if any(word.replace(' ','_') in lifecycle for word in inactive):
+        return None
+    inactive_keys=('disused:amenity','abandoned:amenity','proposed:amenity',
+                   'construction:amenity','demolished:amenity','removed:amenity',
+                   'disused:emergency','abandoned:emergency','proposed:emergency',
+                   'disused:fire_station','abandoned:fire_station','closed:amenity',
+                   'closed:emergency','closed:fire_station')
+    if any(k in t and t.get(k) not in ('no','false','0','') for k in inactive_keys):
+        return None
+    if t.get('disused') in ('yes','true','1') or t.get('abandoned') in ('yes','true','1'):
+        return None
+    if t.get('access') == 'private':
+        return None
+    if a=='fire_station':
+        return 'fire'
+    if a=='police':
+        # Keep actual police stations; exclude public counters and ancillary sites.
+        subtype=t.get('police','').casefold().replace('-','_')
+        if subtype in {'detention','custody','office','training','storage','range',
+                       'checkpoint','community','car_pound','communications',
+                       'administrative','forensics','academy','museum','historic'}:
+            return None
+        if t.get('amenity') in {'prison','detention'} or t.get('building') in {'prison','detention'}:
+            return None
+        return 'police'
+    if a=='ambulance_station' or e=='ambulance_station':
+        return 'ambulance'
+    if a=='hospital' or h=='hospital' or b=='hospital':
+        operator=(t.get('operator','')+' '+t.get('operator:short','')).casefold()
+        ownership=t.get('ownership','').casefold()
+        operator_type=t.get('operator:type','').casefold()
+        # Be deliberately strict: an unlabelled or privately-operated hospital
+        # is not assumed to be NHS. HSE/Irish and independent hospitals are excluded.
+        if ownership=='private' or operator_type=='private':
+            return None
+        if any(term in operator for term in ('nhs','national health service','health and social care')):
+            return 'hospital'
+    return None
+print('Downloading UK and Ireland emergency-services data from OpenStreetMap…')
+data=fetch(); features=[]; seen=set()
+for el in data.get('elements',[]):
+    tags=el.get('tags',{}); service=classify(tags)
+    if not service: continue
+    if el['type']=='node': lat,lon=el.get('lat'),el.get('lon')
+    else:
+        c=el.get('center') or {};lat,lon=c.get('lat'),c.get('lon')
+    if lat is None or lon is None: continue
+    key=(service,el['type'],el['id'])
+    if key in seen: continue
+    seen.add(key)
+    props={'service':service,'name':tags.get('name') or tags.get('operator') or '', 'operator':tags.get('operator',''), 'operator_type':tags.get('operator:type',''), 'osm_type':el['type'],'osm_id':el['id'], 'postcode':tags.get('addr:postcode',''), 'city':tags.get('addr:city') or tags.get('addr:town') or tags.get('addr:village',''), 'country':tags.get('addr:country','')}
+    features.append({'type':'Feature','geometry':{'type':'Point','coordinates':[lon,lat]},'properties':props})
+features.sort(key=lambda f:(f['properties']['service'],f['properties']['name'].casefold()))
+counts={k:sum(f['properties']['service']==k for f in features) for k in ['fire','police','ambulance','hospital']}
+geo={'type':'FeatureCollection','name':'UK and Ireland Emergency Services','source':'OpenStreetMap','licence':'ODbL 1.0','generated_at':datetime.now(timezone.utc).isoformat(),'features':features}
+with open(os.path.join(OUT,'emergency_services.geojson'),'w',encoding='utf-8') as f: json.dump(geo,f,ensure_ascii=False,separators=(',',':'))
+for kind,filename in [('fire','fire_stations.csv'),('police','police_stations.csv'),('ambulance','ambulance_stations.csv'),('hospital','hospitals.csv')]:
+    with open(os.path.join(OUT,filename),'w',newline='',encoding='utf-8-sig') as f:
+        w=csv.writer(f);w.writerow(['name','latitude','longitude','operator','city','postcode','osm_type','osm_id'])
+        for ft in features:
+            p=ft['properties']
+            if p['service']==kind:w.writerow([p['name'],ft['geometry']['coordinates'][1],ft['geometry']['coordinates'][0],p['operator'],p['city'],p['postcode'],p['osm_type'],p['osm_id']])
+meta={'dataset':'UK and Ireland emergency services','generated_at':geo['generated_at'],'source':'OpenStreetMap contributors','licence':'Open Database License (ODbL) 1.0','counts':counts,'total':len(features),'coverage_note':'Community-mapped data; completeness and accuracy vary by area. Not for real emergency dispatch.'}
+with open(os.path.join(OUT,'metadata.json'),'w',encoding='utf-8') as f:json.dump(meta,f,indent=2)
+print('Dataset generated:',counts,'TOTAL',len(features))
