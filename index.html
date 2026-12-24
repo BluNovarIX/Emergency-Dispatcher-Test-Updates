@@ -8,6 +8,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Emergency Dispatch">
+<meta name="theme-color" content="#141b25">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/logo.jpeg">
 <style>
 .leaflet-pane,.leaflet-tile,.leaflet-marker-icon,.leaflet-tile-container,.leaflet-pane>svg,.leaflet-pane>canvas,.leaflet-layer{position:absolute;left:0;top:0}
 .leaflet-container{overflow:hidden;-webkit-tap-highlight-color:transparent;touch-action:none}
@@ -98,6 +101,21 @@
 .start-actions{display:flex;gap:8px;justify-content:center;margin:8px 0 12px}
 .start-actions button{flex:1;max-width:190px;font-weight:800}
 #resumeInfo{margin:0;text-align:center;font-size:11px}
+#md.help-mode{position:fixed;inset:0;top:0;left:0;right:0;bottom:0;width:auto;height:auto;max-width:none;max-height:none;z-index:4000;display:flex;align-items:center;justify-content:center;padding:12px;background:rgba(4,9,16,.78)}
+#md.help-mode .card{width:min(650px,100%);max-width:650px;max-height:calc(100dvh - 24px);overflow:auto;padding:14px;gap:10px;border-radius:14px}
+#md.help-mode .mh{position:sticky;top:-14px;z-index:2;background:var(--panel);padding:4px 0 8px}
+.help-intro{color:var(--mute);font-size:12px}
+.help-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.help-section{min-width:0;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.help-section h3{margin:0 0 5px;font-size:13px}
+.help-section p,.help-section li{font-size:12px;line-height:1.4}
+.help-section p{margin:0}
+.help-section ol,.help-section ul{margin:5px 0 0;padding-left:19px}
+.help-install-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.help-install-steps>div{padding:9px;border:1px solid var(--line);border-radius:10px}
+.help-install-steps h3{font-size:13px;margin:0 0 5px}
+.help-install-steps ol{margin:0;padding-left:19px;font-size:12px;line-height:1.5}
+@media(max-width:560px){#md.help-mode{padding:7px}#md.help-mode .card{max-height:calc(100dvh - 14px);padding:10px}.help-grid,.help-install-steps{grid-template-columns:1fr}.help-section{padding:8px}}
 /* Clear, compact building placement controller */
 #bn{left:8px;right:auto;top:52px;bottom:auto;transform:none;width:min(250px,calc(100vw - 16px));max-height:calc(100dvh - 70px);display:block;padding:0;background:transparent;color:var(--ink);border-radius:13px;pointer-events:none}
 #bn .build-pop{pointer-events:auto;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:11px;padding:7px;box-shadow:0 6px 24px rgba(0,0,0,.38);display:flex;flex-direction:column;gap:5px;max-height:inherit;overflow-y:auto}
@@ -327,6 +345,39 @@ body.bld #bn .build-pop{background:var(--panel);border:1px solid var(--line);box
 #dock #tabs{display:flex;flex-direction:column;gap:5px;padding:0;border:0;overflow-y:auto;min-height:0;max-height:calc(100dvh - 70px);scrollbar-width:none}
 #dock #tabs button{flex:0 0 38px;width:38px;min-width:38px;height:38px;padding:0;font-size:19px;line-height:1}
 #dock #nb:not([hidden]){position:fixed;left:60px;right:10px;bottom:30px;margin:0;font-size:12px}
+/* Refined, mobile-first opening screen */
+#st{align-items:flex-start;justify-content:center;overflow-y:auto;padding:calc(12px + env(safe-area-inset-top,0px)) 14px calc(14px + env(safe-area-inset-bottom,0px))}
+#st>.starter-shell{width:100%;max-width:560px;gap:12px;margin:auto}
+.starter-brand{text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px}
+.starter-brand img{display:block;width:min(190px,54vw);max-height:112px;object-fit:contain}
+.starter-brand h1{font-size:23px;margin:0;letter-spacing:.2px}
+.starter-brand p{font-size:12px;color:var(--mute);line-height:1.35;margin:0;max-width:420px}
+.starter-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#st .starter-choice{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;max-width:none;min-width:0;min-height:68px;padding:10px 12px;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink)}
+#st .starter-choice strong{font-size:14px}
+#st .starter-choice small{font-size:11px;font-weight:400;line-height:1.3;color:var(--mute)}
+#st .starter-choice.starter-new{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--panel))}
+#st .starter-choice:disabled{opacity:.65;cursor:not-allowed}
+.starter-setup{border:1px solid var(--line);border-radius:13px;background:var(--panel);padding:12px;gap:10px}
+.starter-section-heading{display:flex;flex-direction:column;gap:3px}
+.starter-section-heading>span{font-size:9px;letter-spacing:1.2px;font-weight:900;color:var(--accent)}
+.starter-section-heading>b{font-size:14px}
+.starter-section-heading>small{font-size:11px;line-height:1.35;color:var(--mute)}
+.starter-settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.starter-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+#st .starter-field label{margin:0;font-size:11px}
+#st .starter-field select{font-size:14px;min-height:42px}
+.location-heading{margin-top:2px}
+#sf{display:flex;gap:7px;align-items:stretch}
+#sf input{min-width:0;width:100%;font-size:14px}
+#sf button{min-width:86px;max-width:none}
+#st .pre{max-height:25dvh;overflow:auto}
+#st .pre button{width:100%;text-align:left;min-height:40px;padding:8px 10px}
+#st .warn{font-size:11px;line-height:1.35}
+.starter-footer{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#st .starter-footer button{min-height:38px;padding:7px 10px;font-size:11px;max-width:none}
+#st .starter-save-info{font-size:10px;color:var(--mute);text-align:center}
+@media(max-width:420px){#st{padding-left:10px;padding-right:10px}.starter-brand img{width:min(160px,48vw);max-height:90px}.starter-brand h1{font-size:20px}.starter-setup{padding:10px}.starter-settings-grid{gap:7px}#st .starter-field select{font-size:13px;padding:8px 7px}.starter-choice-grid{gap:7px}}
 </style>
  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
 
@@ -424,6 +475,226 @@ html,body{height:var(--app-height,100%);min-height:0}
  #md .hospital-departments{max-height:54dvh}
 }
 </style>
+<style id="orientation-layout-optimisation">
+/* Consistent viewport sizing and safe-area handling across phones and tablets. */
+html,body{width:100%;min-width:0;min-height:100%;overscroll-behavior:none}
+#mw,#map{min-width:0;min-height:0}
+img,canvas,svg{max-width:100%}
+@media(max-width:700px) and (orientation:portrait){
+ header{min-height:42px}
+ main{height:calc(100dvh - 42px);height:calc(100svh - 42px)}
+ #dock:not(.min){left:6px;right:6px;bottom:calc(6px + env(safe-area-inset-bottom,0px));width:auto;height:min(42dvh,370px);max-height:calc(100dvh - 54px)}
+ #dock.min{left:8px;right:auto;bottom:calc(8px + env(safe-area-inset-bottom,0px));width:auto;height:44px;max-height:44px}
+ #md:not(.help-mode){left:6px;top:46px;width:min(250px,calc(100vw - 12px));max-height:calc(100dvh - 54px)}
+ #md:not(.help-mode) .card{max-height:calc(100dvh - 54px)}
+ #settingsMenu{top:46px;left:6px;width:min(245px,calc(100vw - 12px));max-height:calc(100dvh - 54px)}
+}
+@media(max-width:900px) and (orientation:landscape) and (max-height:600px){
+ html,body{height:100%;height:100dvh;overflow:hidden}
+ header{height:38px;min-height:38px;box-sizing:border-box;padding:2px 6px;gap:4px}
+ .logo{font-size:11px;max-width:120px}
+ .st{font-size:10px;padding:2px 5px}
+ .top-control{width:32px;height:30px;flex-basis:32px;font-size:15px}
+ .speed-control{font-size:11px}
+ main{height:calc(100dvh - 38px);min-height:0}
+ #mw,#map{height:100%;min-height:0}
+ #dock:not(.min){left:auto;right:6px;top:44px;bottom:6px;width:min(310px,40vw);height:auto;max-height:calc(100dvh - 50px);border-radius:12px;overflow:hidden}
+ #dock.min{left:auto;right:8px;top:auto;bottom:8px;width:44px;max-width:44px;height:44px;max-height:44px;border-radius:24px}
+ #ph{min-height:38px;padding:5px 8px;font-size:11px}
+ #dock.min #ph{min-height:44px}
+ #tabs{gap:4px;padding:3px 5px 5px}
+ #tabs button{min-width:42px;min-height:34px;padding:4px 6px;font-size:10px}
+ #pn{min-height:0;overflow-y:auto;padding:5px 7px calc(7px + env(safe-area-inset-bottom,0px));gap:5px;font-size:11px}
+ #pn h3{font-size:12px}
+ #pn button,.row{min-height:32px;font-size:11px}
+ #pn .row{padding:5px 6px}
+ #md:not(.help-mode){left:6px;right:auto;top:44px;bottom:auto;width:min(270px,42vw);max-height:calc(100dvh - 50px);z-index:1400}
+ #md:not(.help-mode) .card{max-height:calc(100dvh - 50px);padding:7px;gap:5px}
+ #md .card .mh{top:-8px;padding:4px 0;font-size:12px}
+ #md .card p{font-size:11px}
+ #md .card button{min-height:32px;padding:5px 7px;font-size:11px}
+ #settingsMenu{top:43px;right:6px;left:auto;width:min(270px,42vw);max-height:calc(100dvh - 49px);padding:7px;gap:6px}
+ .settings-row{min-height:32px;font-size:11px}
+ .settings-row button{min-height:30px;padding:4px 7px}
+ .settings-note{font-size:10px}
+ #bn{left:6px;right:auto;bottom:6px;max-width:min(420px,54vw);font-size:10px}
+ .leaflet-control-zoom{margin-left:6px!important;margin-bottom:6px!important}
+ .leaflet-control-attribution{font-size:8px}
+ #toast{top:4px;left:50%;transform:translateX(-50%);max-width:48vw;font-size:10px}
+ #st{align-items:flex-start;justify-content:flex-start;overflow-y:auto;padding:5px 12px calc(7px + env(safe-area-inset-bottom,0px))}
+ #st>.starter-shell{max-width:820px;margin:auto;display:grid;grid-template-columns:minmax(190px,.75fr) minmax(0,1.4fr);grid-template-areas:"brand choices" "brand setup" "footer setup" "save setup";align-items:start;gap:7px 14px}
+ .starter-brand{grid-area:brand;position:sticky;top:4px}
+ .starter-brand img{width:min(155px,25vw);max-height:76px}
+ .starter-brand h1{font-size:18px}
+ .starter-brand p{font-size:10px}
+ .starter-choice-grid{grid-area:choices;gap:6px}
+ #st .starter-choice{min-height:48px;padding:6px 8px}
+ #st .starter-choice strong{font-size:12px}
+ #st .starter-choice small{font-size:9px}
+ .starter-setup{grid-area:setup;padding:8px;gap:6px}
+ .starter-section-heading>b{font-size:12px}
+ .starter-section-heading>small{font-size:10px}
+ .starter-settings-grid{gap:6px}
+ #st .starter-field label{font-size:10px}
+ #st .starter-field select{min-height:34px;font-size:12px;padding:5px}
+ #sf{gap:5px}
+ #sf input,#sf button{min-height:34px;font-size:12px;padding:5px 7px}
+ #st .pre{max-height:17dvh}
+ #st .pre button{min-height:30px;padding:5px 7px;font-size:11px}
+ .starter-footer{grid-area:footer;flex-direction:column;align-items:stretch;gap:5px}
+ #st .starter-footer button{min-height:30px;font-size:10px;padding:5px}
+ #st .starter-save-info{grid-area:save;font-size:9px}
+ #md.help-mode{padding:5px}
+ #md.help-mode .card{max-height:calc(100dvh - 10px);padding:8px;gap:6px}
+ #md.help-mode .help-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #md.help-mode .help-install-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:701px) and (orientation:portrait){
+ #dock:not(.min){max-height:calc(100dvh - 72px)}
+ #md:not(.help-mode){max-height:calc(100dvh - 64px)}
+ #md:not(.help-mode) .card{max-height:calc(100dvh - 64px)}
+}
+@media(min-width:901px) and (orientation:landscape) and (max-height:700px){
+ #dock:not(.min){height:calc(100dvh - 70px);max-height:calc(100dvh - 70px)}
+ #md:not(.help-mode){max-height:calc(100dvh - 60px)}
+ #md:not(.help-mode) .card{max-height:calc(100dvh - 60px)}
+ #settingsMenu{max-height:calc(100dvh - 60px)}
+}
+@media(max-width:900px) and (orientation:landscape) and (max-height:600px) and (max-width:560px){
+ #st>.starter-shell{grid-template-columns:minmax(130px,.65fr) minmax(0,1.35fr);gap:6px 9px}
+ .starter-brand img{width:min(120px,22vw);max-height:62px}
+ .starter-brand h1{font-size:15px}
+ .starter-brand p{font-size:9px}
+ #st .starter-choice small{font-size:8px}
+ .starter-section-heading>small{font-size:9px}
+ #st .pre{max-height:14dvh}
+}
+</style>
+
+<style id="cross-browser-landscape-scroll-fix">
+/* Final responsive overrides: keep the map clear and every menu independently scrollable. */
+:root{--app-height:100vh}
+@supports(height:100dvh){:root{--app-height:100dvh}}
+html,body{width:100%;min-width:0;min-height:0}
+body{overscroll-behavior-y:none}
+#st{touch-action:pan-y;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;max-height:var(--app-height)}
+#st>.starter-shell{min-width:0}
+#pn,#md,#md .card,#settingsMenu,.build-pop,.pre,.hospital-departments,.staff-assign-options{
+  touch-action:pan-y;
+  overscroll-behavior-y:contain;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-gutter:stable;
+}
+#pn{overflow-x:hidden;overflow-y:auto;max-height:calc(var(--app-height) - 60px)}
+#md:not(.help-mode){overflow-x:hidden;overflow-y:auto;max-height:calc(var(--app-height) - 54px)}
+#md:not(.help-mode) .card{overflow-x:hidden;overflow-y:auto;max-height:calc(var(--app-height) - 54px)}
+#settingsMenu{overflow-x:hidden;overflow-y:auto;max-height:calc(var(--app-height) - 54px)}
+#bn .build-pop{overflow-x:hidden;overflow-y:auto;max-height:calc(var(--app-height) - 60px)}
+/* Landscape layout: bottom toolbar, compact left-side pop-outs and fluid menu typography. */
+@media(max-width:900px) and (orientation:landscape){
+  html,body{height:var(--app-height);overflow:hidden}
+  header{height:38px;min-height:38px;padding:2px 6px;gap:4px}
+  main{height:calc(var(--app-height) - 38px);min-height:0}
+  #mw,#map{height:100%;min-height:0}
+  #dock,#dock:not(.min){
+    position:fixed!important;left:5px!important;right:5px!important;top:auto!important;
+    bottom:calc(4px + env(safe-area-inset-bottom,0px))!important;
+    width:auto!important;height:48px!important;min-height:48px!important;max-height:48px!important;
+    overflow:visible!important;padding:3px 5px!important;display:flex!important;
+    flex-direction:row!important;align-items:center!important;gap:5px!important;
+    z-index:1000!important;
+  }
+  #dock #ph{flex:0 0 34px;width:34px;min-width:34px;height:38px;min-height:38px;padding:2px}
+  #dock #nb{display:none!important}
+  #dock #tabs{
+    display:flex!important;flex:1 1 auto!important;flex-direction:row!important;align-items:center!important;
+    gap:4px!important;width:calc(100% - 40px)!important;max-height:42px!important;
+    overflow-x:auto!important;overflow-y:hidden!important;touch-action:pan-x!important;
+    -webkit-overflow-scrolling:touch;scrollbar-width:thin;min-width:0;
+  }
+  #dock #tabs button{
+    flex:0 0 36px!important;width:36px!important;min-width:36px!important;
+    height:36px!important;min-height:36px!important;padding:2px!important;font-size:16px!important;
+  }
+  #pn{
+    position:absolute!important;left:0!important;right:auto!important;
+    top:auto!important;bottom:calc(51px + env(safe-area-inset-bottom,0px))!important;
+    width:min(232px,68vw)!important;max-width:68vw!important;
+    max-height:calc(var(--app-height) - 100px)!important;
+    overflow-x:hidden!important;overflow-y:auto!important;padding:7px!important;
+    font-size:clamp(10px,1.55vh,12px)!important;line-height:1.28!important;
+  }
+  #pn :is(h1,h2,h3,h4,.mh,.panel-title){font-size:clamp(12px,1.8vh,14px)!important;line-height:1.2!important}
+  #pn :is(p,small,label,.muted,.hint){font-size:clamp(9px,1.35vh,11px)!important;line-height:1.3!important}
+  #pn :is(button,input,select,textarea){font-size:clamp(10px,1.5vh,12px)!important;min-width:0;max-width:100%}
+  #pn :is(button, .row, .item, .card, label){overflow-wrap:anywhere;word-break:normal}
+  #pn :is(input,select,textarea){width:100%;box-sizing:border-box}
+  #md:not(.help-mode){
+    left:6px!important;right:auto!important;top:44px!important;bottom:auto!important;
+    width:min(260px,76vw)!important;max-width:76vw!important;
+    max-height:calc(var(--app-height) - 100px)!important;
+    overflow-x:hidden!important;overflow-y:auto!important;
+  }
+  #md:not(.help-mode) .card{
+    max-height:calc(var(--app-height) - 100px)!important;overflow-x:hidden!important;overflow-y:auto!important;
+    font-size:clamp(10px,1.55vh,12px)!important;line-height:1.3!important;
+  }
+  #md:not(.help-mode) :is(h1,h2,h3,h4,.mh){font-size:clamp(12px,1.8vh,14px)!important;line-height:1.2!important}
+  #md:not(.help-mode) :is(button,input,select,textarea){font-size:clamp(10px,1.5vh,12px)!important;max-width:100%;min-width:0}
+  #settingsMenu{
+    left:auto!important;right:6px!important;top:43px!important;
+    width:min(245px,72vw)!important;max-width:72vw!important;
+    max-height:calc(var(--app-height) - 100px)!important;
+    overflow-x:hidden!important;overflow-y:auto!important;
+    font-size:clamp(10px,1.5vh,12px)!important;line-height:1.3!important;
+  }
+  #settingsMenu :is(h1,h2,h3,h4){font-size:clamp(12px,1.8vh,14px)!important}
+  #settingsMenu :is(button,input,select,textarea){font-size:clamp(10px,1.5vh,12px)!important;max-width:100%;min-width:0}
+  #bn{
+    left:6px!important;right:auto!important;top:44px!important;bottom:auto!important;
+    width:min(245px,72vw)!important;max-width:72vw!important;
+    max-height:calc(var(--app-height) - 100px)!important;overflow-x:hidden!important;overflow-y:auto!important;
+  }
+  #bn .build-pop{
+    max-height:calc(var(--app-height) - 100px)!important;overflow-x:hidden!important;overflow-y:auto!important;
+    font-size:clamp(10px,1.5vh,12px)!important;line-height:1.3!important;
+  }
+  #bn .build-pop :is(button,input,select,textarea){font-size:clamp(10px,1.5vh,12px)!important;min-width:0;max-width:100%}
+  #toast{max-width:48vw;bottom:60px!important}
+  #st{align-items:flex-start!important;justify-content:flex-start!important;overflow-x:hidden!important;overflow-y:auto!important;
+      padding:5px 10px calc(8px + env(safe-area-inset-bottom,0px))!important}
+  #st>.starter-shell{
+    width:100%;max-width:900px;margin:auto;display:grid!important;
+    grid-template-columns:minmax(145px,.7fr) minmax(0,1.3fr);
+    grid-template-areas:"brand choices" "brand setup" "footer setup" "save setup";
+    align-items:start;gap:6px 12px
+  }
+  .starter-brand{grid-area:brand;position:sticky;top:4px}
+  .starter-brand img{width:min(135px,22vw);max-height:68px}
+  .starter-brand h1{font-size:16px}
+  .starter-brand p{font-size:10px;line-height:1.25}
+  .starter-choice-grid{grid-area:choices;gap:5px}
+  #st .starter-choice{min-height:42px;padding:5px 7px}
+  #st .starter-choice strong{font-size:11px}
+  #st .starter-choice small{font-size:9px}
+  .starter-setup{grid-area:setup;padding:7px;gap:6px}
+  .starter-section-heading>b{font-size:12px}
+  .starter-section-heading>small{font-size:9px}
+  .starter-settings-grid{gap:6px}
+  #st .starter-field select,#sf input,#sf button{min-height:32px;font-size:12px;padding:5px 7px}
+  #st .pre{max-height:20vh;max-height:calc(var(--app-height) * .2);overflow-y:auto}
+  #st .pre button{min-height:30px;font-size:10px;padding:5px 7px}
+  .starter-footer{grid-area:footer;flex-direction:column;align-items:stretch;gap:4px}
+  #st .starter-footer button{min-height:30px;font-size:10px;padding:5px}
+  #st .starter-save-info{grid-area:save;font-size:9px}
+}
+/* Scrolling stays available in portrait and in embedded browsers; the map retains its own gestures. */
+@media(max-width:700px) and (orientation:portrait){
+  #st,#pn,#md .card,#settingsMenu,.build-pop{touch-action:pan-y;-webkit-overflow-scrolling:touch}
+}
+.legal-notice{max-width:760px;margin:8px auto 0;padding:0 12px 10px;text-align:center;color:var(--mute);font-size:10px;line-height:1.4}.legal-notice a{color:inherit}
+</style>
+<style>.asset-building-marker{width:42px;height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.65));pointer-events:none}.asset-building-marker img{width:32px;height:30px;object-fit:contain}.asset-building-marker span{padding:1px 3px;border-radius:3px;background:#17202e;color:#fff;font:800 7px/1.1 system-ui,sans-serif;border:1px solid #fff}.cad-v.asset-ready{height:34px;width:40px;flex-direction:column;gap:0;padding:1px}.cad-v.asset-ready img{width:30px;height:19px;object-fit:contain}.cad-v.asset-ready .cad-code{font-size:7px;line-height:8px;padding:0}</style>
 </head>
 <body>
 <header>
@@ -444,6 +715,7 @@ html,body{height:var(--app-height,100%);min-height:0}
 <div class="settings-row"><span>Start over</span><button id="eraseSaveBtn" style="border-color:#c43b3b;color:#c43b3b">Erase all save data</button></div>
 <p class="settings-note">Erasing save data permanently removes the saved game on this device and returns to the start screen.</p>
 <p class="settings-note">Pause and game speed are always available in the top bar.</p>
+<div class="settings-row"><span>About & copyright</span><button id="aboutBtn">View ownership notice</button></div>
 </div>
 </header>
 <main>
@@ -456,18 +728,33 @@ html,body{height:var(--app-height,100%);min-height:0}
 </aside>
 </main>
 <div id="md" hidden></div>
-<div id="st"><div>
-<img src="assets/logo.jpeg" alt="Emergency Dispatch logo" style="display:block;width:min(240px,72vw);max-height:150px;object-fit:contain;margin:0 auto 4px">
-<h1 style="text-align:center">Emergency Dispatch</h1>
-<div class="start-actions"><button type="button" class="pri" id="newGameBtn">New Game</button><button type="button" id="loadGameBtn" hidden>Load Game</button></div>
-<p id="startIntro">Choose your operating area and the first emergency service you want to run. You can build other services as your organisation grows.</p>
-<label for="startService">Starting service</label><select id="startService"><option value="police">Police service</option><option value="fire">Fire and rescue service</option><option value="ems">Ambulance service</option></select>
-<label for="callFrequency">Call frequency</label><select id="callFrequency"><option value="veryquiet">Very Quiet</option><option value="quiet">Quiet</option><option value="normal" selected>Normal</option><option value="busy">Busy</option><option value="verybusy">Very Busy</option></select>
-<form id="sf"><input id="q" placeholder="Search any UK town, village or city" aria-label="Search any UK town, village or city"><button class="pri">Search locations</button></form>
-<p class="mute" style="margin:5px 0">Choose any result, including small towns and villages.</p><div class="pre" id="pre"></div>
+<div id="st"><div class="starter-shell">
+<header class="starter-brand">
+<img src="assets/logo.jpeg" alt="Emergency Dispatch logo">
+<h1>Emergency Dispatcher</h1>
+<p>Build your emergency services network and respond to incidents across the map.</p>
+</header>
+<div class="starter-choice-grid">
+<button type="button" class="starter-choice starter-new" id="newGameBtn"><strong>＋ New Game</strong><small>Set up a new emergency services operation</small></button>
+<button type="button" class="starter-choice starter-load" id="loadGameBtn" disabled><strong>↻ Load Game</strong><small id="loadGameHint">No saved game found on this device</small></button>
+</div>
+<section class="starter-setup" id="startSetup">
+<div class="starter-section-heading"><span>NEW OPERATION</span><b>Set up your starting area</b><small id="startIntro">Choose your first service, call frequency and a real station to begin. You can add other services as you grow.</small></div>
+<div class="starter-settings-grid">
+<div class="starter-field"><label for="startService">Starting service</label><select id="startService"><option value="police">Police service</option><option value="fire">Fire and rescue service</option><option value="ems">Ambulance service</option></select></div>
+<div class="starter-field"><label for="callFrequency">Call frequency</label><select id="callFrequency"><option value="veryquiet">Very Quiet · 4 min</option><option value="quiet">Quiet · 2.5 min</option><option value="normal" selected>Normal · 1.5 min</option><option value="busy">Busy · 55 sec</option><option value="verybusy">Very Busy · 30 sec</option></select></div>
+</div>
+<div class="starter-section-heading location-heading"><span>STARTING LOCATION</span><b>Where will you operate?</b><small>Search for a UK or Irish town, village or city, then choose one of its active stations.</small></div>
+<form id="sf"><input id="q" placeholder="Search town, village or city" aria-label="Search any UK town, village or city"><button class="pri">Search</button></form>
+<div class="pre" id="pre"></div>
 <p class="warn" id="stm"></p>
-<p id="resumeInfo" class="mute" hidden></p>
-<div class="start-actions" style="margin-top:18px"><button type="button" id="deleteSaveMenuBtn" style="border-color:#c43b3b;color:#c43b3b">Delete Save Game</button></div>
+</section>
+<footer class="starter-footer">
+<button type="button" id="helpStartBtn">📖 How to play & install</button>
+<button type="button" id="deleteSaveMenuBtn" disabled>Delete saved game</button>
+</footer>
+<p class="legal-notice">© 2026 BluNovarIX. All rights reserved. Original game code, artwork and written content are protected. Third-party components remain under their own licences.</p>
+<p id="resumeInfo" class="starter-save-info" hidden></p>
 </div></div>
 <script>
 /* @preserve
@@ -478,6 +765,7 @@ html,body{height:var(--app-height,100%);min-height:0}
 </script>
 <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"></script>
 <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
+
 <script>
 const $=s=>document.querySelector(s);
 const T={fire:{n:"Fire",k:"FRS"},police:{n:"Police",k:"PD"},ems:{n:"Ambulance",k:"EMS"},recovery:{n:"Roadside Recovery",k:"REC"}};
@@ -591,7 +879,7 @@ const DISPATCH_BUILDING_LIMIT=5,DISPATCH_CENTRE_COST=9000,DISPATCH_CENTRE_RADIUS
 const SAVE_KEY="emergency-dispatch-save-v1",AUTO_SAVE_KEY="ed-autosave-interval";let autoSaveSeconds=15;let suppressSaveOnExit=false;try{const savedInterval=Number(localStorage.getItem(AUTO_SAVE_KEY));if([5,15,30,60].includes(savedInterval))autoSaveSeconds=savedInterval}catch(e){}let lastAutoSave=0,savingNow=false;
 function saveGame(silent=false){if(suppressSaveOnExit||!map)return false;try{const clean=a=>a.map(({mk,...x})=>x);const payload={version:2,savedAt:Date.now(),state:{...S,dc:clean(S.dc||[]),sel:[...S.sel],st:clean(S.st),vh:clean(S.vh),hosp:clean(S.hosp),prisons:clean(S.prisons||[]),staff:S.staff||[],ms:clean(S.ms),purchased:[...purchasedMissions]},view:{center:map.getCenter(),zoom:map.getZoom()},theme:themeMode};localStorage.setItem(SAVE_KEY,JSON.stringify(payload));lastAutoSave=performance.now();const label="Saved "+new Date(payload.savedAt).toLocaleString();if($("#saveStatus"))$("#saveStatus").textContent=label;if(!silent)toast("Game saved on this device");return true}catch(e){if(!silent)toast("Could not save. Device storage may be full or unavailable.");return false}}
 function readSave(){try{const raw=localStorage.getItem(SAVE_KEY);if(!raw)return null;const data=JSON.parse(raw);return data&&[1,2].includes(data.version)&&data.state&&data.view?data:null}catch(e){return null}}
-function refreshResume(){const data=readSave(),load=$("#loadGameBtn"),info=$("#resumeInfo"),del=$("#deleteSaveMenuBtn");if(load)load.hidden=!data;if(del)del.disabled=!data;if(info){info.hidden=!data;if(data)info.textContent="Saved game available · "+new Date(data.savedAt).toLocaleString()+" · "+data.state.done+" completed calls";}}
+function refreshResume(){const data=readSave(),load=$("#loadGameBtn"),hint=$("#loadGameHint"),info=$("#resumeInfo"),del=$("#deleteSaveMenuBtn");if(load){load.disabled=!data;load.setAttribute("aria-disabled",String(!data));}if(hint)hint.textContent=data?"Saved "+new Date(data.savedAt).toLocaleString()+" · "+(Number(data.state.done)||0)+" completed calls":"No saved game found on this device";if(del)del.disabled=!data;if(info){info.hidden=!data;if(data)info.textContent="Saved game available on this device · "+new Date(data.savedAt).toLocaleString();}}
 function restoreGame(data){Object.assign(S,data.state);S.coins=Math.max(0,Number(data.state.coins)||0);S.events=data.state.events||[];S.eventTimer=Number.isFinite(data.state.eventTimer)?data.state.eventTimer:1800;S.sel=new Set(data.state.sel||[]);S.st=data.state.st||[];S.vh=data.state.vh||[];migrateUnitCallsigns();S.hosp=data.state.hosp||[];S.prisons=data.state.prisons||[];for(const p of S.prisons){p.lv=p.lv||1;p.facilities=p.facilities||[];p.capacity=PRISON_CAPACITY_BY_LEVEL[p.lv]||p.capacity||PRISON_CAPACITY;p.reserved=p.reserved||0}S.staff=data.state.staff||[];S.staffId=data.state.staffId||1;S.ms=data.state.ms||[];S.dc=data.state.dc||[];for(const st of S.st){st.facilities=st.facilities||[];st.cells=st.cells||((st.facilities||[]).includes("Custody suite")?4:0);st.prisoners=st.prisoners||[];st.lv=Math.min(4,Math.max(1,st.lv||2))}delete S.zones;delete S.coverage;delete S.areaOrigin;S.pz=false;S.build=null;S.om=null;S.tab="m";purchasedMissions.clear();for(const id of data.state.purchased||[]){const p=MISSION_PACKS.find(x=>x.id===id);if(p){purchasedMissions.add(id);for(const call of p.calls)if(!SC.some(x=>x[0]===call[0]))SC.push(call)}}}
 let coverageRings=[],placementSites=[],placementIndex=0,placementMarker=null;
 let map,OFF=0,DLA=.006,DLN=.009,baseLayer=null,themeMode="dark";
@@ -661,7 +949,7 @@ function stationRadius(s){return Math.min(6,1.5+Math.max(0,(S.st||[]).length-1)*
 function clearPlacement(){if(placementMarker&&map)map.removeLayer(placementMarker);placementMarker=null;placementSites=[];placementIndex=0;S.build=null;$("#dock")?.classList.remove("placing")}
 function previewBuildSite(index){if(!S.build||!placementSites.length)return;placementIndex=(index+placementSites.length)%placementSites.length;const site=placementSites[placementIndex];if(placementMarker)map.removeLayer(placementMarker);placementMarker=L.marker([site.lat,site.lng],{icon:L.divIcon({className:"",html:'<div class="placement-pin"><span>＋</span></div>',iconSize:[42,48],iconAnchor:[21,42]}),zIndexOffset:2000,interactive:false}).addTo(map);map.flyTo([site.lat,site.lng],Math.max(map.getZoom(),15),{duration:.65});render()}
 function startPlacement(type,size="regular"){clearPlacement();S.tab=null;document.querySelectorAll("#tabs button").forEach(x=>x.classList.remove("on"));$("#dock").classList.add("placing","panel-closed");S.build=type;S.buildSize=size;renderCandidateBuildings();const center=map.getCenter();placementSites=(type==="prison"||type==="recovery")?[{id:type+"-manual",type,lat:center.lat,lng:center.lng,name:"Selected map location",city:"Tap map to move"}]:siteOptions(type);if(!placementSites.length){render();return toast("No active mapped locations found for this service in the current area.")}previewBuildSite(0)}
-function dispatchCentreMarker(dc){dc.mk=L.marker([dc.lat,dc.lng],{icon:icon('<div class="sk" style="background:#6844a8;color:#fff;border:2px solid #fff">DC</div><div class="ml">Dispatch</div>',32,"mk")}).addTo(map).on("click",()=>openDispatchCentreMenu(dc.id));return dc}
+function dispatchCentreMarker(dc){dc.mk=L.marker([dc.lat,dc.lng],{icon:buildingMarkerIcon("dispatch","DC",'<div class="sk">DC</div><div class="ml">Dispatch</div>',40)}).addTo(map).on("click",()=>openDispatchCentreMenu(dc.id));return dc}
 function hasComplexBuilding(){return S.st.some(st=>st.lv>=4)}
 function addDispatchCentre(lat,lng){const dc={id:S.id++,lat,lng,radius:DISPATCH_CENTRE_RADIUS,auto:false};S.dc.push(dc);dispatchCentreMarker(dc);drawCoverage();toast("Dispatch centre built · automatic dispatch is optional and initially disabled");render();return dc}
 function openDispatchCentreMenu(id){const dc=S.dc.find(x=>x.id===id);if(!dc)return;drawCoverage("dc:"+id);const unlocked=hasComplexBuilding();$("#md").hidden=false;$("#md").innerHTML='<div class="card"><div class="mh"><b>Dispatch centre</b><button data-x aria-label="Close">✕</button></div><p class="mute">Coverage radius: '+dc.radius+' km. Calls inside this area can be automatically assigned to the closest available units.</p>'+(unlocked?'<button class="pri" data-dc-toggle="'+dc.id+'">'+(dc.auto?"Disable":"Enable")+' automatic dispatch</button><p class="mute">Automatic dispatch is '+(dc.auto?"enabled":"disabled")+'. You can change this at any time.</p>':'<p class="warn">Automatic dispatch unlocks when you upgrade at least one station to Complex. It will remain off until you choose to enable it.</p>')+'</div>'}
@@ -709,7 +997,14 @@ const asgN=(m,k)=>S.vh.filter(v=>v.mid===m.id&&v.kind===k&&(v.status==="out"||v.
 const asg=m=>S.vh.some(v=>v.mid===m.id&&(v.status==="out"||v.status==="scene"));
 const stat=m=>m.w?"Working "+Math.ceil(m.dur-m.p)+"s":asg(m)?"Units responding":"⏱ "+Math.ceil(m.ttl)+"s";
 const icon=(h,w,cls)=>L.divIcon({className:cls||"",html:h,iconSize:[w,w],iconAnchor:[w/2,w/2]});
-function cadVehicle(k){const u=U[k],code=u.code||k.toUpperCase().slice(0,3);return `<div class="cad-wrap"><div class="cad-v ${u.s}" role="img" aria-label="${u.n}"><span class="cad-code">${code}</span></div></div>`}
+const CAD_ICON_BY_UNIT={tow:"recovery-truck.svg",rec:"heavy-recovery-vehicle.svg",van:"prisoner-transport-van.svg",eng:"fire-engine.svg",lad:"aerial-ladder-platform.svg",wat:"water-tanker.svg",res:"heavy-rescue-unit.svg",cmd:"fire-command-unit.svg",pat:"highways-traffic-officer.svg",mot:"traffic-motorcycle.svg",k9:"dog-support-unit.svg",swat:"armed-response-vehicle.svg",amb:"ambulance.svg",par:"rapid-response-vehicle.svg",ccu:"critical-care-ambulance.svg",hel:"air-ambulance.svg",hart:"hart-response-vehicle.svg",ptv:"ambulance.svg",bari:"critical-care-ambulance.svg",rpu:"roads-policing-unit.svg",pov:"armed-response-vehicle.svg",drn:"police-helicopter.svg",foam:"fire-engine.svg",wru:"lifeboat.svg"};
+const BUILDING_ICON_BY_TYPE={police:"police-station.svg",fire:"fire-station.svg",ems:"ambulance-station.svg",hospital:"hospital-a-and-e.svg",prison:"hm-prison.svg",recovery:"recovery-depot.svg",dispatch:"emergency-control-room.svg"};
+const ICON_URLS=Object.create(null);
+function assetUrl(folder,file){return file?"assets/"+folder+"/"+file:""}
+function buildingMarkerIcon(type,label,fallbackHtml,size=40){const src=assetUrl("buildings",BUILDING_ICON_BY_TYPE[type]);return icon(src?'<div class="asset-building-marker"><img src="'+src+'" alt=""><span class="ml">'+label+'</span></div>':fallbackHtml,size,"mk")}
+function cadVehicle(k,status="idle"){const u=U[k],code=u.code||k.toUpperCase().slice(0,3),src=assetUrl("cad",CAD_ICON_BY_UNIT[k]),responding=status==="out"||status==="scene",flash=responding?" responding":"";return src?'<div class="cad-wrap"><div class="cad-v '+u.s+flash+' asset-ready" role="img" aria-label="'+u.n+'"><img src="'+src+'" alt=""><span class="cad-code">'+code+'</span></div></div>':'<div class="cad-wrap"><div class="cad-v '+u.s+flash+'" role="img" aria-label="'+u.n+'"><span class="cad-code">'+code+'</span></div></div>'}
+function refreshAssetMarkers(){if(!map)return;for(const v of S.vh||[])if(v.mk){v.mk.setIcon(icon(cadVehicle(v.kind,v.status),34,"vm"));v._iconStatus=v.status;}for(const st of S.st||[])if(st.mk)st.mk.setIcon(buildingMarkerIcon(st.type,T[st.type].k,'<div class="sk '+st.type+'">'+T[st.type].k+'</div><div class="ml"></div>',40));for(const h of S.hosp||[])if(h.mk)h.mk.setIcon(buildingMarkerIcon("hospital","A&E",'<div class="sk ems">H</div><div class="ml">A&E</div>',40));for(const p of S.prisons||[])if(p.mk)p.mk.setIcon(buildingMarkerIcon("prison","HMP",'<div class="sk">HMP</div><div class="ml">Prison</div>',40));for(const dc of S.dc||[])if(dc.mk)dc.mk.setIcon(buildingMarkerIcon("dispatch","DC",'<div class="sk">DC</div><div class="ml">Dispatch</div>',40))}
+function loadIconAssets(){refreshAssetMarkers()}
 function updateCadZoom(){if(!map)return;const z=map.getZoom(),scale=Math.max(.25,Math.min(.68,.5+(z-13)*.055)),label=z<=10?0:Math.max(.5,Math.min(.85,.78+(z-13)*.025));map.getContainer().style.setProperty("--marker-scale",scale.toFixed(2));map.getContainer().style.setProperty("--label-scale",label.toFixed(2));map.getContainer().querySelectorAll(".mk .ml").forEach(e=>e.style.display=z<=10?"none":"")}
 const SOUND_ALERT_KEY="ed_sound_alerts";
 let soundAlerts=true,alertAudio=null;
@@ -772,9 +1067,9 @@ function migrateUnitCallsigns(){
 function addV(s,k){const v={id:S.id++,kind:k,type:U[k].s,sid:s.id,lat:s.lat,lng:s.lng,status:"idle",mid:null,path:null,name:"",callsign:"",hid:true,o:-1};
 v.mk=L.marker([s.lat,s.lng],{icon:icon(cadVehicle(k),34,"vm"),interactive:false,zIndexOffset:500}).addTo(map);v.mk.getElement().style.display="none";S.vh.push(v);renumberStationVehicles(s);autoAssignStationStaff(s.id)}
 function addS(type,lat,lng,nv,site,size="regular"){const n=S.st.filter(s=>s.type===type).length+1,lv=({small:1,regular:2,large:3,complex:4}[size]||2);if(lv===4&&!complexAllowed(type,lat,lng))return toast("Another "+T[type].n.toLowerCase()+" complex is already within "+COMPLEX_EXCLUSION_KM+" km.");const s={id:S.id++,type,lat,lng,lv,name:site?siteLabel(site):T[type].n+" "+n,siteId:site?.id||null,facilities:[],cells:0,cellsReserved:0,prisoners:[],autoHire:false,autoHireTimer:STAFF_AUTO_HIRE_INTERVAL};
-s.mk=L.marker([lat,lng],{icon:icon(`<div class="sk ${type}">${T[type].k}</div><div class="ml"></div>`,26,"mk")}).addTo(map).on("click",()=>openStationMenu(s.id));S.st.push(s);for(let i=0;i<nv;i++){addV(s,BASE[type]);const v=S.vh[S.vh.length-1],role={police:"Police officer",fire:"Firefighter",ems:"Ambulance clinician",recovery:"Recovery operator"}[type]||"Staff";for(let j=0;j<requiredCrew(v);j++)S.staff.push({id:S.staffId++,stationId:s.id,vehicleId:null,role,name:newStaffName(s.id),trained:[],experience:0,shift:"Day"});autoAssignStationStaff(s.id)}}
-function addPrison(lat,lng,site){const n=(S.prisons||[]).length+1,p={id:S.id++,lat,lng,name:site?siteLabel(site):"Prison "+n,siteId:site?.id||null,lv:1,capacity:PRISON_CAPACITY,prisoners:[],reserved:0,facilities:[]};p.mk=L.marker([lat,lng],{icon:icon('<div class="sk" style="background:#555;color:#fff;border:2px solid #ddd;font-size:19px">▥</div><div class="ml">Prison</div>',30,"mk")}).addTo(map).on("click",()=>openPrisonMenu(p.id));S.prisons.push(p);return p}
-function addH(lat,lng,site){const n=S.hosp.length+1,h={id:S.id++,lat,lng,lv:1,name:site?siteLabel(site):"Hospital "+n,siteId:site?.id||null,facilities:["A&E department"],treated:0,patients:[],reserved:0};h.mk=L.marker([lat,lng],{icon:icon('<div class="sk" style="background:#fff;color:#d62828;border:2px solid #d62828;font-size:22px;font-weight:900">✚</div><div class="ml">Hospital</div>',30,"mk")}).addTo(map).on("click",()=>openHospitalMenu(h.id));S.hosp.push(h);return h}
+s.mk=L.marker([lat,lng],{icon:buildingMarkerIcon(type,T[type].k,`<div class="sk ${type}">${T[type].k}</div><div class="ml"></div>`,40)}).addTo(map).on("click",()=>openStationMenu(s.id));S.st.push(s);for(let i=0;i<nv;i++){addV(s,BASE[type]);const v=S.vh[S.vh.length-1],role={police:"Police officer",fire:"Firefighter",ems:"Ambulance clinician",recovery:"Recovery operator"}[type]||"Staff";for(let j=0;j<requiredCrew(v);j++)S.staff.push({id:S.staffId++,stationId:s.id,vehicleId:null,role,name:newStaffName(s.id),trained:[],experience:0,shift:"Day"});autoAssignStationStaff(s.id)}}
+function addPrison(lat,lng,site){const n=(S.prisons||[]).length+1,p={id:S.id++,lat,lng,name:site?siteLabel(site):"Prison "+n,siteId:site?.id||null,lv:1,capacity:PRISON_CAPACITY,prisoners:[],reserved:0,facilities:[]};p.mk=L.marker([lat,lng],{icon:buildingMarkerIcon("prison","HMP",'<div class="sk" style="background:#555;color:#fff;border:2px solid #ddd;font-size:19px">▥</div><div class="ml">Prison</div>',40)}).addTo(map).on("click",()=>openPrisonMenu(p.id));S.prisons.push(p);return p}
+function addH(lat,lng,site){const n=S.hosp.length+1,h={id:S.id++,lat,lng,lv:1,name:site?siteLabel(site):"Hospital "+n,siteId:site?.id||null,facilities:["A&E department"],treated:0,patients:[],reserved:0};h.mk=L.marker([lat,lng],{icon:buildingMarkerIcon("hospital","A&E",'<div class="sk" style="background:#fff;color:#d62828;border:2px solid #d62828;font-size:22px;font-weight:900">✚</div><div class="ml">Hospital</div>',40)}).addTo(map).on("click",()=>openHospitalMenu(h.id));S.hosp.push(h);return h}
 function incidentGlyph(m){const t=(m.title||"").toLowerCase();let symbol='<path d="M20 5c-6 8-8 12-4 19 4 7 16 5 16-4 0-6-5-12-8-15 0 5-2 7-4 9 1-4 0-7 0-9Z" fill="#f97316" stroke="#9a3412" stroke-width="2"/>';if(/collision|vehicle|traffic|breakdown/.test(t))symbol='<path d="M7 23l4-9h19l5 9v9H7z" fill="#38bdf8" stroke="#075985" stroke-width="2"/><circle cx="14" cy="31" r="3" fill="#1e293b"/><circle cx="28" cy="31" r="3" fill="#1e293b"/>';else if(/cardiac|medical|injur|overdose/.test(t))symbol='<rect x="8" y="8" width="26" height="26" rx="5" fill="#dc2626"/><path d="M19 12h5v7h7v5h-7v7h-5v-7h-7v-5h7z" fill="#fff"/>';else if(/police|burglary|assault|suspect|disorder|package/.test(t))symbol='<path d="M21 5l13 5v9c0 8-6 13-13 17C14 32 8 27 8 19v-9z" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/><path d="M21 13v12m-6-6h12" stroke="#fff" stroke-width="3"/>';else if(/water|flood|river|rescue/.test(t))symbol='<path d="M5 18q5-5 10 0t10 0 10 0M5 27q5-5 10 0t10 0 10 0" fill="none" stroke="#0284c7" stroke-width="3"/>';else if(/gas|chemical|spill|hazard/.test(t))symbol='<path d="M16 5h10m-8 0v10L9 30q-2 4 4 4h16q5 0 3-5L22 15V5" fill="#facc15" stroke="#854d0e" stroke-width="2"/>';else if(/missing|search|hiker|person/.test(t))symbol='<circle cx="17" cy="13" r="5" fill="#fbbf24"/><path d="M8 32q1-11 9-11t9 11" fill="#16a34a"/><circle cx="29" cy="25" r="8" fill="none" stroke="#334155" stroke-width="3"/>';else if(/aircraft|airport/.test(t))symbol='<path d="M21 4l4 2 2 12 11 7v4l-12-3-2 9-3 1-3-11-10-3v-3l11 1z" fill="#64748b"/>';else if(/building|collapse|trapped/.test(t))symbol='<path d="M8 34V10l13-6 13 6v24z" fill="#94a3b8" stroke="#334155" stroke-width="2"/>';const services=[...new Set(Object.keys(m.need||{}).map(k=>U[k]?.s).filter(Boolean))];const colors={fire:"#dc2626",police:"#2563eb",ems:"#16a34a"};const dots=services.map((v,i)=>'<circle cx="'+(10+i*8)+'" cy="39" r="3" fill="'+(colors[v]||"#64748b")+'" stroke="#fff"/>').join("");return '<svg viewBox="0 0 44 44" width="40" height="40" xmlns="http://www.w3.org/2000/svg"><circle cx="22" cy="21" r="19" fill="#fff" stroke="#1e293b" stroke-width="2"/>'+symbol+dots+'</svg>'}
 const PATIENT_RULES={
  "Cardiac arrest":{category:"Cardiac emergency",department:"Cardiology"},
@@ -993,6 +1288,7 @@ function openHospitalUpgrade(h){
  $("#md").innerHTML=`<div class="card"><div class="mh"><b>Expand ${h.name} · Level ${next}</b><button data-x aria-label="Close">✕</button></div><p>Choose the new hospital facility. Cost: <b>${fm(HOSPITAL_UP[h.lv])}</b>.</p>${choices.map((c,i)=>`<div class="purchase-option"><b>${c.name}</b><button data-huc="${h.id}:${i}">Purchase facility · ${fm(HOSPITAL_UP[h.lv])}</button></div>`).join("")}</div>`;
 }
 function render(){
+for(const v of S.vh){if(v.mk&&v._iconStatus!==v.status){v.mk.setIcon(icon(cadVehicle(v.kind,v.status),34,"vm"));v._iconStatus=v.status;}}
 $("#cr").textContent=fm(S.cr);$("#coins").textContent="🪙 "+(S.coins||0);$("#score").textContent="REP "+S.score;$("#cc").textContent=S.ms.length+(S.ms.length===1?" call":" calls");$("#dn").textContent="✔ "+S.done+(S.fail?"  ✖ "+S.fail:"");
 $("#av").innerHTML="Units ready "+S.vh.filter(ok).length+"/"+S.vh.length;
 for(const s of S.st){const vs=S.vh.filter(v=>v.sid===s.id);s.mk.getElement().querySelector(".ml").textContent="L"+s.lv+" "+vs.filter(v=>v.status==="idle").length+"/"+vs.length}
@@ -1037,7 +1333,7 @@ function dispatchViewTabs(){
  return '<nav class="dispatch-tabs" aria-label="Dispatch call status">'+items.map(([id,label])=>'<button type="button" data-dispatch-view="'+id+'" class="'+(dispatchView===id?'on':'')+'">'+label+' <small>'+dispatchCallsForView(id).length+'</small></button>').join("")+'</nav>';
 }
 function openD(id){const call=S.ms.find(x=>x.id===Number(id));if(!call){toast("That call is no longer active. The call list has been refreshed.");render();return}S.om=call.id;S.sel=new Set();drawD();}
-function closeD(){S.om=null;S.sel=new Set();$("#md").hidden=true;$("#md").innerHTML="";drawCoverage()}
+function closeD(){S.om=null;S.sel=new Set();$("#md").hidden=true;$("#md").classList.remove("help-mode");$("#md").innerHTML="";drawCoverage()}
 function drawDispatchWindow(){
  const list=dispatchCallsForView(dispatchView);
  const heading={new:"New calls awaiting dispatch",responding:"Calls with units responding",attendance:"Calls with units in attendance"}[dispatchView];
@@ -1060,7 +1356,7 @@ function dispatchSelected(callId){const call=S.ms.find(x=>x.id===Number(callId))
 function listHtmlPlaceholder(m,A,workingHtml,sn,miss){
  const list=dispatchCallsForView(dispatchView);
  const listHtml='<section class="dispatch-call-list"><h3>'+({new:"New calls awaiting dispatch",responding:"Calls with units responding",attendance:"Calls with units in attendance"}[dispatchView])+'</h3>'+(list.length?list.map(c=>'<button type="button" class="row" data-open-call="'+c.id+'"><span><b>'+c.title+'</b><small class="mute"> · #'+c.id+'</small></span><span class="mute">'+S.vh.filter(v=>v.mid===c.id&&(v.status==="out"||v.status==="scene")).length+' units</span></button>').join(""):'<p class="mute">No calls in this category.</p>')+'</section>';
- return '<p>'+m.desc+'</p>'+(m.patient?'<p class="mute">Patient category: <b>'+m.patient.category+'</b> · Required hospital facility: <b>'+m.patient.department+'</b>. A suitable hospital place has been reserved.</p>':"")+(m.prisoner?'<p class="mute">Prisoner transport: '+m.prisoner.description+' A custody cell has been reserved.</p>':"")+'<div class="cs">'+NK(m).map(k=>'<span class="chip '+U[k].s+'">'+menuIcon(k)+' '+U[k].n+' '+(asgN(m,k)+sn(k))+'/'+m.need[k]+'</span>').join("")+'</div><h3>Crews assigned to this incident</h3>'+workingHtml+(m.w?'<p class="mute">Incident work in progress · '+Math.ceil(Math.max(0,m.dur-m.p))+' seconds remaining.</p><button data-complete-call="'+m.id+'">Complete call now · '+callCoinCost(m)+' coins</button>':"")+miss.map(t=>'<p class="warn">'+t+'</p>').join("")+'<div class="ul">'+A.map(o=>'<button class="row '+o.v.type+(S.sel.has(o.v.id)?" on":"")+'" data-pick="'+o.v.id+'"><span>'+menuIcon(o.v.kind)+' '+o.v.name+'<small class="mute"> · '+(o.v.callsign||unitTypeCode(o.v.kind))+'</small></span><span class="mute">'+(o.v.status==="idle"?"Available · at station":"Available · returning to station")+', '+Math.ceil(o.e)+'s away</span></button>').join("")+'</div><div class="act"><button data-auto>Auto-pick</button>'+(asg(m)?'<button data-recall>Recall units</button>':"")+'<button class="pri" data-go '+(S.sel.size?"":"disabled")+'>Dispatch '+(S.sel.size||"")+'</button></div>'+listHtml;
+ return '<p>'+m.desc+'</p>'+(m.patient?'<p class="mute">Patient category: <b>'+m.patient.category+'</b> · Required hospital facility: <b>'+m.patient.department+'</b>. A suitable hospital place has been reserved.</p>':"")+(m.prisoner?'<p class="mute">Prisoner transport: '+m.prisoner.description+' A custody cell has been reserved.</p>':"")+'<div class="cs">'+NK(m).map(k=>'<span class="chip '+U[k].s+'">'+menuIcon(k)+' '+U[k].n+' '+(asgN(m,k)+sn(k))+'/'+m.need[k]+'</span>').join("")+'</div><h3>Crews assigned to this incident</h3>'+workingHtml+(m.w?'<p class="mute">Incident work in progress · '+Math.ceil(Math.max(0,m.dur-m.p))+' seconds remaining.</p><button data-complete-call="'+m.id+'">Complete call now · '+callCoinCost(m)+' coins</button>':"")+miss.map(t=>'<p class="warn">'+t+'</p>').join("")+'<h3>Available vehicles · nearest first</h3><p class="mute">Select each vehicle you want to send. Nothing is dispatched until you press Dispatch.</p><div class="ul">'+A.map(o=>'<button class="row '+o.v.type+(S.sel.has(o.v.id)?" on":"")+'" data-pick="'+o.v.id+'"><span>'+menuIcon(o.v.kind)+' '+o.v.name+'<small class="mute"> · '+(o.v.callsign||unitTypeCode(o.v.kind))+'</small></span><span class="mute">'+(o.v.status==="idle"?"At station":"Returning to station")+', '+(hav([o.v.lat,o.v.lng],[m.lat,m.lng])/1000).toFixed(1)+' km · '+Math.ceil(o.e)+'s ETA</span></button>').join("")+'</div><div class="act"><button data-auto>Auto-pick</button>'+(asg(m)?'<button data-recall>Recall units</button>':"")+'<button class="pri" data-go '+(S.sel.size?"":"disabled")+'>Dispatch '+(S.sel.size||"")+'</button></div>'+listHtml;
 }
 
 function adminMissionCatalog(){return [...SC,...MISSION_PACKS.flatMap(pack=>pack.calls)].filter((sc,i,all)=>all.findIndex(x=>x[0]===sc[0])===i)}
@@ -1160,11 +1456,39 @@ else if(d.go!==undefined&&m){dispatchSelected(m.id)}});
 $("#soundAlerts").checked=soundAlerts;$("#soundAlerts").onchange=e=>{soundAlerts=e.target.checked;try{localStorage.setItem(SOUND_ALERT_KEY,soundAlerts?"on":"off")}catch(err){}if(soundAlerts){playAlert("new");toast("Sound alerts enabled")}else toast("Sound alerts muted")};
 $("#missionFrequency").value=S.frequency||"normal";$("#missionFrequency").onchange=e=>{S.frequency=e.target.value;S.spawn=missionSpawnInterval();saveGame(true);toast("Mission frequency updated · "+Math.round(S.spawn)+" seconds between calls")};
  $("#adminToolsBtn").onclick=()=>{closeSettings();openAdminPanel()};
- $("#tutorialBtn").onclick=()=>{$("#md").hidden=false;$("#md").innerHTML='<div class="card"><div class="mh"><b>Emergency Dispatcher · Quick tutorial</b><button data-x aria-label="Close">✕</button></div><ol><li>Choose your starting service and an active mapped station.</li><li>Use the left-side service tabs to view calls, stations, units, hospitals and prisons.</li><li>Open a call, select the nearest available units or use Auto-pick, then dispatch.</li><li>Build small or regular stations from mapped locations. Expand them to large and complex as your organisation grows.</li><li>Buy custody cells at police stations and build a prison to enable prisoner transfers.</li><li>Hire staff, allocate them to vehicles and install a Crew training room to train specialist skills.</li><li>Adjust mission frequency in Settings. Your progress autosaves on this device.</li></ol></div>'};
+ let installPromptEvent=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPromptEvent=e;const btn=$("#installHelpBtn");if(btn)btn.hidden=false});
+window.addEventListener("appinstalled",()=>{installPromptEvent=null;const btn=$("#installHelpBtn");if(btn){btn.hidden=false;btn.disabled=true;btn.textContent="App installed"}});
+function openHelpScreen(){
+ closeSettings();
+ const panel=$("#md");panel.classList.add("help-mode");panel.hidden=false;
+ panel.innerHTML=`<div class="card"><div class="mh"><b>Emergency Dispatcher · Player guide</b><button data-x aria-label="Close guide">✕</button></div>
+ <p class="help-intro">A quick guide to running your emergency services network. You can reopen this guide at any time from Settings.</p>
+ <div class="help-grid">
+ <section class="help-section"><h3>1. Start your service</h3><p>Choose Police, Fire or Ambulance, set the call frequency and select a real mapped station in your chosen town or city. Your first station is the base for your new organisation. You can add other services later.</p></section>
+ <section class="help-section"><h3>2. Read the map and menus</h3><p>The left-side icons open service and management panels. Use them to view calls, stations, vehicles, hospitals, prisons, upgrades and mission options. Tap map markers to inspect individual locations.</p></section>
+ <section class="help-section"><h3>3. Respond to incidents</h3><p>Open a new call from its map marker or the calls panel. Available vehicles are listed nearest-first with distance and estimated arrival time. Select the units you want, then press Dispatch. Auto-pick is an optional shortcut; nothing is sent by manual selection alone.</p></section>
+ <section class="help-section"><h3>4. Build your network</h3><p>Use the Buildings panel to choose a service and preview mapped sites before buying. Grey map locations are available to purchase; your owned buildings remain visible. Select a station to manage its vehicles, staff, facilities and upgrades.</p></section>
+ <section class="help-section"><h3>5. Vehicles, crews and training</h3><p>Buy vehicles at suitable stations, hire staff and assign crew to units. Specialist vehicles need the appropriate trained staff and facilities. Use training facilities to unlock skills such as armed response and dog handling.</p></section>
+ <section class="help-section"><h3>6. Hospitals and custody</h3><p>Hospitals can be expanded with treatment departments to handle different patient types. Police stations can be fitted with custody cells, and prisons provide facilities for prisoner transfers. Check that the required destination is available before sending transport units.</p></section>
+ <section class="help-section"><h3>7. Progress and special missions</h3><p>Complete calls to earn credits, coins and reputation. Use these to expand stations, buy units and unlock further options. Mission frequency can be changed in Settings. Some specialist incidents require specific vehicles, facilities or trained crews.</p></section>
+ <section class="help-section"><h3>8. Dispatch Centre</h3><p>A Dispatch Centre becomes available after you own enough buildings. Automatic dispatch is an optional feature: upgrade a station to Complex, then enable automatic dispatch from the Dispatch Centre menu. It only covers calls within its marked area.</p></section>
+ </div>
+ <section class="help-section"><h3>Saving your game</h3><p>Your game autosaves on this device at the interval shown in Settings (15 seconds by default). You can also open Settings → Save game → Save now. Saves are stored in this browser on this device; they do not automatically transfer to another phone, tablet or computer. Avoid private/incognito browsing and do not clear the browser's site data if you want to keep your save.</p></section>
+ <section class="help-section"><h3>Save Emergency Dispatcher as an app</h3><p>Install it from the browser so it gets its own home-screen icon and opens in a standalone app-style window. If the game was opened inside WhatsApp, Facebook or another app, first open the link in your normal browser.</p>
+ <div class="help-install-steps"><div><h3>Android phones and tablets</h3><ol><li>Open this game in Chrome.</li><li>Tap the three-dot menu in the top corner.</li><li>Choose Install app, or Add to Home screen.</li><li>Confirm Install or Add. Find the icon on your home screen or app list.</li></ol></div><div><h3>iPhone and iPad</h3><ol><li>Open this game in Safari.</li><li>Tap the Share button.</li><li>Choose Add to Home Screen. If needed, scroll down the Share menu.</li><li>Tap Add. Open the new icon from your home screen.</li></ol></div></div>
+ <button type="button" class="pri" id="installHelpBtn" hidden>Install Emergency Dispatcher</button>
+ <p class="help-intro">If no Install button appears above, use the browser menu steps. The game still works in the browser if installation is unavailable.</p></section>
+ </div>`;
+ const installBtn=$("#installHelpBtn");
+ if(installBtn){installBtn.hidden=!installPromptEvent;installBtn.onclick=async()=>{if(!installPromptEvent)return;const promptEvent=installPromptEvent;installPromptEvent=null;await promptEvent.prompt();const choice=await promptEvent.userChoice;if(choice?.outcome==="accepted"){installBtn.disabled=true;installBtn.textContent="Installation accepted"}else installBtn.hidden=true}}
+}
+$("#tutorialBtn").onclick=openHelpScreen;
  $("#themeBtn").onclick=()=>setTheme(themeMode==="dark"?"light":"dark");setTheme(themeMode);
 function closeSettings(){const m=$("#settingsMenu");m.hidden=true;$("#settingsBtn").setAttribute("aria-expanded","false")}
 $("#settingsBtn").onclick=()=>{const m=$("#settingsMenu");m.hidden=!m.hidden;$("#settingsBtn").setAttribute("aria-expanded",String(!m.hidden))};
 $("#settingsClose").onclick=closeSettings;
+$("#aboutBtn").onclick=()=>{closeSettings();const m=$("#md");m.hidden=false;m.innerHTML='<div class="card"><div class="mh"><b>About & copyright</b><button data-x aria-label="Close">✕</button></div><h3>Emergency Dispatcher</h3><p><b>© 2026 BluNovarIX. All rights reserved.</b></p><p>Emergency Dispatcher is an independently developed game. Its original source code, original artwork, graphics, branding, interface artwork and written content are protected by applicable intellectual property laws. No permission is granted to copy, reproduce, redistribute, adapt or commercially exploit those original materials without prior written permission, except where permitted by law.</p><p>The game is currently owned personally by its individual creator. BluNovarIX is the creator’s public-facing identity and intended brand, not a separate company.</p><p>Third-party libraries, map services, map data and other external materials remain the property of their respective owners and are governed by their own licences and terms. This notice does not claim ownership of those materials.</p><p>For permissions relating to original Emergency Dispatcher material, contact the creator through the official BluNovarIX channel.</p></div>'};
 document.addEventListener("change",e=>{if(e.target.id==="adminService"){openAdminPanel();return}const type=e.target.dataset.mapFilter;if(type){candidateVisible[type]=e.target.checked;renderCandidateBuildings()}});
 $("#saveGameBtn").onclick=()=>saveGame(false);
 $("#exitGameBtn").onclick=()=>{if(!confirm("Save your progress and return to the opening menu? You can close this browser tab yourself if you want to leave the game completely."))return;S.pz=true;$("#pz").textContent="▶";const saved=saveGame(true);if(!saved){S.pz=false;$("#pz").textContent="⏸";return alert("Your game could not be saved. Please use Save now and check your device storage before exiting.");}location.reload();};
@@ -1231,7 +1555,13 @@ pre.innerHTML=CITIES.map(c=>`<button type="button" data-c="${c[1]},${c[2]}">${c[
 refreshResume();
 $("#loadGameBtn").onclick=()=>{const data=readSave();if(data){$("#callFrequency").value=SPAWN_RULES[data.state.frequency]?data.state.frequency:"normal";begin(data.state.c[0],data.state.c[1],data)}else refreshResume()};
 $("#deleteSaveMenuBtn").onclick=deleteSavedGame;
-$("#newGameBtn").onclick=()=>{$("#startIntro").textContent="Choose your starting service and location to begin a new game.";$("#startService").focus();$("#startService").scrollIntoView({behavior:"smooth",block:"center"})};
+$("#newGameBtn").onclick=()=>{$("#startIntro").textContent="Choose your first service and call frequency, then search for a town and select an active station.";$("#startSetup").classList.add("starter-setup-active");$("#startService").focus();$("#startService").scrollIntoView({behavior:"smooth",block:"center"})};
+$("#helpStartBtn").onclick=openHelpScreen;
+let layoutResizeFrame=0;
+function refreshViewportLayout(){if(layoutResizeFrame)return;layoutResizeFrame=requestAnimationFrame(()=>{layoutResizeFrame=0;const vv=window.visualViewport;const h=vv&&Math.abs(vv.scale-1)<.01?vv.height:window.innerHeight;if(Number.isFinite(h)&&h>0)document.documentElement.style.setProperty("--app-height",Math.round(h)+"px");if(map){map.invalidateSize({pan:false});const gl=baseLayer&&baseLayer.getMaplibreMap&&baseLayer.getMaplibreMap();if(gl&&typeof gl.resize==="function")gl.resize();if(typeof updateCadZoom==="function")updateCadZoom();}})}
+window.addEventListener("resize",refreshViewportLayout,{passive:true});
+window.addEventListener("orientationchange",()=>setTimeout(refreshViewportLayout,180),{passive:true});
+if(window.visualViewport)window.visualViewport.addEventListener("resize",refreshViewportLayout,{passive:true});
 window.addEventListener("pagehide",()=>saveGame(true));document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")saveGame(true)});
 $("#sf").onsubmit=async e=>{
  e.preventDefault();const q=$("#q").value.trim();if(!q)return;
@@ -1246,24 +1576,26 @@ $("#sf").onsubmit=async e=>{
  }catch(x){pre.replaceChildren();$("#stm").textContent="Location search could not connect. Check your connection and try again."}
 };
 let last, lastDraw=0;
-function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;if(!S.pz){const visualDt=dt*S.sp;step(dt,visualDt);S.spawn-=dt;if(S.spawn<=0){const created=spawn();S.spawn=created?missionSpawnInterval()*(.9+Math.random()*.2):10}}if(t-lastAutoSave>autoSaveSeconds*1000)saveGame(true);if(t-lastDraw>=80){draw();lastDraw=t}requestAnimationFrame(loop)}
+function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;if(map&&!S.pz){const visualDt=dt*S.sp;step(dt,visualDt);S.spawn-=dt;if(S.spawn<=0){const created=spawn();S.spawn=created?missionSpawnInterval()*(.9+Math.random()*.2):10}}if(t-lastAutoSave>autoSaveSeconds*1000)saveGame(true);if(t-lastDraw>=80){draw();lastDraw=t}requestAnimationFrame(loop)}
 async function begin(lat,lng,saved=null,startingSite=null){
-if(map||begin.b)return;if(!saved&&!startingSite){$("#stm").textContent="Please choose one of the real mapped stations before starting.";return}if(saved){restoreGame(saved);setTheme(saved.theme||"dark")}else{S.service=$("#startService").value||"police"}const chosenFrequency=$("#callFrequency").value;S.frequency=SPAWN_RULES[chosenFrequency]?chosenFrequency:"normal";S.spawn=missionSpawnInterval();$("#missionFrequency").value=S.frequency;begin.b=1;$("#stm").textContent="Loading real-world station locations...";try{await loadFacilityData()}catch(err){begin.b=0;$("#stm").textContent="Could not load the real-world station data. Please check your connection and try again.";return}$("#stm").textContent="Loading map...";OFF=!(await probe());DLN=DLA/Math.cos(lat*Math.PI/180);S.c=sn([startingSite?startingSite.lat:lat,startingSite?startingSite.lng:lng]);if(!saved)S.zones=[];S.areaOrigin=0;$("#st").hidden=true;
+if(map||begin.b)return;if(!saved&&!startingSite){$("#stm").textContent="Please choose one of the real mapped stations before starting.";return}if(saved){restoreGame(saved);setTheme(saved.theme||"dark");S.frequency=SPAWN_RULES[S.frequency]?S.frequency:"normal"}else{S.service=$("#startService").value||"police";const chosenFrequency=$("#callFrequency").value;S.frequency=SPAWN_RULES[chosenFrequency]?chosenFrequency:"normal"}S.spawn=missionSpawnInterval();$("#missionFrequency").value=S.frequency;begin.b=1;$("#stm").textContent="Loading real-world station locations...";try{await loadFacilityData()}catch(err){begin.b=0;$("#stm").textContent="Could not load the real-world station data. Please check your connection and try again.";return}$("#stm").textContent="Loading map...";OFF=!(await probe());DLN=DLA/Math.cos(lat*Math.PI/180);S.c=sn([startingSite?startingSite.lat:lat,startingSite?startingSite.lng:lng]);if(!saved)S.zones=[];S.areaOrigin=0;$("#st").hidden=true;
 map=L.map("map",{preferCanvas:true,fadeAnimation:false,zoomAnimation:false,markerZoomAnimation:false}).setView(S.c,13);
 map.zoomControl.setPosition("bottomleft");
 coverageRings=[];if(saved){map.setView(saved.view.center,saved.view.zoom)}
 if(OFF)drawGrid();else{try{baseLayer=L.maplibreGL({style:mapStyle(themeMode),attribution:"OpenFreeMap © OpenMapTiles Data from OpenStreetMap"}).addTo(map);const gl=baseLayer.getMaplibreMap();gl.on("error",e=>{if(e?.error)console.warn("OpenFreeMap map error",e.error)})}catch(err){OFF=true;drawGrid();netWarn("off")}}
 map.on("zoomend",updateCadZoom);updateCadZoom();map.on("moveend",renderCandidateBuildings);map.on("zoomend",renderCandidateBuildings);renderCandidateBuildings();map.on("click",e=>{if(S.build==="prison"||S.build==="recovery"){placementSites=[{id:S.build+"-manual",type:S.build,lat:e.latlng.lat,lng:e.latlng.lng,name:"Selected map location",city:""}];placementIndex=0;previewBuildSite(0)}else if(S.build)toast("Use Previous and Next to compare mapped locations")});
 if(saved){
- for(const st of S.st){st.mk=L.marker([st.lat,st.lng],{icon:icon(`<div class="sk ${st.type}">${T[st.type].k}</div><div class="ml"></div>`,26,"mk")}).addTo(map).on("click",()=>openStationMenu(st.id))}
+ for(const st of S.st){st.mk=L.marker([st.lat,st.lng],{icon:buildingMarkerIcon(st.type,T[st.type].k,`<div class="sk ${st.type}">${T[st.type].k}</div><div class="ml"></div>`,40)}).addTo(map).on("click",()=>openStationMenu(st.id))}
  for(const dc of (S.dc||[]))dispatchCentreMarker(dc);
- for(const p of (S.prisons||[])){p.mk=L.marker([p.lat,p.lng],{icon:icon('<div class="sk" style="background:#555;color:#fff;border:2px solid #ddd">HMP</div><div class="ml">Prison</div>',30,"mk")}).addTo(map).on("click",()=>openPrisonMenu(p.id))}
- for(const h of S.hosp){h.mk=L.marker([h.lat,h.lng],{icon:icon('<div class="sk ems">H</div><div class="ml">A&E</div>',30,"mk")}).addTo(map).on("click",()=>openHospitalMenu(h.id))}
- for(const v of S.vh){v.mk=L.marker([v.lat,v.lng],{icon:icon(cadVehicle(v.kind),34,"vm"),interactive:false,zIndexOffset:500}).addTo(map);v.mk.getElement().style.display="none"}
+ for(const p of (S.prisons||[])){p.mk=L.marker([p.lat,p.lng],{icon:buildingMarkerIcon("prison","HMP",'<div class="sk">HMP</div><div class="ml">Prison</div>',40)}).addTo(map).on("click",()=>openPrisonMenu(p.id))}
+ for(const h of S.hosp){h.mk=L.marker([h.lat,h.lng],{icon:buildingMarkerIcon("hospital","A&E",'<div class="sk ems">H</div><div class="ml">A&E</div>',40)}).addTo(map).on("click",()=>openHospitalMenu(h.id))}
+ for(const v of S.vh){v.mk=L.marker([v.lat,v.lng],{icon:icon(cadVehicle(v.kind,v.status),34,"vm"),interactive:false,zIndexOffset:500}).addTo(map);v.mk.getElement().style.display="none"}
  for(const m of S.ms){m.mk=L.marker([m.lat,m.lng],{interactive:true,keyboard:true,bubblingMouseEvents:false,icon:icon(`<div class="mc">${incidentGlyph(m)}</div><div class="ml"></div>`,40,"mk")}).addTo(map).on("click",e=>{if(e&&e.originalEvent)e.originalEvent.stopPropagation();openD(m.id)});bindCallMarker(m);if(m.w)m.mk.getElement().classList.add("w")}
  drawCoverage();toast("Saved game loaded")
- }else{addS(S.service,startingSite.lat,startingSite.lng,2,startingSite,"regular");drawCoverage();spawn()}
- render();setTimeout(()=>map.invalidateSize(),100);last=performance.now();lastAutoSave=performance.now();requestAnimationFrame(loop);setInterval(render,250);refreshResume()}
+ }else{addS(S.service,startingSite.lat,startingSite.lng,2,startingSite,"regular");drawCoverage()}
+ S.spawn=missionSpawnInterval();
+ render();refreshAssetMarkers();setTimeout(()=>map.invalidateSize(),100);last=performance.now();lastAutoSave=performance.now();requestAnimationFrame(loop);setInterval(render,250);refreshResume()}
+loadIconAssets();
 // Location search remains available independently of map-tile connectivity.
 </script>
 </body>

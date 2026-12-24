@@ -1,4 +1,4 @@
-name: Deploy test game to GitHub Pages
+name: Deploy test game to GitHub Pages # static SVG icon extraction enabled
 
 on:
   push:
@@ -23,6 +23,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Extract station and vehicle SVG assets
+        run: |
+          mkdir -p assets
+          unzip -oq assets/cad-icons.zip -d assets
+          unzip -oq assets/building-icons.zip -d assets
+          test "$(find assets/cad -maxdepth 1 -type f -name '*.svg' | wc -l)" -ge 15
+          test "$(find assets/buildings -maxdepth 1 -type f -name '*.svg' | wc -l)" -ge 10
+          echo "Extracted $(find assets/cad -maxdepth 1 -type f -name '*.svg' | wc -l) vehicle icons and $(find assets/buildings -maxdepth 1 -type f -name '*.svg' | wc -l) building icons."
       - name: Validate inline JavaScript
         run: |
           python - <<'PY'
