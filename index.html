@@ -1647,7 +1647,7 @@ $("#tabs").addEventListener("click",e=>{
  render();
 });
 document.addEventListener("click",e=>{
-if(e.target.id==="md")return closeD();
+if(e.target.id==="md")return;
 const b=e.target.closest("button");if(!b)return;const d=b.dataset,m=S.ms.find(x=>x.id===S.om);
 if(d.c){const [lat,lng]=d.c.split(",").map(Number);prepareStartingStation(lat,lng,b.textContent.trim())}
 else if(d.buildPrev||d.buildNext){const types=[...Object.keys(T),"prison"],i=types.indexOf(S.build),step=d.buildPrev?-1:1;startPlacement(types[(i+step+types.length)%types.length],S.buildSize)}
