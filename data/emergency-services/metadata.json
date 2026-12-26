@@ -1,14 +1,25 @@
 {
   "dataset": "UK and Ireland emergency services",
-  "generated_at": "2026-12-26T14:33:43.460471+00:00",
+  "generated_at": "2026-12-26T14:46:42.524085+00:00",
   "source": "OpenStreetMap contributors",
   "licence": "Open Database License (ODbL) 1.0",
   "counts": {
     "fire": 2340,
     "police": 2305,
-    "ambulance": 766,
+    "ambulance": 768,
     "hospital": 545
   },
-  "total": 5956,
-  "coverage_note": "Community-mapped data; completeness and accuracy vary by area. Not for real emergency dispatch."
+  "total": 5958,
+  "coverage_note": "OpenStreetMap is community-mapped and is not a complete national register. Selected official ambulance service location lists and source-checked NHS provider records are used for validation and manual supplements; coverage can still vary by area. Not for real emergency dispatch.",
+  "supplemental_sources_checked": [
+    "https://www.londonambulance.nhs.uk/contact-us/our-locations/",
+    "https://www.eastamb.nhs.uk/join-the-team/working-for-us/EEAST-station-list",
+    "https://www.secamb.nhs.uk/our-locations/",
+    "https://www.wmas.nhs.uk/about-us/locations/",
+    "https://www.scottishambulance.com/media/tblnlzo0/foi-24-455-station-list.pdf",
+    "https://www.yas.nhs.uk/contact-us/contact-us/",
+    "https://www.kidsinaction.org.uk/wp-content/uploads/2024/01/Cornwall-Ambulance-Station-Map-2023.pdf"
+  ],
+  "manual_ambulance_locations": 2,
+  "station_names_generated_from_street_or_locality": 187
 }
