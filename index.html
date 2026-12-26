@@ -1170,7 +1170,7 @@ function migrateUnitCallsigns(){
   const raw=String(st.name||"UNIT").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase();
   const words=raw.replace(/\b(FIRE|POLICE|AMBULANCE|STATION|HEADQUARTERS|HQ|HOSPITAL|DEPOT|ROAD|SERVICE|NHS|TRUST)\b/g," ").replace(/[^A-Z0-9 ]/g," ").trim().split(/\s+/).filter(Boolean);
   const base=(words.length>1?words.map(w=>w[0]).join("").slice(0,3):(words[0]||"UNIT").slice(0,3)).padEnd(3,"X");
-  let code=String(st.unitCode||"");if(!code||used.has(code)){code=base;let n=2;while(used.has(code))code=base+n++}
+  let code=base,n=2;while(used.has(code))code=base+n++;
   st.unitCode=code;used.add(code);
  }
  for(const st of S.st||[])renumberStationVehicles(st);
