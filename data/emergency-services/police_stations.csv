@@ -231,13 +231,11 @@
 ,55.7353574,-3.841705,,,,way,94514272
 ,57.6829642,-2.6893225,,,,way,98853690
 ,55.6014745,-4.3837902,,,,way,98876158
-,54.0979217,-4.6297496,,,,way,101094814
 ,57.809828,-4.0561633,,,,way,103273158
 ,57.7769359,-3.9652806,,,,way,104250770
 ,55.8620296,-5.4141873,,,,way,104658338
 ,53.7398146,-1.8761024,,,,way,109109287
 ,51.3573472,-0.0336688,,,CR0 5AQ,way,111151034
-,54.2840046,-4.5876297,,,,way,112583129
 ,58.4247275,-4.9893387,,,,way,113993961
 ,56.6294434,-2.7662525,,,,way,115106265
 ,57.472453,-1.7827394,,Peterhead,AB42 3AS,way,115715637
@@ -812,7 +810,6 @@ Castlemaine Garda Station,52.1703146,-9.700316,Garda Síochána,Castlemaine,,way
 Castlepollard Garda Station,53.678444,-7.2965174,Garda Síochána,Castlepollard,,way,301331654
 Castlerea Garda Station,53.7666556,-8.4844309,Garda Síochána,Castlerea,,node,10703924648
 Castlereagh Police Station,54.5811418,-5.892272,Police Service of Northern Ireland,Castlereagh,,way,460955403
-Castletown Police Station,54.0731299,-4.6544674,,,,way,99861966
 Castletownbere Garda Station,51.6494901,-9.9146428,Garda Síochána,,P75 RT04,way,641003441
 Castletownroche Garda Station,52.1707285,-8.4680083,Garda Síochána,Castletownroche,,way,1189126194
 Caterham Police Station,51.2824423,-0.0760846,,,,node,251714014
@@ -844,7 +841,7 @@ Cheshire Police Custody Suite,53.348169,-2.6678838,Cheshire Constabulary,,,way,4
 Cheshire Police Headquarters,53.1887091,-2.5585914,,,,way,24288348
 Cheshunt Police Station,51.7034026,-0.0347444,,,,node,263685011
 Chester-le-Street Police Station,54.8618053,-1.5734211,,Chester-le-Street,DH3 3TY,way,286645211
-Chichester Police Station,50.8306747,-0.7797164,,,PO19 8AD,way,26293101
+Chichester Police Station,50.8303528,-0.778786,,,PO19 8AD,way,26293101
 Chigwell Traffic Base,51.6315384,0.0687639,,,,way,85291158
 Chingford Police Station,51.6321077,-0.001241,,London,E4 7EA,way,1211255778
 Chippenham Police Station,51.460972,-2.1152222,,Chippenham,SN15 1ER,node,6635574036
@@ -897,7 +894,6 @@ Coleraine Police Station,55.1301527,-6.6657991,Police Service of Northern Irelan
 Colindale Police Station,51.5968691,-0.2409215,Metropolitan Police,London,NW9 5TW,way,44953528
 Collooney Garda Station,54.1859494,-8.4883586,Garda Síochána,Collooney,,node,1012308270
 Colne Police Station,53.8563463,-2.1656427,Lancs Police,,,way,803669391
-Commissariat de police du Touquet-Paris-Plage,50.522467,1.583577,Police nationale,Le Touquet-Paris-Plage,62520,way,156288878
 Congleton Police Station,53.1638975,-2.2105653,,,,way,225612321
 Coningsby,53.1052879,-0.1735812,,,,node,1061016448
 Consett Police Station,54.8535763,-1.8357652,,Consett,DH8 5DL,way,1364955770
@@ -1156,71 +1152,6 @@ Garston Police Station,53.3549288,-2.8999489,,,,node,25736065
 Gateshead Police Station,54.9588855,-1.6010731,,Gateshead,NE8 1BN,way,441616439
 Gatwick Police Station,51.1611715,-0.1697785,,,RH6 0JE,way,58886554
 Gayfield Square Police Station,55.9585989,-3.1857381,Police Scotland,Edinburgh,EH1 3NW,way,1456782049
-Gendarmerie,50.3397533,1.5664942,Gendarmerie nationale,,,way,239584690
-Gendarmerie - Poste provisoire de Fort-Mahon,50.3395152,1.5569651,Gendarmerie nationale,,,way,239580180
-Gendarmerie de Mark,50.9545648,1.9261896,Gendarmerie nationale,,,way,1041694586
-Gendarmerie nationale,50.7202076,2.1723773,Gendarmerie nationale,,,node,1241259651
-Gendarmerie nationale,50.6324616,1.584585,Gendarmerie nationale,,,node,1280425199
-Gendarmerie nationale,50.6427799,1.7458313,Gendarmerie nationale,Samer,62830,node,1605077549
-Gendarmerie nationale,50.0693148,2.1309599,Gendarmerie nationale,,,node,1863519687
-Gendarmerie nationale,49.7747113,1.993317,Gendarmerie nationale,Poix-de-Picardie,80290,node,4153934654
-Gendarmerie nationale,50.5086208,2.1323544,Gendarmerie nationale,Fruges,62310,node,4792091122
-Gendarmerie nationale,50.5749609,1.5791893,Gendarmerie nationale,,,node,5101446926
-Gendarmerie nationale,50.7243595,1.5907476,Gendarmerie nationale,,,node,6006875501
-Gendarmerie nationale,50.5682601,1.9029651,Gendarmerie nationale,Hucqueliers,62650,node,6034604282
-Gendarmerie nationale,50.3790619,2.0984471,Gendarmerie nationale,,,node,6036303773
-Gendarmerie nationale,50.1314503,2.1728232,Gendarmerie nationale,Bernaville,80370,node,6052545139
-Gendarmerie nationale,49.9613021,1.9522044,Gendarmerie nationale,,,node,6060770621
-Gendarmerie nationale,50.8515301,1.6131853,Gendarmerie nationale,,,node,6100857959
-Gendarmerie nationale,50.4821869,1.6004717,Gendarmerie nationale,,,node,6100881938
-Gendarmerie nationale,50.0472791,1.365636,Gendarmerie nationale,Le Tréport,76470,node,12643921172
-Gendarmerie nationale,50.7108102,2.1254569,Gendarmerie nationale,,,node,14342700677
-Gendarmerie nationale,50.9763305,2.0414451,Gendarmerie nationale,,,way,63434543
-Gendarmerie nationale,50.9094735,1.8110285,Gendarmerie nationale,Fréthun,62185,way,106786827
-Gendarmerie nationale,49.8614835,0.6995911,Gendarmerie nationale,Saint-Valery-en-Caux,76460,way,118284295
-Gendarmerie nationale,49.7533745,0.3889615,Gendarmerie nationale,,,way,135946561
-Gendarmerie nationale,50.1073786,1.8424926,Gendarmerie nationale,,,way,139363981
-Gendarmerie nationale,49.9008055,1.0790159,Gendarmerie nationale,,,way,149137750
-Gendarmerie nationale,49.9214055,1.0752325,Gendarmerie nationale,Dieppe,76200,way,149633115
-Gendarmerie nationale,50.525746,1.629939,Gendarmerie nationale,,,way,156566840
-Gendarmerie nationale,50.451283,1.6162268,Gendarmerie nationale,Merlimont,62155,way,159403112
-Gendarmerie nationale,49.8436765,1.901991,Gendarmerie nationale,,,way,160327451
-Gendarmerie nationale,49.8760885,1.041384,Gendarmerie nationale,,,way,186455464
-Gendarmerie nationale,50.8654447,1.8659128,Gendarmerie nationale,Guînes,62340,way,203849064
-Gendarmerie nationale,49.785357,0.639856,Gendarmerie nationale,Cany-Barville,76450,way,235496458
-Gendarmerie nationale,50.594254,2.097095,Gendarmerie nationale,,,way,240235031
-Gendarmerie nationale,50.397768,1.8829304,Gendarmerie nationale,,,way,244205437
-Gendarmerie nationale,50.4528265,1.7543645,Gendarmerie nationale,Écuires,62170,way,244304200
-Gendarmerie nationale,50.7468505,1.8488315,Gendarmerie nationale,Colembert,62142,way,244807081
-Gendarmerie nationale,50.8221185,1.7057065,Gendarmerie nationale,,,way,245052236
-Gendarmerie nationale,50.2545015,1.8774605,Gendarmerie nationale,,,way,250425937
-Gendarmerie nationale,50.2693115,1.6834495,Gendarmerie nationale,Rue,80120,way,250497450
-Gendarmerie nationale,50.011906,2.0871665,Gendarmerie nationale,,,way,291381805
-Gendarmerie nationale,49.939467,2.1385585,Gendarmerie nationale,,,way,294114783
-Gendarmerie nationale,49.958906,1.7622675,Gendarmerie nationale,,,way,294288410
-Gendarmerie nationale,49.994209,1.8813205,Gendarmerie nationale,,,way,294915410
-Gendarmerie nationale,50.076003,2.0006985,Gendarmerie nationale,,,way,295063429
-Gendarmerie nationale,50.2159595,1.7829205,Gendarmerie nationale,,,way,314288761
-Gendarmerie nationale,49.7178596,0.78352,Gendarmerie nationale,,,way,316192005
-Gendarmerie nationale,49.7338375,1.448618,Gendarmerie nationale,,,way,320621171
-Gendarmerie nationale,49.994146,1.544306,Gendarmerie nationale,,,way,325161798
-Gendarmerie nationale,50.075053,1.5412185,Gendarmerie nationale,,,way,325182880
-Gendarmerie nationale,49.894525,1.2701145,Gendarmerie nationale,,,way,380407933
-Gendarmerie nationale,49.793619,1.107167,Gendarmerie nationale,,,way,385109290
-Gendarmerie nationale,50.6197999,1.6438959,Gendarmerie nationale,Neufchâtel-Hardelot,62152,way,453973806
-Gendarmerie nationale,49.933762,1.6102402,Gendarmerie nationale,,,way,525368012
-Gendarmerie nationale,49.7634725,1.7477409,Gendarmerie nationale,,,way,529219034
-Gendarmerie nationale,49.7893466,1.0080631,Gendarmerie nationale,,,way,529470892
-Gendarmerie nationale,49.7455445,0.5131286,Gendarmerie nationale,,,way,544112545
-Gendarmerie nationale,50.3676266,2.0335294,Gendarmerie nationale,Marconne,62140,way,576451987
-Gendarmerie nationale,49.8095831,0.8459774,Gendarmerie nationale,,,way,618213156
-Gendarmerie nationale,49.7087573,0.2168585,Gendarmerie nationale,Étretat,76790,way,639119187
-Gendarmerie nationale,50.8693422,1.983522,Gendarmerie nationale,Ardres,62610,way,641689211
-Gendarmerie nationale,50.1735428,1.628001,Gendarmerie nationale,Saint-Valery-sur-Somme,80230,way,643145458
-Gendarmerie nationale,49.829582,1.3953178,Gendarmerie nationale,,,way,672539372
-Gendarmerie nationale,49.96811,1.2151952,Gendarmerie nationale,,,way,824115237
-Gendarmerie nationale,50.8767376,2.0859309,Gendarmerie nationale,,,way,1212479657
-Gendarmerie nationale,50.6647588,1.8349364,Gendarmerie nationale,Desvres,62240,way,1469310686
 Giffnock Police Station,55.8059492,-4.2933292,,,,way,1274276721
 Gillingham Police Station,51.0379286,-2.2725073,,,SP8 4QR,way,76936050
 Gipsy Hill police station,51.4197465,-0.0844155,,,,way,202791301
@@ -1303,7 +1234,6 @@ Harborne Police Station,52.4620897,-1.9487653,,,,way,124482858
 Harlesden Police Station,51.5418878,-0.2546171,,,,node,4521782579
 Harleston Police Station,52.40302,1.2960925,,,,way,512311386
 Harlow Police Station,51.7686248,0.0965771,,Harlow,CM20 1HG,way,146459604
-Harpenden Police Station,51.8158409,-0.3540887,Hertfordshire Constabulary,Harpenden,AL5 4GZ,way,519963201
 Harrogate Police Station,53.9784178,-1.5688095,North Yorkshire Police,,,way,119335439
 Harrow Central Police Station,51.5779471,-0.3336633,,,,node,1489585808
 Hartlepool Police Station,54.6862771,-1.2148104,,,,way,34258132
@@ -1373,7 +1303,6 @@ Huntingdon Police Station,52.3325061,-0.1888437,Cambridgeshire Constabulary,Hunt
 Huyton Police Station,53.4115983,-2.837255,Merseyside Police,Huyton,L36 9XU,way,28108991
 Hyde Park Police Station,53.805484,-1.5493298,West Yorkshire Police,Leeds,LS2 3ED,way,178334015
 Hyde Police Station,53.4556105,-2.0768231,Greater Manchester Police,,,way,309494022
-Hôtel de police,49.9217873,1.0797058,,Dieppe,76200,way,149633127
 Ilford Police Station,51.5601438,0.0801659,,,,node,290597117
 Ilkeston Police Station,52.9795688,-1.3118435,,Ilkeston,DE7 8DY,way,323691775
 Ilkley Police Station,53.9240132,-1.8245537,,,,node,1541252391
@@ -1811,7 +1740,6 @@ Pear Tree Police Station,52.9050004,-1.4760477,Derbyshire Constabulary,Derby,DE2
 Pearse Street Garda Station,53.3457043,-6.2562407,Garda Síochána,Dublin,,way,51245099
 Peckham Police Station,51.4744501,-0.064691,,London,SE15 5SL,way,27562101
 Peebles Police Station,55.657248,-3.1963029,Police Scotland,,,way,772273227
-Peel Police Station,54.2220399,-4.6899747,,Peel,IM5 1HH,way,68245523
 Pelton Police Station,54.8730891,-1.6086527,,Chester-le-Street,DH2 1DE,way,1053041325
 Penarth Police Station,51.4404665,-3.1789387,,Penarth,CF64 1JF,way,1302059717
 Pendle Police Station,53.8396525,-2.2231088,,,,way,1498340614
@@ -1840,13 +1768,11 @@ Police Beat Post,51.2856778,-3.0120177,,,,node,2160926416
 Police Centre,51.3797985,-0.5192096,Surrey Police,Chertsey,KT16 9QN,way,138397582
 Police dog training center,53.2864743,-0.5438943,Lincolnshire Police,Lincoln,LN2 2NA,way,351194555
 Police Dog Training School,53.4164663,-1.5047106,South Yorkshire Police,,,node,9529694655
-Police enquiry office,54.0979005,-4.6307635,,,,node,12454152612
 Police Garage,53.2515401,-3.4786154,North Wales Police,,,way,132927692
 Police Headquarters,52.5921227,-1.1853739,,,,node,18668105
 Police Headquarters,51.4916797,-0.1490332,British Transport Police,London,SW1W 9TJ,node,618695462
 Police Headquarters,52.2101701,-0.9012953,Northamptonshire Police,,,node,1214239703
 Police Headquarters,53.2908733,-3.7084092,North Wales Police,Colwyn Bay,LL29 8AW,way,59510664
-Police Headquarters,54.1678577,-4.4740467,,Douglas,IM2 4RG,way,1284115155
 Police HQ,53.2578607,-3.4781419,North Wales Police,,,way,114540524
 Police Information Point,52.3431413,0.5007966,Suffolk Constabulary,,,node,10219726487
 Police Investigation Centre,52.2360486,0.7303772,,Bury St Edmunds,IP33 2RT,way,153076564
@@ -1855,27 +1781,6 @@ Police Investigation Centre,52.7278914,0.3868267,,,,way,493946071
 Police Investigation Centre,52.7279709,0.3875474,"Norfolk, Suffolk and Cambridgeshire",,,way,493946072
 Police Investigation Centre,52.4254081,-0.7284462,,Kettering,NN14 1UE,way,700120587
 Police Motorway Post,51.8878029,-0.2055716,Hertfordshire Constabulary,,,node,598305289
-Police municipala,50.7799946,1.6231468,,,,node,12985973468
-Police Municipale,50.2146408,1.6259833,,,,node,5041749812
-Police Municipale,49.7561937,0.3826711,Commune de Fécamp,Fécamp,76400,node,5501156125
-Police Municipale,49.7077046,0.2052182,Ville d'Étretat,Étretat,76790,node,5809092536
-Police municipale,50.5167467,1.6425102,Commune d'Étaples,Étaples,62630,node,8305870744
-Police municipale,50.9872555,2.1257248,,,,node,9187654717
-Police Municipale,49.8685939,0.7122102,Ville de Saint-Valery-en-Caux,Saint-Valery-en-Caux,76460,node,12294499693
-Police municipale,50.2735233,1.667846,Mairie de Rue,Rue,80120,node,13123901506
-Police Municipale,49.7871181,0.6389306,,,,node,13587426201
-Police municipale,50.7079555,1.5767855,,,,way,95923215
-Police municipale,50.951863,1.8491165,,,,way,104543304
-Police Nationale,50.10583,1.8359553,Police nationale,,,node,3740405372
-Police nationale,50.7384156,1.6175064,Police nationale,Boulogne-sur-Mer,62200,node,5131957381
-Police nationale,50.7074652,1.5839342,Police nationale,,,node,6039386211
-Police nationale,50.4022038,1.5670329,Police nationale,Berck,62600,node,6096003531
-Police nationale,50.7207797,1.6062721,,,,node,10725829305
-Police nationale,50.720962,1.60602,Police nationale,,,way,96089769
-Police nationale,50.957274,1.854892,Police nationale,,,way,104688566
-Police nationale,49.756562,0.380288,Police nationale,,,way,135944330
-Police nationale,50.9864255,2.128525,Police nationale,,,way,178164937
-Police rurale,49.9659753,1.2246644,,,,node,12996109024
 Police Scotland,56.3398666,-2.795854,Police Scotland,St Andrews,,node,2408936528
 Police Scotland,56.1537813,-3.9439936,Police Scotland,Bridge of Allan,,node,5058700925
 Police Scotland,57.1488348,-2.0962922,Police Scotland,Aberdeen,,node,9547972412
@@ -1898,6 +1803,7 @@ Police Scotland Highlands & Islands Divisional Headquarters,57.4708983,-4.192073
 Police Scotland Montrose,56.708783,-2.4663527,Police Scotland,,,way,69922140
 Police Scotland Operational Support Division,55.8524,-4.3173804,Police Scotland,,,way,130584515
 Police Scotland The Lothians & Scottish Borders Divisional Headquarters,55.8847566,-3.0755017,Police Scotland,,,way,72419423
+Police Service of Northern Ireland,54.6078641,-5.9555634,Police Service of Northern Ireland,Belfast,,way,468718435
 Police Service of Northern Ireland,54.7026763,-5.8484954,Police Service of Northern Ireland,,,way,548770560
 Police Service of Northern Ireland Headquarters,54.588907,-5.858252,Police Service of Northern Ireland,Belfast,,way,942257952
 Police Services,58.9639147,-3.2973408,,,,node,9537642612
@@ -1945,7 +1851,6 @@ RAF Police Dog Section,51.2297894,-0.9376451,,,,way,91272763
 Raglan Police Station,51.7649261,-2.8544835,Gwent Police,Monmouth,NP15 2DR,node,668086704
 Raheny Garda Station,53.3790034,-6.1779439,Garda Síochána,Dublin,,way,341152233
 Rainham Police Station,51.5205323,0.1912685,Metropolitan Police,Rainham,RM13 9YZ,node,1960173841
-Ramsey Police,54.3226173,-4.386406,,,,node,1774059194
 Ramsgate Police Station,51.3324461,1.4197399,,Ramsgate,CT11 9DS,way,958651937
 Rathangan Garda Station,53.2221896,-6.9974991,Garda Síochána,Rathangan,,way,153028550
 Rathcoole Garda Station,53.2816163,-6.4645089,Garda Síochána,Rathcoole,,way,670589633
@@ -2205,7 +2110,7 @@ Templederry Garda Station,52.7741583,-8.0748473,Garda Síochána,,,node,11592728
 Templemore Garda Station,52.7966358,-7.8350304,Garda Síochána,Templemore,,node,2549629190
 Templetuohy Garda Station,52.790311,-7.7200771,Garda Síochána,,,way,894278331
 Tenby Police Station,51.6722953,-4.7030985,,,,way,1318529867
-Tennent Street Police Station,54.6078641,-5.9555634,Police Service of Northern Ireland,Belfast,,way,468718435
+Tennent Street Police Station,54.6080325,-5.9555672,Police Service of Northern Ireland,,,way,1507712374
 Terenure Garda Station,53.3097475,-6.2879877,Garda Síochána,Dublin,,relation,7248931
 Termonbarry Garda Station,53.7422236,-7.9193514,Garda Síochána,Termonbarry,,node,1659366007
 Terrington Saint John Police Station,52.7067312,0.2737818,,,,way,394206916

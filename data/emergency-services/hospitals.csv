@@ -262,7 +262,7 @@ Market Harborough Medical Centre,52.4766523,-0.9252436,NHS,Market Harborough,LE1
 Marlborough House,51.5501117,-1.7975427,Oxford Health NHS Foundation Trust,Swindon,SN1 4JS,way,1195529629
 Marple Cottage Surgery,53.3923634,-2.0613871,NHS,Marple,SK6 6BW,way,546992434
 Mater Infirmorum Hospital,54.6087456,-5.9394251,Belfast Health and Social Care Trust,Belfast,BT14 6AB,way,397531416
-Maternity Hospital,54.5932644,-5.9558121,Belfast Health and Social Care Trust,,,way,871518843
+Maternity Hospital,54.5932432,-5.955922,Belfast Health and Social Care Trust,,,way,871518843
 Maudsley Hospital,51.4690387,-0.0902554,South London and Maudsley NHS Foundation Trust,London,SE5 8AZ,relation,8286235
 Medway Maritime Hospital,51.3796228,0.5416333,Medway NHS Foundation Trust,Gillingham,ME7 5NY,way,92160471
 Mermaid Centre,50.267203,-5.0927689,Royal Cornwall Hospitals NHS Trust,,,relation,14571335
@@ -345,6 +345,7 @@ Overton Unit,51.2810213,-1.1116876,NHS England,Basingstoke,,way,1366088475
 Paddington Community Diagnostic Centre,53.406053,-2.9586727,Merseycare NHS Trust,,,way,1135521894
 Park Road Children & Family Centre,52.4482984,-1.8680365,South Birmingham NHS,,,way,173637822
 Pendle Community Hospital,53.8385839,-2.2112804,NHSS,,,way,1563919730
+Pendle Medical Partnership,53.856566,-2.1645449,NHS,Colne,BB8 0JZ,way,953335573
 Pendragon Buildings,50.2661999,-5.0953552,Cornwall Partnership NHS Foundation Trust,,,way,1469813031
 Perth Royal Infirmary,56.39617,-3.4551643,NHS Tayside,Perth,PH1 1NX,way,59453979
 Phoenix Centre,52.1863992,0.2047667,NHS,,CB21 5EE,way,1144560327
@@ -405,7 +406,7 @@ Royal Stoke University Hospital,53.0031261,-2.2135279,NHS,Stoke-on-Trent,ST4 6QG
 Royal Sussex County Hospital,50.8192399,-0.1188742,Brighton and Sussex University Hospitals NHS Trust,Brighton,BN2 5BE,way,1425431300
 Royal Sussex County Hospital,50.8194151,-0.1176977,Brighton and Sussex University Hospitals NHS Trust,Brighton,BN2 5BE,relation,19708042
 Royal Victoria Hospital,56.4625282,-3.0147066,NHS Tayside,Dundee,DD2 1SP,way,569141801
-Royal Victoria Hospital,54.5947622,-5.9544481,Belfast Health and Social Care Trust,,,relation,21238917
+Royal Victoria Hospital,54.5947622,-5.9544177,Belfast Health and Social Care Trust,,,relation,21238917
 Royal Victoria Hospital and Folkestone Minor Injury Unit,51.0860679,1.1715356,NHS,,,way,158039206
 Ruthin Community Hospital,53.1130599,-3.3033626,NHS,Ruthin,LL15 1PS,way,256200358
 "Rye, Winchelsea & District Memorial Hospital",50.9620726,0.7310913,NHS,Rye,TN31 7UD,way,1222553048

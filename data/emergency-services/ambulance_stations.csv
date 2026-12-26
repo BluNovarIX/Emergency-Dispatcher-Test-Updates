@@ -1,5 +1,4 @@
 ﻿name,latitude,longitude,operator,city,postcode,osm_type,osm_id
-,54.3295992,-4.3900338,,,,node,283505490
 ,51.3098134,-0.6268864,,,,node,388603577
 ,50.1914624,-5.4641324,,,,node,458447176
 ,50.5779961,-3.4799454,,,,node,485545089
@@ -51,10 +50,9 @@
 ,55.755894,-6.2783624,,,,way,91015047
 ,54.0569358,-2.8850555,,,,way,96130399
 ,55.0613398,-3.5997497,,Dumfries,DG1 4UT,way,97948266
-,54.0847429,-4.74528,,,,way,101393080
 ,57.8095104,-4.0564142,,,,way,103273169
 ,51.7913658,-2.6169335,,,,way,114454935
-,51.8165453,-2.4919176,,,GL14 2TT,way,114454938
+,51.8165453,-2.4919176,,Cinderford,GL14 2TT,way,114454938
 ,56.7309513,-2.6508626,,,,way,115118508
 ,51.8031049,1.1626326,,,CO15 4AQ,way,122372367
 ,56.1264745,-3.9362195,,Stirling,FK8 1TP,way,125310704
@@ -104,6 +102,7 @@
 ,52.5395994,-2.4224963,,,,way,443071749
 ,55.7573633,-3.8686523,,Carluke,ML8 5ET,way,462610632
 ,50.7926155,-0.6758603,,,,way,478122531
+,54.3075403,-2.7340982,,,,way,484832545
 ,52.5583883,0.0899628,,,,way,497033631
 ,50.7915686,-3.6641248,,,,way,497493246
 ,52.3742002,-2.2611323,,,,way,501854754
@@ -122,9 +121,12 @@
 ,53.6919586,-2.2202464,,,,way,690191285
 ,55.9930881,-4.5868459,,,,way,739915920
 ,51.1408374,-0.5050948,,,,way,791379984
+,54.427372,-2.968495,,Ambleside,LA22 0EE,way,807746031
+,53.793493,-2.8882611,,,,way,812808196
 ,52.5826465,-1.9992794,,,,way,829437653
 ,55.597855,-2.7443066,,,,way,833340977
 ,50.7924419,-3.2093522,,,,way,837930429
+,50.7928589,-1.1515131,,,PO12 3SR,way,843562005
 ,51.2494292,-0.5528347,,,,way,846389077
 ,51.4714893,-1.0299547,,,,way,851462007
 ,51.9911921,-4.9811344,,,,way,856527580
@@ -144,12 +146,14 @@
 ,52.8868067,-4.4208905,,,,way,1075223529
 ,54.9566693,-4.4855383,,,,way,1157464799
 ,54.253578,-6.9618759,,,,way,1174246655
+,51.4141226,0.7559455,,,,way,1240452465
 ,53.3423584,-6.3760623,,,,way,1262537459
 ,51.5776831,0.1014192,,,IG3 8HQ,way,1280832632
 ,53.358926,-6.2650252,,,,way,1285971326
 ,51.3564502,1.3882249,,Ramsgate,CT12 5AB,way,1299958334
 ,53.7523365,-0.2805205,,Hull,HU9 5SD,way,1313801418
 ,51.2269468,-0.733695,,,,way,1315116386
+,50.6312592,-3.373874,,,,way,1319690229
 ,54.6667699,-5.9515734,,,,way,1441688757
 ,53.7333413,0.027617,,,,way,1464929505
 ,51.8837247,-8.5082422,,,,way,1473924066
@@ -164,10 +168,7 @@ Alliance Pioneer Ltd,50.423705,-4.0909011,,Plymouth,PL6 7TL,way,1027088580
 Altham Ambulance Station,53.7908661,-2.3532152,North West Ambulance Service,,BB5 5UH,way,726822421
 Ambleside Ambulance Station,54.4273819,-2.9684426,North West Ambulance Service,Ambleside,LA22 0EE,way,1378748910
 Ambulance,51.6766015,-9.4504118,HSE National Ambulance Service,,P75 DX93,way,1152246040
-Ambulance Blanchart,49.8882125,1.7193602,,,,node,4753142908
-Ambulance Blanchart,50.0229767,1.7697889,,Huppy,80140,node,8371844038
 Ambulance Centre,52.9504077,-7.7970141,HSE National Ambulance Service,Roscrea,,way,71858360
-Ambulance de Vignacourt,50.0063984,2.1942922,,,,node,9453630744
 Ambulance Depot,57.2343068,-2.7064603,,,,way,111556849
 Ambulance Depot,53.1411818,-4.2520608,,,,way,339564297
 Ambulance Station,53.2613862,-9.6060368,HSE National Ambulance Service,Carraroe,,node,3281406362
@@ -181,11 +182,6 @@ Ambulance Station,53.8718123,-9.3124031,HSE National Ambulance Service,Castlebar
 Ambulance Station,54.9880635,-7.2895156,Northern Ireland Ambulance Service,,,way,797006293
 Ambulance Station,51.2053672,-4.1229138,South Western Ambulance Service NHS Foundation Trust,,,way,1108268196
 Ambulance Station,50.6062402,-1.9614626,South Western Ambulance Service,,BH19 2ER,way,1230224272
-Ambulances Côte D'albâtre,49.8594025,0.6908395,Ambulances Côte D'albâtre,Saint-Valery-en-Caux,76460,relation,1630940
-Ambulances Lebret - Nicolas,49.8110736,0.8525818,,,,node,13992860828
-Ambulances longuevillaises,49.7920547,1.1097342,,,,node,9507725703
-Ambulances Neuvillaises,49.9253448,1.1003076,,Neuville-lès-Dieppe,76370,node,9472477556
-Ambulande du Vimeux,50.0933594,1.5420529,,,,node,12964640910
 Ambuline,52.5013491,-2.0967417,,Dudley,DY2 8UB,way,1253299077
 Amphill Ambulance Station,52.0261283,-0.492562,,Bedford,MK45 2SA,way,178082537
 Amvale Scotland,55.8615523,-4.2961672,Amvale Medical,,G3 8QQ,way,42807937
@@ -424,7 +420,6 @@ LAS HART Base West,51.5208779,-0.0005855,London Ambulance Service,,,node,6408773
 Leatherhead Ambulance Depot,51.3013139,-0.329682,,,,way,160674464
 Leeds Central Ambulance Station,53.795569,-1.530214,Yorkshire Ambulance Service,,,way,203982862
 Leighton Buzzard Ambulance Station,51.9194051,-0.6647602,East of England Ambulance Service,,,way,253389547
-Les ambulances Val-de-Scie,49.7087839,1.1142174,,Val-de-Scie,76720,node,11876204150
 Letchworth Ambulance Station,51.9689659,-0.2135746,,,,way,136285415
 Lewes Ambulance Station,50.8754663,0.0110279,South East Coast Ambulance Service,Lewes,BN7 2PX,way,641549208
 Leyland Ambulance Station,53.699091,-2.6858562,North West Ambulance Service,,,way,905636650
@@ -532,7 +527,6 @@ Ripon Ambulance Station,54.1385084,-1.5170945,Yorkshire Ambulance Service,,,node
 Ripon Ambulance Station,54.1384267,-1.5170356,,,HG4 1LH,way,586069458
 Rochdale Ambulance Station,53.6231538,-2.1575483,,Rochdale,OL12 0LE,way,175773419
 Runcorn Ambulance Station,53.3214667,-2.6963918,NHS,,WA7 2HQ,way,30769636
-Rushen Emergency Ambulance,54.0844598,-4.7551372,Rushen Emergency Ambulance,,,way,60048767
 Rye Ambulance Community Response Point,50.9611821,0.7319833,South East Coast Ambulance Service,,,way,1307217462
 Saint John,50.5489453,-2.4366848,,,,way,966554103
 Sale Ambulance Station,53.4254913,-2.3282709,NHS,,,way,497202275
@@ -771,4 +765,3 @@ York Ambulance Station,53.975144,-1.0722471,,York,YO31 9FD,way,481875258
 Yorkshire Air Ambulance Nostell Air Base,53.6554218,-1.3974766,YAA,,,way,450146427
 Yorkshire Ambulance Service HQ,53.7086561,-1.5178617,Yorkshire Ambulance Service,Wakefield,WF2 0XQ,way,57933937
 Yorkshire Ambulance Service Training Unit,53.6876783,-1.4886597,Yorkshire Ambulance Service,Wakefield,WF1 4LH,way,85712287
-Étaples Ambulances,50.5195709,1.6349802,,Étaples,62630,node,8309460622

@@ -55,7 +55,6 @@
 ,51.0798069,0.6944786,,,,node,1119285210
 ,53.5794515,-0.3519471,,,,node,1168777203
 ,51.6316905,-3.4544174,,,,node,1215503590
-,49.790878,1.1081233,,,,node,1262003760
 ,50.8393894,-0.1909319,,,,node,1337990169
 ,54.5605888,-0.9845345,,,,node,1349534930
 ,56.9619088,-2.22453,,,,node,1364065469
@@ -79,7 +78,6 @@
 ,60.1382977,-1.2762587,,,,node,3815550537
 ,52.3395431,-2.0506318,,,,node,3986589979
 ,53.5533068,-0.4898505,,,,node,4060705522
-,55.447553,-4.2587674,,,,node,4103260713
 ,51.5231088,-3.5017012,,,,node,4248417060
 ,54.6250506,-3.5502899,,,,node,4362774327
 ,53.3057281,-0.5486418,,,,node,4480900876
@@ -88,7 +86,6 @@
 ,51.7149542,-0.4515757,,,,node,5448678271
 ,50.0288019,-5.2439629,,,,node,5762342854
 ,56.1964938,-4.7441959,,,,node,8124483435
-,49.8323085,1.7188488,,,,node,8495101267
 ,50.2399921,-5.2325396,,,,node,9747783562
 ,52.7642172,-3.2684661,,,,node,10674652211
 ,50.9525134,-1.359264,,,,node,11454110779
@@ -254,7 +251,6 @@
 ,56.7413693,-5.7924847,,,,way,503094858
 ,56.4029267,-4.9738394,,,,way,504207258
 ,53.1819187,-0.5897948,,,,way,514747597
-,49.7893754,1.008332,,,,way,529470891
 ,51.1657589,-4.6659111,,,,way,532555674
 ,51.4611046,-2.1226378,,,,way,551522756
 ,56.374,-3.9824675,,,,way,559474395
@@ -343,7 +339,6 @@
 ,55.8265581,-4.3466024,,,,way,1271226109
 ,55.8056731,-4.2480204,,,,way,1283617433
 ,53.1963089,-2.8899421,,,,way,1284213557
-,51.8314456,-1.8405402,,,,way,1303057185
 ,51.828607,-2.506581,,,,way,1303696041
 ,57.1359618,-4.6883997,,,,way,1323301124
 ,51.3623735,-0.1482346,,,,way,1347068240
@@ -406,7 +401,6 @@ Agecroft Community Fire Station,53.5052988,-2.3102152,Greater Manchester Fire an
 Aintree Community Fire Station,53.4661767,-2.950366,Merseyside Fire and Rescue Service,,,way,740485086
 Aintree Community Fire Station,53.4538526,-2.9404126,,Liverpool,L9 7BL,way,1556460157
 Airport Fire Station,57.1997637,-2.1925517,Aberdeen International Airport,Aberdeen,AB21 7DU,way,51816799
-Airport Fire Station,54.0819004,-4.6171156,,,,way,59540973
 Albrighton Fire Station,52.6394215,-2.288734,Shropshire Fire and Rescue Service,Albrighton,WV7 3EW,way,1224190716
 Alcester Fire Station,52.2142114,-1.8738805,,Alcester,B49 5HJ,way,100510139
 Aldeburgh Fire Station,52.1564247,1.5928536,,,,way,142603351
@@ -757,85 +751,6 @@ Central Fire Station,53.7478486,-0.348154,Humberside Fire & Rescue,Hull,HU2 8RA,
 Central Fire Station,53.345495,-6.2542368,Dublin Fire Brigade,Dublin,,way,1017349014
 Central Fire Station,57.1554122,-2.097606,Scottish Fire and Rescue Service,Aberdeen,AB24 3ER,way,1166228338
 Central Fire Station & Eastern Area Headquarters,54.5914736,-5.9268805,Northern Ireland Fire & Rescue Service,Belfast,,way,19055666
-Centre d'Incendie et de Secours,49.8497375,1.5694355,,,,node,3707995092
-Centre d'incendie et de secours Bourbourg,50.944296,2.193612,SDIS 59,,,way,177671561
-Centre d'incendie et de secours d'Ailly-le-Haut-Clocher,50.0751835,1.999114,SDIS 80,,,way,295064350
-Centre d'incendie et de secours d'Airaines,49.9799558,1.9423256,SDIS 80,,,way,580220044
-Centre d'incendie et de secours d'Arrest,50.128478,1.616364,SDIS 80,,,way,294588003
-Centre d'incendie et de secours d'Audruicq,50.8820004,2.0804815,SDIS 62,,,way,823433048
-Centre d'incendie et de secours d'Auffay,49.7096525,1.1140717,SDIS 76,,,way,700928971
-Centre d'incendie et de secours d'Ault,50.0880715,1.4491694,SDIS 80,,,way,965390087
-Centre d'incendie et de secours d'Auxi-le-Château,50.2238837,2.0997362,SDIS 62,,,way,1047294941
-Centre d'incendie et de secours d'Hallencourt,49.9932891,1.8769446,SDIS 80,,,way,966974759
-Centre d'incendie et de secours d'Hesdin,50.3678537,2.028563,SDIS 62,,,way,1047615683
-Centre d'incendie et de secours d'Hornoy-le-Bourg,49.849183,1.901658,SDIS 80,,,way,160332263
-Centre d'incendie et de secours d'Hucqueliers,50.5657798,1.9098193,SDIS 62,,,way,1047504473
-Centre d'incendie et de secours d'Incheville,50.013588,1.4967396,SDIS 76,,,way,842430591
-Centre d'incendie et de secours d'Offranville,49.8654111,1.0524902,SDIS 76,Offranville,76550,way,906859681
-Centre d'incendie et de secours d'Yport,49.7388699,0.3112106,SDIS 76,,,way,546169117
-Centre d'incendie et de secours d'Étaples,50.516424,1.6642303,SDIS 62,,,way,1047615693
-Centre d'incendie et de secours d'Étretat,49.7035908,0.2118025,SDIS 76,,,way,720668532
-Centre d'incendie et de secours de Ardres,50.8481687,1.9763315,SDIS 62,,,way,823426900
-Centre d'incendie et de secours de Bailly-en-Rivière,49.911832,1.3320005,SDIS 76,,,way,1240314345
-Centre d'incendie et de secours de Beaucamps-le-Vieux,49.842368,1.7804199,SDIS 80,,,way,332898782
-Centre d'incendie et de secours de Berck-sur-Mer,50.3985293,1.60079,SDIS 62,,,way,1047504468
-Centre d'incendie et de secours de Bernaville,50.132645,2.1585975,SDIS 80,,,way,363682719
-Centre d'incendie et de secours de Bourseville,50.1037438,1.5298404,SDIS 80,,,node,8946584839
-Centre d'incendie et de secours de Bouvaincourt-sur-Bresle,50.0278957,1.4947518,SDIS 80,,,way,332527158
-Centre d'incendie et de secours de Campagne-Beaurainville,50.4155101,1.8883687,SDIS 62,,,way,1047615687
-Centre d'incendie et de secours de Cany-Barville,49.7860071,0.6390127,SDIS 76,Cany-Barville,76450,way,390615186
-Centre d'incendie et de secours de Cayeux-sur-Mer,50.1791224,1.5025325,SDIS 80,,,way,963778449
-Centre d'incendie et de secours de Chépy,50.0621885,1.6458465,SDIS 80,,,way,319107473
-Centre d'incendie et de secours de Conty,49.743163,2.1556205,SDIS 80,,,way,177396931
-Centre d'incendie et de secours de Crécy-en-Ponthieu,50.2567543,1.8713602,SDIS 80,,,way,966999876
-Centre d'incendie et de secours de Desvres,50.6692396,1.8202637,SDIS 62,,,way,1047504469
-Centre d'incendie et de secours de Domart-en-Ponthieu,50.0746337,2.1234716,SDIS 80,,,way,287199745
-Centre d'incendie et de secours de Fauquembergues,50.5931376,2.0998225,SDIS 62,,,way,1047504471
-Centre d'incendie et de secours de Feuquières-en-Vimeu,50.068949,1.590907,SDIS 80,Feuquières-en-Vimeu,80210,way,319113963
-Centre d'incendie et de secours de Flixecourt,50.0232875,2.0687602,SDIS 80,,,way,966980968
-Centre d'incendie et de secours de Fontaine-le-Dun,49.8113321,0.8452675,SDIS 76,,,way,1238433572
-Centre d'incendie et de secours de Forceville-Oisemont,49.9591931,1.7764195,SDIS 80,,80140,way,486118927
-Centre d'incendie et de secours de Fort-Mahon,50.3433843,1.5746847,SDIS 80,,,node,8946498692
-Centre d'incendie et de secours de Fressennville,50.0648979,1.57888,SDIS 80,,,way,323775374
-Centre d'incendie et de secours de Friville-Escarbotin,50.0746178,1.5406666,SDIS 80,,,way,965390088
-Centre d'incendie et de secours de Fruges,50.5062489,2.1291388,SDIS 62,,,way,1051827276
-Centre d'incendie et de secours de Fécamp,49.7506648,0.4027842,SDIS 76,,,node,4405832429
-Centre d'incendie et de secours de Gamaches,49.9918822,1.5710476,SDIS 80,,,way,963778447
-Centre d'incendie et de secours de Grandcourt,49.9151718,1.4919376,SDIS 76,,,way,661234880
-Centre d'incendie et de secours de Londinières,49.8335222,1.4021907,SDIS 76,,,way,543573926
-Centre d'incendie et de secours de Marck,50.9460819,1.9442827,SDIS 62,,,way,823440068
-Centre d'incendie et de secours de Marquise,50.8099737,1.7073368,SDIS 62,,,way,1047615694
-Centre d'incendie et de secours de Mers-les-Bains,50.064137,1.385285,SDIS 80,,,way,331507202
-Centre d'incendie et de secours de Miannay,50.0972853,1.7197056,SDIS 80,,,node,8946341334
-Centre d'incendie et de secours de Molliens-Dreuil,49.885741,2.0232855,SDIS 80,,,way,295772392
-Centre d'incendie et de secours de Mons-Boubert,50.1290423,1.6633507,SDIS 80,,,node,8946341332
-Centre d'incendie et de secours de Montreuil-sur-Mer,50.4562705,1.7588462,SDIS 62,,,way,1047615688
-Centre d'Incendie et de Secours de Neuf-Châtel-en-Bray,49.7239896,1.4316676,SDIS 76,,,way,949637823
-Centre d'incendie et de secours de Nouvion-en-Ponthieu,50.2119135,1.778664,SDIS 80,,,way,314288689
-Centre d'incendie et de secours de Poix-de-Picardie,49.7749378,1.9889749,SDIS 80,,,way,629231670
-Centre d'incendie et de secours de Rue,50.2711675,1.680963,SDIS 80,,,way,250497474
-Centre d'incendie et de secours de Saigneville,50.1362939,1.7128877,SDIS 80,,,node,8946341333
-Centre d'incendie et de secours de Saint-Quentin-la-Motte-Croix-au-Bailly,50.073291,1.4517275,SDIS 80,,,way,332497134
-Centre d'incendie et de secours de Saint-Vaast-d'Équiqueville,49.8183574,1.2629138,SDIS 76,,,way,381733695
-Centre d'incendie et de secours de Saint-Valery-sur-Somme,50.18509,1.6236859,SDIS 80,,,way,291689994
-Centre d'incendie et de secours de Val de Trie,50.1100185,1.6886435,SDIS 80,,,way,313212835
-Centre d'incendie et de secours de Valmont,49.7445535,0.511673,SDIS 76,,,way,544112869
-Centre d'incendie et de secours de Veules-les-Roses,49.866814,0.7967021,SDIS 76,,,way,1238433573
-Centre d'incendie et de secours de Vignacourt,50.0115986,2.1989406,SDIS 80,,,way,258459030
-Centre d'incendie et de secours de Woignarue,50.1101507,1.4950399,,,,way,327652664
-Centre d'incendie et de secours de Woincourt,50.0653,1.538158,SDIS 80,,,way,320991106
-Centre d'incendie et de secours des Grandes-Ventes,49.7899534,1.2216486,SDIS 76,,,way,955982969
-Centre d'incendie et de secours du Crotoy,50.2216891,1.6286751,SDIS 80,,80550,node,8946498691
-Centre d'incendie et de secours Gravelines,50.9994325,2.1239015,SDIS 59,Gravelines,59820,way,178141527
-Centre d'incendie et de secours Les Prés Salés,50.0564339,1.4130111,SDIS 76,,,way,317574213
-Centre d'incendie et secours de Lumbres,50.705252,2.1102007,SDIS 62,,,way,386124587
-Centre de secours Eurotunnel,50.9186655,1.7933145,Getlink,,,way,106761545
-Centre de secours principal d'Abbeville,50.1036725,1.832998,SDIS 80,,,way,965390081
-Centre de secours principal de Boulogne-sur-Mer,50.71193,1.6087448,SDIS 62,,,way,89667833
-Centre de secours principal de Calais,50.9497929,1.8343353,SDIS 62,,,way,762110923
-Centre de secours principal de Dieppe,49.9147986,1.0913407,,Dieppe,76200,way,245105614
-Centre d’incendie et de secours,49.7675775,1.7516318,,,,way,529997715
-Centre d’incendie et de secours de Criel-sur-Mer,50.0109368,1.3066671,Service départemental d'incendie et de secours de la Seine-Maritime,Criel-sur-Mer,76910,way,181040827
 Cerrigydrudion Fire Station,53.0265813,-3.5614799,North Wales Fire and Rescue Service,,,way,601313374
 Chadderton Community Fire Station,53.5488998,-2.1436227,Greater Manchester Fire and Rescue Service,,,way,406425931
 Chapel-en-le-Frith Fire Station,53.3229922,-1.9113195,Derbyshire Fire & Rescue Service,,,way,739439647
@@ -873,15 +788,6 @@ Christchurch Fire Station,50.7434105,-1.7860668,Dorset & Wiltshire Fire and Resc
 Chulmleigh Fire Station,50.9122543,-3.8700101,,,,node,6682260296
 Cimla Fire Station,51.6514647,-3.7908373,,,,node,926584154
 Cirencester Community Fire Station,51.7085723,-1.9607127,,,,way,1110804723
-CIS Arques-la-Bataille,49.8805869,1.1276558,SDIS 76,Arques-la-Bataille,76880,way,1088765321
-CIS Blangy-sur-Bresle,49.9337617,1.6091652,SDIS de Seine-Maritime,,,way,1355238452
-CIS Doudeville,49.7271763,0.7838574,SDIS de Seine-Maritime,,,way,316228268
-CIS Envermeu,49.8987707,1.2548367,SDIS de la Seine-Maritime,,,way,737081793
-CIS Grainville-la-Teinturière,49.7495662,0.6361592,SDIS 76,,,way,390606176
-CIS Luneray,49.8232715,0.9282161,,,,way,285025572
-CIS Saint-Laurent-en-Caux,49.7508943,0.8736101,SDIS de la Seine-Maritime,,,way,615463360
-CIS Saint-Nicolas-d'Aliermont,49.8855078,1.2119517,SDIS de la Seine-Maritime,,,way,739168237
-CIS Saint-Valery-en-Caux,49.8618654,0.7006139,SDIS de la Seine-Maritime,,,way,746321378
 City of Derry Airport Fire Station,55.0393701,-7.1575572,City of Derry Airport,,,way,305751507
 Clacton Fire Station,51.8039798,1.1473112,,,,way,77627007
 Clapham Fire Station,51.4649027,-0.1408811,London Fire Brigade,London,SW4 0JT,way,85419294
@@ -898,7 +804,7 @@ Cliffe Fire Station,51.460499,0.4976692,Kent Fire & Rescue Service,,ME3 7QB,way,
 Clogheen Fire Depot,52.2756481,-7.9977578,Waterford Fire Service,Clogheen,,node,455352053
 Clogher Fire Station,54.413486,-7.1654171,Northern Ireland Fire & Rescue Service,Clogher,,way,1059925271
 Clonakilty Fire Station,51.6189672,-8.9033906,Cork County Fire Service,Clonakilty,P85AH26,way,1565306764
-Clones Fire Station,54.1813329,-7.2299233,Monaghan Fire and Civil Protection Service,Clones,,way,1156939872
+Clones Fire Station,54.181331,-7.2299199,Monaghan Fire and Civil Protection Service,Clones,,way,1156939872
 Clonmel Fire Station,52.3579313,-7.7126753,Tipperary Fire and Rescue Service,Clonmel,,way,842863305
 Clough Road Fire Station,53.7680239,-0.3402969,Humberside Fire and Rescue Service,,,way,153675798
 Cloughjordan Fire Station,52.9390242,-8.0299192,Tipperary Fire and Rescue Service,Cloughjordan,,way,1009212717
@@ -924,6 +830,7 @@ Colwyn Bay Fire Station,53.2884551,-3.7132503,North Wales Fire and Rescue Servic
 Combe Martin Community Fire Station,51.2003364,-4.0253384,Devon and Somerset Fire and Rescue Service,,,way,986967155
 Comber Fire Station,54.5527174,-5.755701,Northern Ireland Fire & Rescue Service,Comber,,way,1039192665
 Community Fire & Rescue Station,51.6359956,-2.3554606,,,,way,83696413
+Community Fire and Rescue Station Northleach,51.8314456,-1.8405402,,,,way,1303057185
 Community Fire Station,53.4485497,0.1395366,,,,node,8917597824
 Community Fire Station,53.2060212,-0.1105151,,Horncastle,LN9 6AG,way,186283753
 Community Fire Station Biggleswade,52.0879868,-0.2594587,,,,way,82081627
@@ -986,6 +893,7 @@ Crumlin Fire  Station,54.6224752,-6.2145704,Northern Ireland Fire & Rescue Servi
 Cudworth Fire Station,53.572226,-1.4295473,,,,way,295339732
 Cumbria Fire and Rescue service,54.1945903,-3.0902732,Cumbria Fire and Rescue service,Ulverston,LA12 0AB,node,986915522
 Cumbria Fire and Rescue Service,54.7118523,-3.4940732,Cumbria Fire and Rescue Service,Maryport,CA15 6NQ,way,1355628909
+Cumnock Community Fire Station,55.4477135,-4.2587959,,Cumnock,,way,1596748919
 Cupar Community Fire Station,56.3151957,-3.0140651,Scottish Fire and Rescue Service,Cupar,KY15 5ER,way,398353320
 Cushendall Fire Station,55.0781655,-6.0572604,Northern Ireland Fire & Rescue Service,,,way,1318437432
 Cwmbran Fire Station,51.6441409,-3.0256449,South Wales Fire and Rescue Service,,,node,975397929
@@ -1040,7 +948,6 @@ Dorking Fire Station,51.210679,-0.3304278,Surrey Fire and Rescue Service,North H
 Dornoch Fire Station,57.8793282,-4.0318109,,Dornoch,IV25 3SF,way,767524421
 Dorset & Wiltshire Fire Service,50.9290646,-2.3049166,Dorset & Wiltshire Fire Service,,,way,326112552
 Dorset Fire & Rescue,50.8576632,-2.1573807,,Blandford Forum,,way,508630247
-Douglas Fire Station,54.1542726,-4.5014266,Isle of Man Fire and Rescue Service,Douglas,IM1 5ED,way,59287720
 Douglas Fire Station,55.5539419,-3.8435344,Scottish Fire and Rescue Service,Lanark,ML11 0QY,way,89567555
 Doune Fire Station,56.1885101,-4.05303,,,,way,479360792
 Dowgate Fire Station,51.510035,-0.0901008,London Fire Brigade,,,node,473261115
@@ -1268,7 +1175,6 @@ Greenock Community Fire Station,55.9442527,-4.7480136,Scottish Fire and Rescue S
 Greenwich Fire Station,51.473842,-0.0137384,London Fire Brigade,,,way,1466598824
 Gretna Fire Station,54.9932892,-3.0676471,Scottish Fire and Rescue Service,Gretna,DG16 5AS,way,990424611
 Greystones Fire Station,53.1496161,-6.0701973,Wicklow Fire Brigade,Greystones,,way,113801004
-Groupement territorial Ouest,50.6687799,1.8193754,SDIS 62,,,way,1047504470
 Guildford Fire Station,51.2477526,-0.5736575,Surrey Fire and Rescue Service,Guildford,GU1 1DL,way,60954745
 Guilsborough Fire Station,52.353349,-1.0149995,,Northampton,NN6 8QR,node,1676248109
 Guisborough Community Fire Station,54.5365303,-1.0599299,,,,way,90610821
@@ -1478,7 +1384,6 @@ Kinlochleven Fire Station,56.7142046,-4.96483,,,,way,94129708
 Kinsale Fire Station,51.7092865,-8.5198458,Cork County Fire Service,Kinsale,,way,435594170
 Kintore Fire Station,57.239631,-2.3480696,,,,node,663075869
 Kinver Community Fire Station,52.4489479,-2.232391,,,DY7 6EW,way,881713355
-Kirk Michael Fire Station,54.2844638,-4.5888312,,,,way,112668228
 Kirkby Fire Station,53.4812189,-2.8835244,Merseyside Fire and Rescue Service,Liverpool,L32 8SJ,way,507331152
 Kirkby Lonsdale Fire Station,54.2017803,-2.5990966,Cumbria Fire and Rescue Service,Kirkby Lonsdale,LA6 2AD,way,361719296
 Kirkby Stephen Fire Station,54.4745082,-2.3512517,Cumbria Fire and Rescue Service,Kirkby Stephen,CA17 4HA,way,1365057821
@@ -1518,7 +1423,6 @@ Larne Fire Station,54.8523906,-5.8158296,Northern Ireland Fire & Rescue Service,
 Lauder Fire Station,55.7250471,-2.7633013,,,,way,99693556
 Launceston Community Fire Station,50.6247289,-4.3567416,,,,way,875899310
 Laurencekirk Community Fire Station,56.8353197,-2.4649272,Scottish Fire and Rescue Service,,,way,721768626
-Laxey Fire Station,54.2362993,-4.4076359,,,,way,335685976
 Lazonby Fire Station,54.747443,-2.7082157,Cumbria Fire and Rescue Service,Lazonby,CA10 1AJ,way,338318769
 LBA Fire Service,53.8697732,-1.6613184,LBA,Leeds,LS19 7TZ,way,56685988
 LCY Airfield Fire Station,51.5043448,0.0440655,,,,way,306842003
@@ -1839,7 +1743,6 @@ Peaks Lane Fire Station,53.5531004,-0.0745188,Humberside Fire and Rescue Service
 Pebworth Fire Station,52.115424,-1.8104669,,,,node,382137864
 Peckham Fire Station,51.4738848,-0.0779762,,,,way,74915223
 Peebles Community Fire Station,55.6492596,-3.1938818,Scottish Fire and Rescue Service,,,way,783773077
-Peel Fire Station,54.2210334,-4.6956499,,,,way,146890332
 Penicuik Fire Station,55.8311143,-3.2222818,Scottish Fire and Rescue Service,,,way,1497734441
 Penistone Fire Station,53.5259706,-1.6196586,South Yorkshire Fire & Rescue,Sheffield,S36 6HN,way,273950330
 Penketh Fire Station,53.3768803,-2.6773064,Cheshire Fire and Rescue Service,Warrington,WA5 2UW,way,757926515
@@ -1926,7 +1829,6 @@ Rainton Bridge Community Fire Station,54.8352268,-1.4845752,Tyne and Wear Fire a
 Ramsbottom Fire Station,53.654108,-2.3161682,,Bury,BL0 0PS,way,289420845
 Ramsbury Fire Station,51.4418682,-1.6088294,Dorset & Wiltshire Fire Service,Marlborough,SN8 2QN,way,254018633
 Ramsey Community Fire & Rescue Station,52.4518461,-0.1105165,Cambridgeshire Fire and Rescue Service,Huntingdon,PE26 1HS,way,800788955
-Ramsey Fire Station,54.3230406,-4.3890494,Isle of Man Fire and Rescue Service,,,way,162782083
 Ramsgate Fire Station,51.3394854,1.402487,Kent Fire and Rescue Service,,,way,1360721844
 Rastrick Fire Station,53.6818121,-1.7983957,West Yorkshire Fire and Rescue Service,Brighouse,HD6 3QH,way,363814299
 Rathdowney Fire Station,52.8533948,-7.5848482,Laois County Fire & Rescue Service,Rathdowney,,way,149070882
@@ -2214,7 +2116,7 @@ Temple Fire Station,51.4528579,-2.5868013,Avon Fire & Rescue,Bristol,BS1 6EU,way
 Tenbury Fire Station,52.3142161,-2.5934651,,,,way,620258685
 Tenby Fire & Rescue Station,51.6721496,-4.7022189,,,,way,1318454932
 Terrington Fire Station,52.7620129,0.3067863,Norfolk Fire and Rescue Service,,,way,564720530
-Tetbury Fire Station,51.6376727,-2.1627609,,,GL8 8DT,way,349605707
+Tetbury Fire Station,51.6376727,-2.1627609,,Tetbury,GL8 8DT,way,349605707
 Tettenhall Community Fire Station,52.5986435,-2.1720013,,Wolverhampton,WV6 8RU,way,297315853
 Tewkesbury Fire Station,51.9974167,-2.1535125,,,,way,380041961
 Thame Fire Station,51.7458425,-0.9767606,,,,way,359269812
