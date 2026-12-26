@@ -8,16 +8,20 @@ from urllib.error import URLError, HTTPError
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.join(ROOT,'data','emergency-services')
 os.makedirs(OUT,exist_ok=True)
-# Broad UK + Ireland bounding box; OSM results are community-mapped, not authoritative.
-BBOX='49.7,-11.0,61.2,2.2'
-QUERY=f'''[out:json][timeout:180];(
- node["amenity"="fire_station"]({BBOX}); way["amenity"="fire_station"]({BBOX}); relation["amenity"="fire_station"]({BBOX});
- node["amenity"="police"]({BBOX}); way["amenity"="police"]({BBOX}); relation["amenity"="police"]({BBOX});
- node["amenity"="ambulance_station"]({BBOX}); way["amenity"="ambulance_station"]({BBOX}); relation["amenity"="ambulance_station"]({BBOX});
- node["emergency"="ambulance_station"]({BBOX}); way["emergency"="ambulance_station"]({BBOX}); relation["emergency"="ambulance_station"]({BBOX});
- node["amenity"="hospital"]({BBOX}); way["amenity"="hospital"]({BBOX}); relation["amenity"="hospital"]({BBOX});
- node["healthcare"="hospital"]({BBOX}); way["healthcare"="hospital"]({BBOX}); relation["healthcare"="hospital"]({BBOX});
- node["building"="hospital"]({BBOX}); way["building"="hospital"]({BBOX}); relation["building"="hospital"]({BBOX});
+# Query the actual UK and Ireland country areas rather than a rectangular bbox.
+# This avoids accidental inclusion of French sites and keeps the full island coverage.
+QUERY='''[out:json][timeout:240];
+area["ISO3166-1"~"^(GB|IE)$"]["admin_level"="2"]->.countries;
+(
+ node["amenity"="fire_station"](area.countries); way["amenity"="fire_station"](area.countries); relation["amenity"="fire_station"](area.countries);
+ node["amenity"="police"](area.countries); way["amenity"="police"](area.countries); relation["amenity"="police"](area.countries);
+ node["amenity"="ambulance_station"](area.countries); way["amenity"="ambulance_station"](area.countries); relation["amenity"="ambulance_station"](area.countries);
+ node["emergency"="ambulance_station"](area.countries); way["emergency"="ambulance_station"](area.countries); relation["emergency"="ambulance_station"](area.countries);
+ node["healthcare"="ambulance_station"](area.countries); way["healthcare"="ambulance_station"](area.countries); relation["healthcare"="ambulance_station"](area.countries);
+ node["building"="ambulance_station"](area.countries); way["building"="ambulance_station"](area.countries); relation["building"="ambulance_station"](area.countries);
+ node["amenity"="hospital"](area.countries); way["amenity"="hospital"](area.countries); relation["amenity"="hospital"](area.countries);
+ node["healthcare"="hospital"](area.countries); way["healthcare"="hospital"](area.countries); relation["healthcare"="hospital"](area.countries);
+ node["building"="hospital"](area.countries); way["building"="hospital"](area.countries); relation["building"="hospital"](area.countries);
 );out center tags;'''
 ENDPOINTS=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass.private.coffee/api/interpreter']
 def fetch():
@@ -70,7 +74,11 @@ def classify(t):
         if t.get('amenity') in {'prison','detention'} or t.get('building') in {'prison','detention'}:
             return None
         return 'police'
-    if a=='ambulance_station' or e=='ambulance_station':
+    if a=='ambulance_station' or e=='ambulance_station' or h=='ambulance_station' or b=='ambulance_station':
+        # Keep explicitly mapped stations even when the OSM object has no name.
+        # Exclude facilities explicitly tagged as privately owned/operated.
+        if ownership=='private' or operator_type=='private':
+            return None
         return 'ambulance'
     if a=='hospital' or h=='hospital' or b=='hospital':
         operator=(t.get('operator','')+' '+t.get('operator:short','')).casefold()
