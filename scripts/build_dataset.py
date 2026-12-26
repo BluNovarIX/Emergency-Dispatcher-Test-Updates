@@ -40,6 +40,8 @@ def classify(t):
     a=t.get('amenity'); h=t.get('healthcare'); b=t.get('building'); e=t.get('emergency')
     # Museums and heritage displays are not operational stations, even if mis-tagged.
     name=t.get('name','').casefold()
+    ownership=t.get('ownership','').casefold()
+    operator_type=t.get('operator:type','').casefold()
     if (t.get('tourism')=='museum' or a=='museum' or t.get('historic')=='museum'
         or t.get('police','').casefold()=='museum' or 'museum' in name):
         return None
