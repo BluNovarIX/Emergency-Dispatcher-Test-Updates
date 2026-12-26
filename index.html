@@ -870,7 +870,75 @@ body.settings-open #map{pointer-events:none}
  #st :is(input,select,textarea){min-height:40px!important}
  #md :is(input,select,textarea),#pn :is(input,select,textarea),#settingsMenu :is(input,select,textarea){min-height:40px!important}
 }
-</style></head>
+</style>
+<style id="ios-layout-stability-fix">
+@media (max-width:700px) {
+  html, body { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  /* Prevent iOS automatic focus zoom on every form control, including dynamically-created fields. */
+  input, select, textarea, [contenteditable="true"] {
+    font-size:16px !important; line-height:1.25; max-width:100%;
+  }
+  input, select, textarea { min-height:40px; scroll-margin:8px; }
+  /* Keep the service icons in one fixed rail and open each panel beside it. */
+  #dock {
+    position:fixed !important; left:6px !important; right:auto !important;
+    top:46px !important; bottom:auto !important; width:42px !important;
+    max-width:42px !important; height:auto !important;
+    max-height:calc(100dvh - 54px) !important; padding:2px !important;
+    display:flex !important; flex-direction:column !important;
+    align-items:stretch !important; gap:5px !important;
+    overflow:visible !important; z-index:3000 !important;
+  }
+  #tabs {
+    display:flex !important; flex-direction:column !important;
+    align-items:stretch !important; gap:5px !important;
+    padding:0 !important; margin:0 !important; overflow:visible !important;
+  }
+  #tabs button {
+    flex:0 0 38px !important; width:38px !important; min-width:38px !important;
+    height:38px !important; min-height:38px !important; margin:0 !important;
+    padding:0 !important; display:flex !important;
+    align-items:center !important; justify-content:center !important;
+  }
+  #pn {
+    position:absolute !important; left:46px !important; right:auto !important;
+    top:0 !important; width:min(270px,calc(100vw - 58px)) !important;
+    max-width:270px !important; max-height:calc(100dvh - 54px) !important;
+    margin:0 !important; overflow-x:hidden !important; overflow-y:auto !important;
+    z-index:3001 !important;
+  }
+  #md:not(.help-mode) {
+    position:fixed !important; left:53px !important; right:auto !important;
+    top:46px !important; bottom:auto !important;
+    width:min(270px,calc(100vw - 61px)) !important; max-width:270px !important;
+    height:auto !important; max-height:calc(100dvh - 54px) !important;
+    margin:0 !important; z-index:3100 !important;
+  }
+  #md:not(.help-mode) .card {
+    width:100% !important; max-width:100% !important;
+    max-height:calc(100dvh - 54px) !important;
+    overflow-x:hidden !important; overflow-y:auto !important;
+  }
+  #settingsMenu {
+    position:fixed !important; left:53px !important; right:auto !important;
+    top:46px !important; bottom:auto !important;
+    width:min(250px,calc(100vw - 61px)) !important; max-width:250px !important;
+    max-height:calc(100dvh - 54px) !important;
+    overflow-x:hidden !important; overflow-y:auto !important; z-index:3200 !important;
+  }
+  #bn {
+    position:fixed !important; left:53px !important; right:auto !important;
+    top:46px !important; bottom:auto !important;
+    width:min(250px,calc(100vw - 61px)) !important; max-width:250px !important;
+    max-height:calc(100dvh - 54px) !important; z-index:3050 !important;
+  }
+  #bn .build-pop {
+    max-height:calc(100dvh - 54px) !important;
+    overflow-x:hidden !important; overflow-y:auto !important;
+  }
+}
+</style>
+</head>
 <body>
 <header>
 <b class="logo">🚨 Emergency Dispatch</b>
