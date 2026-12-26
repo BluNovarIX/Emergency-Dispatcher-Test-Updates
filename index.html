@@ -1117,7 +1117,7 @@ const PATIENT_RULES={
 };
 const PRISONER_RULES={"Shoplifting suspect":{count:1,description:"The suspect may require police custody followed by transfer to prison."}};
 function ownedCount(k){return S.vh.filter(v=>v.kind===k).length}
-function hospitalForPatient(rule){return S.hosp.find(h=>(h.facilities||[]).includes(rule.department)&&(h.patients||[]).length+(h.reserved||0)<HOSPITAL_CAP[h.lv])||null}
+function hospitalForPatient(rule){return S.hosp.find(h=>{const facilities=h.facilities||[];const supports=facilities.includes(rule.department)||(rule.department==="Trauma centre"&&facilities.includes("Major trauma centre"));return supports&&(h.patients||[]).length+(h.reserved||0)<HOSPITAL_CAP[h.lv]})||null}
 function custodyStation(){return S.st.find(st=>st.type==="police"&&(st.cells||0)>0&&(st.prisoners||[]).length+(st.cellsReserved||0)<st.cells)||null}
 function missionEligible(sc){
  if(/breakdown/i.test(sc[0])&&!S.st.some(st=>st.type==="recovery"))return false;
