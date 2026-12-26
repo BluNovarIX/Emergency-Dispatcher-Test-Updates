@@ -776,8 +776,10 @@ body.settings-open #map{pointer-events:none}
 @media(max-width:700px){#md{top:44px!important;left:7px!important;width:min(340px,calc(100vw - 14px))!important;max-width:calc(100vw - 14px)!important;max-height:calc(100dvh - 52px)!important}#md .card{max-height:calc(100dvh - 52px)!important;padding:7px!important;gap:5px!important}#md .card>button{min-height:30px!important;font-size:10px!important}#pn{top:44px!important;left:7px!important;width:min(340px,calc(100vw - 14px))!important;max-height:calc(100dvh - 52px)!important}}
 </style><style id="staff-menu-viewport-and-vehicle-label-fix">
 /* Staff panels: keep the entire menu inside the visible browser viewport and scroll the panel itself. */
-#md{position:fixed!important;top:44px!important;left:7px!important;right:auto!important;bottom:8px!important;width:min(340px,calc(100vw - 14px))!important;height:auto!important;max-height:none!important;display:flex!important;align-items:stretch!important;overflow:hidden!important;pointer-events:none!important;touch-action:pan-y!important}
-#md .card{height:auto!important;min-height:0!important;max-height:100%!important;flex:1 1 auto!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;touch-action:pan-y!important;align-content:start!important}
+#md{position:fixed!important;top:44px!important;left:7px!important;right:auto!important;bottom:auto!important;width:min(340px,calc(100vw - 14px))!important;height:auto!important;max-height:calc(100dvh - 52px)!important;display:block!important;align-items:initial!important;overflow-y:auto!important;overflow-x:hidden!important;pointer-events:auto!important;touch-action:pan-y!important;overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important}
+#md .card{height:auto!important;min-height:0!important;max-height:none!important;flex:none!important;overflow:visible!important;overflow-x:hidden!important;overscroll-behavior:contain!important;touch-action:pan-y!important;align-content:start!important}
+#md.help-mode{top:0!important;left:0!important;right:0!important;bottom:0!important;width:auto!important;height:auto!important;max-height:none!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;padding:12px!important;background:rgba(4,9,16,.78)!important;pointer-events:auto!important}
+#md.help-mode .card{width:min(650px,100%)!important;max-width:650px!important;max-height:calc(100dvh - 24px)!important;display:flex!important;flex-direction:column!important;overflow:auto!important;padding:14px!important}
 #md .card.staff-assign-menu{grid-template-columns:minmax(0,1fr)!important}
 #md .card.staff-assign-menu>.mh,#md .card.staff-assign-menu>p,#md .card.staff-assign-menu>.staff-assign-options,#md .card.staff-assign-menu>[data-staff-menu]{grid-column:1/-1!important;width:100%!important;min-width:0!important}
 #md .card.staff-assign-menu .staff-assign-options{display:flex!important;flex-direction:column!important;gap:6px!important;max-height:none!important;overflow:visible!important}
@@ -793,8 +795,8 @@ body.settings-open #map{pointer-events:none}
 #md .card .rename-unit button{min-width:42px!important;padding:6px 5px!important}
 #md .card .vehicle-purchase b{white-space:nowrap!important;word-break:keep-all!important;overflow-wrap:normal!important;writing-mode:horizontal-tb!important}
 @media(max-width:700px){
- #md{top:44px!important;left:7px!important;right:7px!important;bottom:calc(7px + env(safe-area-inset-bottom,0px))!important;width:auto!important;max-width:none!important}
- #md .card{max-height:100%!important;padding:8px!important}
+ #md{top:44px!important;left:7px!important;right:auto!important;bottom:auto!important;width:min(340px,calc(100vw - 14px))!important;max-width:calc(100vw - 14px)!important;max-height:calc(100dvh - 52px)!important}
+ #md .card{max-height:none!important;padding:8px!important}
  #md .card .rename-unit{grid-template-columns:22px minmax(62px,.8fr) minmax(82px,1.2fr) auto!important;gap:4px!important}
 }
 @media(max-width:370px){
@@ -1145,7 +1147,7 @@ function unitStationCode(st){
  if(st.unitCode)return st.unitCode;
  const raw=String(st.name||"UNIT").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase();
  const words=raw.replace(/\b(FIRE|POLICE|AMBULANCE|STATION|HEADQUARTERS|HQ|HOSPITAL|DEPOT|ROAD|SERVICE|NHS|TRUST)\b/g," ").replace(/[^A-Z0-9 ]/g," ").trim().split(/\s+/).filter(Boolean);
- const base=(words[0]||"UNIT").slice(0,3).padEnd(3,"X");
+ const base=(words.length>1?words.map(w=>w[0]).join("").slice(0,3):(words[0]||"UNIT").slice(0,3)).padEnd(3,"X");
  const used=new Set((S.st||[]).filter(x=>x.id!==st.id).map(x=>x.unitCode).filter(Boolean));
  let code=base,n=2;while(used.has(code))code=base+n++;
  st.unitCode=code;return code;
@@ -1167,7 +1169,7 @@ function migrateUnitCallsigns(){
  for(const st of [...(S.st||[])].sort((a,b)=>(a.id||0)-(b.id||0))){
   const raw=String(st.name||"UNIT").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase();
   const words=raw.replace(/\b(FIRE|POLICE|AMBULANCE|STATION|HEADQUARTERS|HQ|HOSPITAL|DEPOT|ROAD|SERVICE|NHS|TRUST)\b/g," ").replace(/[^A-Z0-9 ]/g," ").trim().split(/\s+/).filter(Boolean);
-  const base=(words[0]||"UNIT").slice(0,3).padEnd(3,"X");
+  const base=(words.length>1?words.map(w=>w[0]).join("").slice(0,3):(words[0]||"UNIT").slice(0,3)).padEnd(3,"X");
   let code=String(st.unitCode||"");if(!code||used.has(code)){code=base;let n=2;while(used.has(code))code=base+n++}
   st.unitCode=code;used.add(code);
  }
