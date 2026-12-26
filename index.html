@@ -871,71 +871,60 @@ body.settings-open #map{pointer-events:none}
  #md :is(input,select,textarea),#pn :is(input,select,textarea),#settingsMenu :is(input,select,textarea){min-height:40px!important}
 }
 </style>
-<style id="ios-layout-stability-fix">
-@media (max-width:700px) {
-  html, body { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
-  /* Prevent iOS automatic focus zoom on every form control, including dynamically-created fields. */
-  input, select, textarea, [contenteditable="true"] {
-    font-size:16px !important; line-height:1.25; max-width:100%;
-  }
-  input, select, textarea { min-height:40px; scroll-margin:8px; }
-  /* Keep the service icons in one fixed rail and open each panel beside it. */
-  #dock {
-    position:fixed !important; left:6px !important; right:auto !important;
-    top:46px !important; bottom:auto !important; width:42px !important;
-    max-width:42px !important; height:auto !important;
-    max-height:calc(100dvh - 54px) !important; padding:2px !important;
-    display:flex !important; flex-direction:column !important;
-    align-items:stretch !important; gap:5px !important;
-    overflow:visible !important; z-index:3000 !important;
-  }
-  #tabs {
-    display:flex !important; flex-direction:column !important;
-    align-items:stretch !important; gap:5px !important;
-    padding:0 !important; margin:0 !important; overflow:visible !important;
-  }
-  #tabs button {
-    flex:0 0 38px !important; width:38px !important; min-width:38px !important;
-    height:38px !important; min-height:38px !important; margin:0 !important;
-    padding:0 !important; display:flex !important;
-    align-items:center !important; justify-content:center !important;
-  }
-  #pn {
-    position:absolute !important; left:46px !important; right:auto !important;
-    top:0 !important; width:min(270px,calc(100vw - 58px)) !important;
-    max-width:270px !important; max-height:calc(100dvh - 54px) !important;
-    margin:0 !important; overflow-x:hidden !important; overflow-y:auto !important;
-    z-index:3001 !important;
-  }
-  #md:not(.help-mode) {
-    position:fixed !important; left:53px !important; right:auto !important;
-    top:46px !important; bottom:auto !important;
-    width:min(270px,calc(100vw - 61px)) !important; max-width:270px !important;
-    height:auto !important; max-height:calc(100dvh - 54px) !important;
-    margin:0 !important; z-index:3100 !important;
-  }
-  #md:not(.help-mode) .card {
-    width:100% !important; max-width:100% !important;
-    max-height:calc(100dvh - 54px) !important;
-    overflow-x:hidden !important; overflow-y:auto !important;
-  }
-  #settingsMenu {
-    position:fixed !important; left:53px !important; right:auto !important;
-    top:46px !important; bottom:auto !important;
-    width:min(250px,calc(100vw - 61px)) !important; max-width:250px !important;
-    max-height:calc(100dvh - 54px) !important;
-    overflow-x:hidden !important; overflow-y:auto !important; z-index:3200 !important;
-  }
-  #bn {
-    position:fixed !important; left:53px !important; right:auto !important;
-    top:46px !important; bottom:auto !important;
-    width:min(250px,calc(100vw - 61px)) !important; max-width:250px !important;
-    max-height:calc(100dvh - 54px) !important; z-index:3050 !important;
-  }
-  #bn .build-pop {
-    max-height:calc(100dvh - 54px) !important;
-    overflow-x:hidden !important; overflow-y:auto !important;
-  }
+
+
+<style id="compact-menu-and-starter-layout-fix">
+#st{align-items:flex-start!important;justify-content:flex-start!important;overflow-x:hidden!important;overflow-y:auto!important;padding:calc(10px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px))!important}
+#st>.starter-shell{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:9px!important;width:100%!important;max-width:520px!important;margin:0 auto!important}
+#st .starter-brand{position:static!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:3px!important;width:100%!important}
+#st .starter-brand img{width:auto!important;height:auto!important;max-width:min(132px,34vw)!important;max-height:68px!important;object-fit:contain!important}
+#st .starter-brand h1{font-size:18px!important;line-height:1.15!important}
+#st .starter-brand p{font-size:10px!important;max-width:360px!important;line-height:1.25!important}
+#st .starter-choice-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;width:100%!important}
+#st .starter-choice{min-height:48px!important;padding:7px 9px!important;gap:3px!important}
+#st .starter-choice strong{font-size:12px!important}
+#st .starter-choice small{font-size:9px!important;line-height:1.2!important}
+#st .starter-setup{padding:9px!important;gap:7px!important}
+#st .starter-section-heading>b{font-size:12px!important}
+#st .starter-section-heading>small{font-size:10px!important;line-height:1.25!important}
+#st .starter-settings-grid{gap:7px!important}
+#st .starter-field label{font-size:10px!important}
+#st .starter-field select{font-size:16px!important;min-height:36px!important;padding:6px 7px!important}
+#st #sf input{font-size:16px!important;min-height:38px!important}
+#st #sf button{min-height:36px!important;font-size:11px!important;padding:6px 8px!important}
+#st .pre{max-height:20dvh!important}
+#st .pre button{min-height:34px!important;padding:6px 8px!important;font-size:11px!important}
+#st .starter-footer{gap:6px!important}
+#st .starter-footer button{min-height:34px!important;font-size:10px!important;padding:6px 8px!important}
+#dock{z-index:1100}
+#tabs{align-items:stretch}
+#tabs button{min-height:34px!important;padding:5px 7px!important;font-size:10px!important}
+#pn{font-size:11px!important;padding:7px 8px!important;gap:5px!important}
+#pn h3{font-size:12px!important}
+#pn button,#pn .row{min-height:34px!important;font-size:11px!important;padding:6px 7px!important}
+#md:not(.help-mode){width:min(250px,calc(100vw - 14px))!important;max-height:calc(var(--app-height,100dvh) - 54px)!important;overflow:hidden!important}
+#md:not(.help-mode) .card{width:100%!important;max-height:calc(var(--app-height,100dvh) - 54px)!important;padding:7px!important;gap:5px!important;font-size:11px!important;overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch!important}
+#md .card .mh{font-size:12px!important;min-height:28px!important}
+#md .card h3{font-size:12px!important;margin:3px 0!important}
+#md .card p,#md .card label,#md .card small{font-size:10px!important;line-height:1.3!important}
+#md .card button{min-height:32px!important;padding:5px 7px!important;font-size:10px!important;line-height:1.2!important}
+#md .card input,#md .card select,#md .card textarea,#settingsMenu input,#settingsMenu select{font-size:16px!important;min-height:36px!important;padding:5px 7px!important}
+#settingsMenu{width:min(235px,calc(100vw - 14px))!important;padding:7px!important;font-size:11px!important;max-height:calc(var(--app-height,100dvh) - 54px)!important}
+#settingsMenu h2,#settingsMenu h3{font-size:13px!important}
+#settingsMenu .settings-row{min-height:34px!important;gap:5px!important}
+#settingsMenu button{min-height:32px!important;padding:5px 7px!important;font-size:10px!important}
+#bn .build-pop{font-size:11px!important;max-height:calc(var(--app-height,100dvh) - 60px)!important}
+@media(max-width:700px){
+ #st{padding-left:9px!important;padding-right:9px!important}
+ #st .starter-brand img{max-width:110px!important;max-height:58px!important}
+ #st .starter-setup{padding:8px!important}
+ #md:not(.help-mode){left:7px!important;right:auto!important;top:44px!important;width:min(250px,calc(100vw - 14px))!important}
+ #settingsMenu{left:7px!important;right:auto!important;top:44px!important;width:min(235px,calc(100vw - 14px))!important}
+}
+@media(max-width:380px){
+ #st .starter-settings-grid{grid-template-columns:1fr!important}
+ #st .starter-brand img{max-width:96px!important;max-height:50px!important}
+ #st .starter-choice small{font-size:9px!important}
 }
 </style>
 </head>
@@ -1863,6 +1852,10 @@ if(saved){
 loadIconAssets();
 // Location search remains available independently of map-tile connectivity.
 </script>
-</body>
+<script id="preserve-dropdown-interactions">
+document.addEventListener("click",function(e){
+  if(e.target && e.target.closest && e.target.closest("select")) e.stopPropagation();
+},false);
+</script></body>
 </html>
 <!-- pages deployment retry: 1d37d24a273c3f81df79a7607f6b28e26549e140 -->
