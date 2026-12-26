@@ -105,7 +105,22 @@ for el in data.get('elements',[]):
     key=(service,el['type'],el['id'])
     if key in seen: continue
     seen.add(key)
-    props={'service':service,'name':tags.get('name') or tags.get('operator') or '', 'operator':tags.get('operator',''), 'operator_type':tags.get('operator:type',''), 'osm_type':el['type'],'osm_id':el['id'], 'postcode':tags.get('addr:postcode',''), 'city':tags.get('addr:city') or tags.get('addr:town') or tags.get('addr:village',''), 'country':tags.get('addr:country','')}
+    city=tags.get('addr:city') or tags.get('addr:town') or tags.get('addr:village') or tags.get('addr:hamlet') or tags.get('addr:suburb') or ''
+    street=tags.get('addr:street') or tags.get('street') or tags.get('addr:place') or ''
+    original_name=(tags.get('name') or '').strip()
+    service_label={'ambulance':'Ambulance','fire':'Fire','police':'Police'}.get(service)
+    name_source='OpenStreetMap name'
+    display_name=original_name
+    if not display_name and service_label:
+        # Use the mapped street/address first, then the locality. Do not pretend
+        # an operator name is a street name or invent a road that is not mapped.
+        location_name=street or city
+        display_name=f"{location_name} {service_label} Station" if location_name else f"Unnamed {service_label} Station"
+        name_source='Generated from OSM street/address' if street else ('Generated from OSM locality' if city else 'Generic fallback; street not mapped')
+    elif not display_name:
+        display_name=street+' NHS Hospital' if street else (city+' NHS Hospital' if city else 'NHS Hospital')
+        name_source='Generated from OSM street/address' if street else 'Generated from OSM locality'
+    props={'service':service,'name':display_name, 'name_source':name_source, 'operator':tags.get('operator',''), 'operator_type':tags.get('operator:type',''), 'osm_type':el['type'],'osm_id':el['id'], 'postcode':tags.get('addr:postcode',''), 'city':city, 'street':street, 'country':tags.get('addr:country','')}
     features.append({'type':'Feature','geometry':{'type':'Point','coordinates':[lon,lat]},'properties':props})
 # Supplemental, source-checked operational bases that are missing from the OSM station layer.
 # Coordinates are published by the NHS provider directory; the SWASFT area map also lists Warminster.
@@ -131,10 +146,10 @@ geo={'type':'FeatureCollection','name':'UK and Ireland Emergency Services','sour
 with open(os.path.join(OUT,'emergency_services.geojson'),'w',encoding='utf-8') as f: json.dump(geo,f,ensure_ascii=False,separators=(',',':'))
 for kind,filename in [('fire','fire_stations.csv'),('police','police_stations.csv'),('ambulance','ambulance_stations.csv'),('hospital','hospitals.csv')]:
     with open(os.path.join(OUT,filename),'w',newline='',encoding='utf-8-sig') as f:
-        w=csv.writer(f);w.writerow(['name','latitude','longitude','operator','city','postcode','osm_type','osm_id','source'])
+        w=csv.writer(f);w.writerow(['name','latitude','longitude','operator','city','postcode','osm_type','osm_id','source','name_source','street'])
         for ft in features:
             p=ft['properties']
-            if p['service']==kind:w.writerow([p['name'],ft['geometry']['coordinates'][1],ft['geometry']['coordinates'][0],p['operator'],p['city'],p['postcode'],p['osm_type'],p['osm_id'],p.get('source','OpenStreetMap')])
-meta={'dataset':'UK and Ireland emergency services','generated_at':geo['generated_at'],'source':'OpenStreetMap contributors','licence':'Open Database License (ODbL) 1.0','counts':counts,'total':len(features),'coverage_note':'OpenStreetMap is community-mapped and is not a complete national register. Selected official ambulance service location lists and source-checked NHS provider records are used for validation and manual supplements; coverage can still vary by area. Not for real emergency dispatch.','supplemental_sources_checked':['https://www.londonambulance.nhs.uk/contact-us/our-locations/','https://www.eastamb.nhs.uk/join-the-team/working-for-us/EEAST-station-list','https://www.secamb.nhs.uk/our-locations/','https://www.wmas.nhs.uk/about-us/locations/','https://www.scottishambulance.com/media/tblnlzo0/foi-24-455-station-list.pdf','https://www.yas.nhs.uk/contact-us/contact-us/','https://www.kidsinaction.org.uk/wp-content/uploads/2024/01/Cornwall-Ambulance-Station-Map-2023.pdf'],'manual_ambulance_locations':2}
+            if p['service']==kind:w.writerow([p['name'],ft['geometry']['coordinates'][1],ft['geometry']['coordinates'][0],p['operator'],p['city'],p['postcode'],p['osm_type'],p['osm_id'],p.get('source','OpenStreetMap'),p.get('name_source','Official supplemental location name'),p.get('street','')])
+meta={'dataset':'UK and Ireland emergency services','generated_at':geo['generated_at'],'source':'OpenStreetMap contributors','licence':'Open Database License (ODbL) 1.0','counts':counts,'total':len(features),'coverage_note':'OpenStreetMap is community-mapped and is not a complete national register. Selected official ambulance service location lists and source-checked NHS provider records are used for validation and manual supplements; coverage can still vary by area. Not for real emergency dispatch.','supplemental_sources_checked':['https://www.londonambulance.nhs.uk/contact-us/our-locations/','https://www.eastamb.nhs.uk/join-the-team/working-for-us/EEAST-station-list','https://www.secamb.nhs.uk/our-locations/','https://www.wmas.nhs.uk/about-us/locations/','https://www.scottishambulance.com/media/tblnlzo0/foi-24-455-station-list.pdf','https://www.yas.nhs.uk/contact-us/contact-us/','https://www.kidsinaction.org.uk/wp-content/uploads/2024/01/Cornwall-Ambulance-Station-Map-2023.pdf'],'manual_ambulance_locations':2,'station_names_generated_from_street_or_locality':sum(1 for ft in features if ft['properties'].get('name_source') in ('Generated from OSM street/address','Generated from OSM locality'))}
 with open(os.path.join(OUT,'metadata.json'),'w',encoding='utf-8') as f:json.dump(meta,f,indent=2)
 print('Dataset generated:',counts,'TOTAL',len(features))
