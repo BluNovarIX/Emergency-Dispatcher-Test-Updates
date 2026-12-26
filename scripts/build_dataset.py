@@ -107,16 +107,34 @@ for el in data.get('elements',[]):
     seen.add(key)
     props={'service':service,'name':tags.get('name') or tags.get('operator') or '', 'operator':tags.get('operator',''), 'operator_type':tags.get('operator:type',''), 'osm_type':el['type'],'osm_id':el['id'], 'postcode':tags.get('addr:postcode',''), 'city':tags.get('addr:city') or tags.get('addr:town') or tags.get('addr:village',''), 'country':tags.get('addr:country','')}
     features.append({'type':'Feature','geometry':{'type':'Point','coordinates':[lon,lat]},'properties':props})
+# Supplemental, source-checked operational bases that are missing from the OSM station layer.
+# Coordinates are published by the NHS provider directory; the SWASFT area map also lists Warminster.
+supplemental_ambulance=[
+    {'name':'Warminster Ambulance Station','lat':51.205276,'lon':-2.177739,'operator':'South Western Ambulance Service NHS Foundation Trust','city':'Warminster','postcode':'BA12 9BR','source':'NHS provider directory / SWASFT station map','id':'warminster-ambulance-station'},
+    {'name':'Warminster 2 Ambulance Station','lat':51.212899,'lon':-2.190553,'operator':'South Western Ambulance Service NHS Foundation Trust','city':'Warminster','postcode':'BA12 8SR','source':'NHS provider directory','id':'warminster-2-ambulance-station'},
+]
+for site in supplemental_ambulance:
+    lat,lon=site['lat'],site['lon']
+    nearby=any(f['properties']['service']=='ambulance' and
+               abs(f['geometry']['coordinates'][1]-lat)<0.0015 and
+               abs(f['geometry']['coordinates'][0]-lon)<0.002
+               for f in features)
+    if not nearby:
+        props={'service':'ambulance','name':site['name'],'operator':site['operator'],
+               'operator_type':'public','osm_type':'manual','osm_id':site['id'],
+               'postcode':site['postcode'],'city':site['city'],'country':'GB',
+               'source':site['source']}
+        features.append({'type':'Feature','geometry':{'type':'Point','coordinates':[lon,lat]},'properties':props})
 features.sort(key=lambda f:(f['properties']['service'],f['properties']['name'].casefold()))
 counts={k:sum(f['properties']['service']==k for f in features) for k in ['fire','police','ambulance','hospital']}
 geo={'type':'FeatureCollection','name':'UK and Ireland Emergency Services','source':'OpenStreetMap','licence':'ODbL 1.0','generated_at':datetime.now(timezone.utc).isoformat(),'features':features}
 with open(os.path.join(OUT,'emergency_services.geojson'),'w',encoding='utf-8') as f: json.dump(geo,f,ensure_ascii=False,separators=(',',':'))
 for kind,filename in [('fire','fire_stations.csv'),('police','police_stations.csv'),('ambulance','ambulance_stations.csv'),('hospital','hospitals.csv')]:
     with open(os.path.join(OUT,filename),'w',newline='',encoding='utf-8-sig') as f:
-        w=csv.writer(f);w.writerow(['name','latitude','longitude','operator','city','postcode','osm_type','osm_id'])
+        w=csv.writer(f);w.writerow(['name','latitude','longitude','operator','city','postcode','osm_type','osm_id','source'])
         for ft in features:
             p=ft['properties']
-            if p['service']==kind:w.writerow([p['name'],ft['geometry']['coordinates'][1],ft['geometry']['coordinates'][0],p['operator'],p['city'],p['postcode'],p['osm_type'],p['osm_id']])
-meta={'dataset':'UK and Ireland emergency services','generated_at':geo['generated_at'],'source':'OpenStreetMap contributors','licence':'Open Database License (ODbL) 1.0','counts':counts,'total':len(features),'coverage_note':'Community-mapped data; completeness and accuracy vary by area. Not for real emergency dispatch.'}
+            if p['service']==kind:w.writerow([p['name'],ft['geometry']['coordinates'][1],ft['geometry']['coordinates'][0],p['operator'],p['city'],p['postcode'],p['osm_type'],p['osm_id'],p.get('source','OpenStreetMap')])
+meta={'dataset':'UK and Ireland emergency services','generated_at':geo['generated_at'],'source':'OpenStreetMap contributors','licence':'Open Database License (ODbL) 1.0','counts':counts,'total':len(features),'coverage_note':'OpenStreetMap is community-mapped and is not a complete national register. Selected official ambulance service location lists and source-checked NHS provider records are used for validation and manual supplements; coverage can still vary by area. Not for real emergency dispatch.','supplemental_sources_checked':['https://www.londonambulance.nhs.uk/contact-us/our-locations/','https://www.eastamb.nhs.uk/join-the-team/working-for-us/EEAST-station-list','https://www.secamb.nhs.uk/our-locations/','https://www.wmas.nhs.uk/about-us/locations/','https://www.scottishambulance.com/media/tblnlzo0/foi-24-455-station-list.pdf','https://www.yas.nhs.uk/contact-us/contact-us/','https://www.kidsinaction.org.uk/wp-content/uploads/2024/01/Cornwall-Ambulance-Station-Map-2023.pdf'],'manual_ambulance_locations':2}
 with open(os.path.join(OUT,'metadata.json'),'w',encoding='utf-8') as f:json.dump(meta,f,indent=2)
 print('Dataset generated:',counts,'TOTAL',len(features))
