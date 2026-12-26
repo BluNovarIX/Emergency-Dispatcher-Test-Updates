@@ -809,7 +809,7 @@ body.settings-open #map{pointer-events:none}
 .candidate-building{filter:grayscale(1)!important;opacity:.68!important;transform:scale(.72);transform-origin:center}
 .candidate-building img{filter:grayscale(1)!important;opacity:.68}
 .candidate-marker .ml{font-size:9px!important;line-height:1.05!important;color:var(--ink)!important;text-shadow:0 1px 3px #000,0 0 4px #000!important}
-#st>.starter-shell{max-width:440px!important;gap:7px!important}
+#st{overflow:hidden!important}#st>.starter-shell{max-width:440px!important;max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))!important;overflow:hidden!important;gap:7px!important}#st .pre{overflow-y:auto!important;overscroll-behavior:contain!important}
 #st .starter-brand img{width:min(150px,42vw)!important;max-height:82px!important}
 #st .starter-brand h1{font-size:18px!important;line-height:1.15!important}
 #st .starter-brand p{font-size:11px!important}
