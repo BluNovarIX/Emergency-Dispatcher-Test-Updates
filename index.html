@@ -854,6 +854,22 @@ body.settings-open #map{pointer-events:none}
  #md:not(.help-mode){top:44px!important;left:6px!important;width:min(320px,calc(100vw - 12px))!important;max-height:calc(100dvh - 50px)!important}
  #md:not(.help-mode) .card{max-height:calc(100dvh - 50px)!important}
 }
+</style><style id="ios-zoom-stability-fix">
+/* iOS Safari/Chrome zooms the page when a focused form control is below 16px. */
+@media(max-width:700px){
+ html,body{touch-action:pan-x pan-y}
+ #st :is(input,select,textarea),
+ #pn :is(input,select,textarea),
+ #md :is(input,select,textarea),
+ #settingsMenu :is(input,select,textarea),
+ #bn :is(input,select,textarea),
+ .build-pop :is(input,select,textarea){
+   font-size:16px!important;
+   -webkit-text-size-adjust:100%;
+ }
+ #st :is(input,select,textarea){min-height:40px!important}
+ #md :is(input,select,textarea),#pn :is(input,select,textarea),#settingsMenu :is(input,select,textarea){min-height:40px!important}
+}
 </style></head>
 <body>
 <header>
@@ -1736,7 +1752,7 @@ pre.innerHTML=CITIES.map(c=>`<button type="button" data-c="${c[1]},${c[2]}">${c[
 refreshResume();
 $("#loadGameBtn").onclick=()=>{const data=readSave();if(data){$("#callFrequency").value=SPAWN_RULES[data.state.frequency]?data.state.frequency:"normal";begin(data.state.c[0],data.state.c[1],data)}else refreshResume()};
 $("#deleteSaveMenuBtn").onclick=deleteSavedGame;
-$("#newGameBtn").onclick=()=>{$("#startIntro").textContent="Choose your first service and call frequency, then search for a town and select an active station.";$("#startSetup").classList.add("starter-setup-active");$("#startService").focus();$("#startService").scrollIntoView({behavior:"smooth",block:"center"})};
+$("#newGameBtn").onclick=()=>{$("#startIntro").textContent="Choose your first service and call frequency, then search for a town and select an active station.";$("#startSetup").classList.add("starter-setup-active")};
 $("#helpStartBtn").onclick=openHelpScreen;
 let layoutResizeFrame=0;
 function refreshViewportLayout(){if(layoutResizeFrame)return;layoutResizeFrame=requestAnimationFrame(()=>{layoutResizeFrame=0;const vv=window.visualViewport;const h=vv&&Math.abs(vv.scale-1)<.01?vv.height:window.innerHeight;if(Number.isFinite(h)&&h>0)document.documentElement.style.setProperty("--app-height",Math.round(h)+"px");if(map){map.invalidateSize({pan:false});const gl=baseLayer&&baseLayer.getMaplibreMap&&baseLayer.getMaplibreMap();if(gl&&typeof gl.resize==="function")gl.resize();if(typeof updateCadZoom==="function")updateCadZoom();}})}
