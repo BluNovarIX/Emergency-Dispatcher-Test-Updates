@@ -1318,7 +1318,7 @@ else if(S.tab==="upgrades")h='<h3>Station upgrades</h3>'+(S.st.length?S.st.map(s
 else if(S.tab==="missions")h='<p><b>Mission expansions</b></p><p class="mute">Purchase optional incident packs to add new scenarios to the call generator.</p>'+MISSION_PACKS.map(p=>'<div class="row col"><b>'+p.name+'</b><span class="mute">'+p.desc+'</span><span class="mute">'+p.calls.length+' new incident types</span>'+(purchasedMissions.has(p.id)?'<span class="chip">Unlocked</span>':'<button data-mission-pack="'+p.id+'" '+(S.cr<p.cost?'disabled':'')+'>Unlock mission pack · '+fm(p.cost)+'</button>')+'</div>').join("");
 else if(S.tab==="area")h='<p><b>Station-based call coverage</b></p><p class="mute">Calls are generated around stations you have purchased. Upgrading a station increases its local response area. Buy additional stations to open new local areas.</p>'+S.st.map(st=>'<div class="row '+st.type+'"><b>'+st.name+'</b><span class="mute">'+stationRadius(st).toFixed(1)+' km call radius · Level '+st.lv+'</span></div>').join("")+(S.st.length?'<p class="mute">Dashed circles on the map show each station’s call-generation area.</p>':'<p class="mute">Build a station to establish your first local coverage area.</p>');
 else h=`<p class="mute">Select a section above.</p>`;
-if(h!==render.h){$("#pn").innerHTML=h;render.h=h}$("#dock").classList.toggle("panel-closed",!S.tab);
+if(h!==render.h||$("#pn").innerHTML!==h){$("#pn").innerHTML=h;render.h=h}$("#dock").classList.toggle("panel-closed",!S.tab);
 $("#pn").querySelectorAll("button[data-m]").forEach(b=>{const activate=e=>{e.preventDefault();e.stopPropagation();openD(Number(b.dataset.m))};b.onclick=null;b.addEventListener("pointerup",activate,{passive:false})});
 document.querySelectorAll("[data-cd]").forEach(e=>{const m=S.ms.find(x=>x.id==e.dataset.cd);if(m)e.textContent=stat(m)})}
 function bindCallMarker(m){const el=m.mk&&m.mk.getElement();if(!el||el.dataset.callBound==="1")return;el.dataset.callBound="1";el.style.pointerEvents="auto";el.style.touchAction="manipulation";el.style.cursor="pointer";el.setAttribute("role","button");el.setAttribute("tabindex","0");el.setAttribute("aria-label","Open call: "+m.title);el.addEventListener("pointerup",e=>{e.preventDefault();e.stopPropagation();openD(m.id)},{passive:false});el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();e.stopPropagation();openD(m.id)}})}
@@ -1394,6 +1394,21 @@ function adminAddPrisoner(callId,stationId){
  toast("Test prisoner added to "+m.title+" · custody at "+st.name);render();openAdminPanel();
 }
 
+/* Keep the service dock independent of the global modal click handler. */
+$("#tabs").addEventListener("click",e=>{
+ const button=e.target.closest("button[data-t]");
+ if(!button)return;
+ e.preventDefault();e.stopPropagation();
+ const tab=button.dataset.t;
+ const nextTab=S.tab===tab?null:tab;
+ clearPlacement();
+ renderCandidateBuildings();
+ S.tab=nextTab;
+ S.unitFilter="all";
+ document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===button&&!!nextTab));
+ $("#dock").classList.toggle("panel-closed",!nextTab);
+ render();
+});
 document.addEventListener("click",e=>{
 if(e.target.id==="md")return closeD();
 const b=e.target.closest("button");if(!b)return;const d=b.dataset,m=S.ms.find(x=>x.id===S.om);
