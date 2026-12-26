@@ -927,7 +927,7 @@ function parseCSV(text){
 }
 async function loadFacilityData(){
  if(facilitiesLoaded)return;
- const base="https://raw.githubusercontent.com/BluNovarIX/Emergency-Dispatcher/main/data/emergency-services/";
+ const base=new URL("./data/emergency-services/",document.baseURI).href;
  const files=[["fire","fire_stations.csv"],["police","police_stations.csv"],["ems","ambulance_stations.csv"],["hospital","hospitals.csv"]];
  const loaded=await Promise.all(files.map(async([type,file])=>{const res=await fetch(base+file,{cache:"no-store"});if(!res.ok)throw new Error(file+" could not be loaded");return [type,parseCSV(await res.text())]}));
  for(const [type,rows] of loaded)FAC[type]=rows.map((r,i)=>{const lat=Number(r.latitude),lng=Number(r.longitude),name=String(r.name||"").trim(),operator=String(r.operator||"").trim();return {id:type+"-"+(r.osm_id||i),type,lat,lng,name,city:r.city||"",postcode:r.postcode||"",operator}}).filter(x=>{
@@ -940,7 +940,7 @@ async function loadFacilityData(){
   if(type==="ems")return /\bambulance (?:station|base)\b/i.test(x.name);
   return true;
 });
- const prisonRes=await fetch("https://raw.githubusercontent.com/BluNovarIX/Emergency-Dispatcher-Test/main/uk_prison_facilities.json",{cache:"no-store"});if(!prisonRes.ok)throw new Error("Prison dataset could not be loaded");const prisonData=await prisonRes.json();FAC.prison=(prisonData.records||[]).filter(p=>p.status==="operational"||p.status==="temporarily_closed").map(p=>({id:p.id,type:"prison",lat:Number(p.latitude),lng:Number(p.longitude),name:p.name,city:p.address||"",postcode:p.postcode||"",operator:p.operator||""})).filter(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lng));
+ const prisonRes=await fetch(new URL("./uk_prison_facilities.json",document.baseURI).href,{cache:"no-store"});if(!prisonRes.ok)throw new Error("Prison dataset could not be loaded");const prisonData=await prisonRes.json();FAC.prison=(prisonData.records||[]).filter(p=>p.status==="operational"||p.status==="temporarily_closed").map(p=>({id:p.id,type:"prison",lat:Number(p.latitude),lng:Number(p.longitude),name:p.name,city:p.address||"",postcode:p.postcode||"",operator:p.operator||""})).filter(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lng));
  FAC.recovery=[];
  facilitiesLoaded=true;
 }
