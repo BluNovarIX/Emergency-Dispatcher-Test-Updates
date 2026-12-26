@@ -295,8 +295,7 @@ input,select{font:inherit;color:inherit;border-radius:8px}input,select{flex:1;mi
 .mk .ml{transform:translateX(-50%) scale(var(--label-scale,.8));transform-origin:top center}
 #themeBtn{white-space:nowrap}
 @media(max-width:600px){#themeBtn{padding:6px 7px;font-size:11px}}
-.cad-v{width:38px;height:24px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:#fff;border:2px solid var(--cad);border-radius:4px;color:#17202e;box-shadow:0 1px 3px rgba(0,0,0,.55);font:800 9px/1 system-ui,sans-serif;letter-spacing:-.35px;white-space:nowrap}
-.cad-v.fire{--cad:#d92f24;--flash:#e32636}.cad-v.police{--cad:#2465d8;--flash:#1769ff}.cad-v.ems{--cad:#159b68;--flash:#16a765}.cad-v.recovery{--cad:#d18a16;--flash:#f28c18}
+.cad-v{width:38px;height:24px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:#fff;border:2px solid var(--cad);border-radius:4px;color:#17202e;box-shadow:0 1px 3px rgba(0,0,0,.55);font:800 9px/1 system-ui,sans-serif;letter-spacing:-.35px;white-space:nowrap}\n.cad-v.fire{--cad:#d92f24;--flash:#e32636}.cad-v.police{--cad:#2465d8;--flash:#1769ff}.cad-v.ems{--cad:#159b68;--flash:#16a765}.cad-v.recovery{--cad:#d18a16;--flash:#f28c18}
 .cad-v .cad-code{display:block;padding:0 2px;line-height:1}
 .cad-v.responding{animation:cadEmergencyFlash .7s steps(1,end) infinite}
 @keyframes cadEmergencyFlash{0%,49%{background:var(--flash);border-color:var(--flash);color:#fff;box-shadow:0 0 0 2px color-mix(in srgb,var(--flash) 35%,transparent),0 0 10px 4px var(--flash)}50%,100%{background:#fff;border-color:#fff;color:#17202e;box-shadow:0 0 0 2px rgba(255,255,255,.3),0 0 9px 3px rgba(255,255,255,.9)}}
@@ -948,8 +947,7 @@ const FAC={fire:[],police:[],ems:[],hospital:[],prison:[],recovery:[]};
 let facilitiesLoaded=false;
 function parseCSV(text){
  const rows=[];let row=[],field="",quoted=false;
- for(let i=0;i<text.length;i++){const ch=text[i];if(quoted){if(ch==='"'&&text[i+1]==='"'){field+='"';i++}else if(ch==='"')quoted=false;else field+=ch}else if(ch==='"')quoted=true;else if(ch===","){row.push(field);field=""}else if(ch==="
-"){row.push(field);rows.push(row);row=[];field=""}else if(ch!=="\r")field+=ch}
+ for(let i=0;i<text.length;i++){const ch=text[i];if(quoted){if(ch==='"'&&text[i+1]==='"'){field+='"';i++}else if(ch==='"')quoted=false;else field+=ch}else if(ch==='"')quoted=true;else if(ch===","){row.push(field);field=""}else if(ch==="\n"){row.push(field);rows.push(row);row=[];field=""}else if(ch!=="\r")field+=ch}
  if(field.length||row.length){row.push(field);rows.push(row)}
  const heads=(rows.shift()||[]).map(x=>x.replace(/^\uFEFF/,"").trim());
  return rows.filter(r=>r.length>1).map(r=>Object.fromEntries(heads.map((h,i)=>[h,(r[i]||"").trim()])));
@@ -1206,10 +1204,7 @@ const CONSTRUCTION_TIMES={cell:300,department:900,prisonWing:1200,prisonLevel:18
 function startConstruction(entity,spec,cost,label){
  entity.construction=entity.construction||[];
  if(entity.construction.some(x=>x.key===spec.key))return toast(label+" is already under construction");
- const choice=prompt("Pay for "+label+" using:
-1 = Credits (£"+fm(cost)+")
-2 = Coins ("+Math.ceil(cost/COIN_CREDIT_RATE)+" coins)
-Cancel = leave unchanged","1");
+ const choice=prompt("Pay for "+label+" using:\n1 = Credits (£"+fm(cost)+")\n2 = Coins ("+Math.ceil(cost/COIN_CREDIT_RATE)+" coins)\nCancel = leave unchanged","1");
  if(choice!=="1"&&choice!=="2")return false;
  if(choice==="1"){if(S.cr<cost)return toast("Not enough credits for "+label);S.cr-=cost}
  else{const coins=Math.ceil(cost/COIN_CREDIT_RATE);if((S.coins||0)<coins)return toast("You need "+coins+" coins for "+label);S.coins-=coins}
