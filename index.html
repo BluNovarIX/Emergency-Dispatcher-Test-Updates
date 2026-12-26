@@ -695,6 +695,31 @@ body{overscroll-behavior-y:none}
 .legal-notice{max-width:760px;margin:8px auto 0;padding:0 12px 10px;text-align:center;color:var(--mute);font-size:10px;line-height:1.4}.legal-notice a{color:inherit}
 </style>
 <style>.asset-building-marker{width:42px;height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.65));pointer-events:none}.asset-building-marker img{width:32px;height:30px;object-fit:contain}.asset-building-marker span{padding:1px 3px;border-radius:3px;background:#17202e;color:#fff;font:800 7px/1.1 system-ui,sans-serif;border:1px solid #fff}.cad-v.asset-ready{height:34px;width:40px;flex-direction:column;gap:0;padding:1px}.cad-v.asset-ready img{width:30px;height:19px;object-fit:contain}.cad-v.asset-ready .cad-code{font-size:7px;line-height:8px;padding:0}</style>
+
+<style>
+/* Settings are a compact, non-scrolling overlay on phones. Keep gestures inside it
+   from reaching the map and avoid mobile browser page-zoom/scroll side effects. */
+body.settings-open{overflow:hidden;overscroll-behavior:none}
+body.settings-open #map{pointer-events:none}
+#settingsMenu{overscroll-behavior:none}
+@media(max-width:700px){
+ #settingsMenu{position:fixed!important;top:44px!important;left:7px!important;right:auto!important;bottom:auto!important;width:min(340px,calc(100vw - 14px))!important;max-height:none!important;height:auto!important;overflow:visible!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px!important;padding:7px!important;touch-action:pan-y;}
+ #settingsMenu[hidden]{display:none!important}
+ #settingsMenu .settings-title{grid-column:1/-1;min-height:27px;font-size:13px}
+ #settingsMenu .settings-row{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:3px;min-width:0;min-height:0;padding:5px 6px;border:1px solid var(--line);border-radius:7px;background:var(--bg);font-size:10px;line-height:1.15}
+ #settingsMenu .settings-row>label,#settingsMenu .settings-row>span{font-size:10px;line-height:1.15;white-space:normal}
+ #settingsMenu .settings-row button{min-height:29px;height:29px;padding:4px 6px;font-size:11px;line-height:1.1;white-space:normal}
+ #settingsMenu .settings-row input[type=checkbox]{width:18px;height:18px;min-height:18px;align-self:flex-start}
+ #settingsMenu .settings-row select{width:100%;min-width:0;min-height:31px;height:31px;padding:3px 5px;font-size:16px}
+ #settingsMenu .settings-filter-group{grid-column:1/-1;min-width:0;padding:6px;gap:5px}
+ #settingsMenu .settings-filter-title{font-size:10px}
+ #settingsMenu .map-filter-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px 7px}
+ #settingsMenu .map-filter-row label{font-size:10px;gap:4px;white-space:nowrap}
+ #settingsMenu .map-filter-row input{width:14px;height:14px;min-height:14px}
+ #settingsMenu .filter-guidance,#settingsMenu .settings-note:not(#saveStatus){display:none}
+ #settingsMenu #saveStatus{grid-column:1/-1;margin:0;font-size:9px;line-height:1.2}
+}
+</style>
 </head>
 <body>
 <header>
@@ -905,8 +930,9 @@ function queueViewportSync(){
 window.addEventListener("resize",queueViewportSync,{passive:true});
 window.addEventListener("orientationchange",()=>setTimeout(queueViewportSync,120),{passive:true});
 if(window.visualViewport){
+ // Resize only: visualViewport scroll events on iOS can fire during panel gestures
+ // and needlessly resize the map while the user is interacting with settings.
  window.visualViewport.addEventListener("resize",queueViewportSync,{passive:true});
- window.visualViewport.addEventListener("scroll",queueViewportSync,{passive:true});
 }
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")setTimeout(queueViewportSync,80)});
 if("ResizeObserver" in window){
@@ -963,7 +989,7 @@ function siteOptions(type){
 function candidateSiteOwned(site,type){const min=.05;return [...S.st.map(x=>({lat:x.lat,lng:x.lng,type:x.type,siteId:x.siteId})),...S.hosp.map(x=>({lat:x.lat,lng:x.lng,type:"hospital",siteId:x.siteId})),...(S.prisons||[]).map(x=>({lat:x.lat,lng:x.lng,type:"prison",siteId:x.siteId}))].some(x=>x.type===type&&((x.siteId&&site.id&&x.siteId===site.id)||hav([x.lat,x.lng],[site.lat,site.lng])<min))}
 function openCandidatePurchase(type,site){candidateSelection={type,site};const name=type==="hospital"?"NHS hospital":T[type].n+" station";const buttons=type==="hospital"?'<button class="pri" data-buy-site="hospital" '+(S.cr<HOSPITAL_COST?'disabled':'')+'>Build hospital · '+fm(HOSPITAL_COST)+'</button>':'<div class="unit-buy"><button data-buy-site="small" '+(!canAffordWithCoins(3500)?'disabled':'')+'>Small · £3,500</button><button data-buy-site="regular" '+(!canAffordWithCoins(7000)?'disabled':'')+'>Regular · £7,000</button></div>';$("#md").hidden=false;$("#md").innerHTML='<div class="card"><div class="mh"><b>'+name+'</b><button data-x aria-label="Close">✕</button></div><p>'+siteLabel(site)+'</p><p class="mute">Active mapped facility · select the building size to purchase at this location.</p>'+buttons+'</div>'}
 function openPrisonCandidate(site){candidateSelection={type:"prison",site};$("#md").hidden=false;$("#md").innerHTML='<div class="card"><div class="mh"><b>Prison construction</b><button data-x aria-label="Close">✕</button></div><p>'+siteLabel(site)+'</p><p class="mute">Mapped prison establishment. Build it at this location.</p><button class="pri" data-buy-site="prison" '+(S.cr<PRISON_COST?"disabled":"")+' >Build prison · '+fm(PRISON_COST)+'</button></div>'}
-function renderCandidateBuildings(){if(!map||!facilitiesLoaded)return;candidateMarkers.forEach(m=>map.removeLayer(m));candidateMarkers=[];if(S.build||map.getZoom()<9)return;const bounds=map.getBounds(),center=map.getCenter(),types=["police","fire","ems","hospital","prison"],sites=[];for(const type of types)if(candidateVisible[type])for(const site of FAC[type]||[])if(bounds.contains([site.lat,site.lng])&&!candidateSiteOwned(site,type))sites.push({type,site,distance:kmBetween(center,site)});sites.sort((a,b)=>a.distance-b.distance);for(const item of sites){const {type,site}=item,code={police:"PD",fire:"FRS",ems:"EMS",hospital:"✚",prison:"▥"}[type],html='<div class="candidate-site '+type+'" title="'+code+' · '+String(site.name).replace(/"/g,"&quot;")+'">'+code+'</div>',marker=L.marker([site.lat,site.lng],{icon:L.divIcon({className:"",html,iconSize:[18,18],iconAnchor:[9,9]}),keyboard:true,title:site.name||code}).addTo(map);marker.on("click",()=>type==="prison"?openPrisonCandidate(site):openCandidatePurchase(type,site));candidateMarkers.push(marker)}}
+function renderCandidateBuildings(){if(!map||!facilitiesLoaded)return;candidateMarkers.forEach(m=>map.removeLayer(m));candidateMarkers=[];if(S.build||map.getZoom()<9)return;const bounds=map.getBounds(),center=map.getCenter(),types=["police","fire","ems","hospital","prison"],sites=[];for(const type of types)if(candidateVisible[type])for(const site of FAC[type]||[])if(bounds.contains([site.lat,site.lng])&&!candidateSiteOwned(site,type))sites.push({type,site,distance:kmBetween(center,site)});sites.sort((a,b)=>a.distance-b.distance);for(const item of sites){const {type,site}=item,code={police:"PD",fire:"FRS",ems:"EMS",hospital:"✚",prison:"HMP"}[type],size=type==="prison"?26:18,html='<div class="candidate-site '+type+'" title="'+code+' · '+String(site.name).replace(/"/g,"&quot;")+'">'+code+'</div>',marker=L.marker([site.lat,site.lng],{icon:L.divIcon({className:"",html,iconSize:[size,18],iconAnchor:[size/2,9]}),keyboard:true,title:site.name||code}).addTo(map);marker.on("click",()=>type==="prison"?openPrisonCandidate(site):openCandidatePurchase(type,site));candidateMarkers.push(marker)}}
 function seedStartingStations(type){
  const candidates=FAC[type].map(site=>({...site,distance:kmBetween({lat:S.c[0],lng:S.c[1]},site)})).filter(x=>x.distance<=5).sort((a,b)=>a.distance-b.distance);
  const site=candidates[0];
@@ -1500,8 +1526,8 @@ function openHelpScreen(){
 }
 $("#tutorialBtn").onclick=openHelpScreen;
  $("#themeBtn").onclick=()=>setTheme(themeMode==="dark"?"light":"dark");setTheme(themeMode);
-function closeSettings(){const m=$("#settingsMenu");m.hidden=true;$("#settingsBtn").setAttribute("aria-expanded","false")}
-$("#settingsBtn").onclick=()=>{const m=$("#settingsMenu");m.hidden=!m.hidden;$("#settingsBtn").setAttribute("aria-expanded",String(!m.hidden))};
+function closeSettings(){const m=$("#settingsMenu");m.hidden=true;document.body.classList.remove("settings-open");$("#settingsBtn").setAttribute("aria-expanded","false")}
+$("#settingsBtn").onclick=()=>{const m=$("#settingsMenu");m.hidden=!m.hidden;document.body.classList.toggle("settings-open",!m.hidden);$("#settingsBtn").setAttribute("aria-expanded",String(!m.hidden))};
 $("#settingsClose").onclick=closeSettings;
 $("#aboutBtn").onclick=()=>{closeSettings();const m=$("#md");m.hidden=false;m.innerHTML='<div class="card"><div class="mh"><b>About & copyright</b><button data-x aria-label="Close">✕</button></div><h3>Emergency Dispatcher</h3><p><b>© 2026 BluNovarIX. All rights reserved.</b></p><p>Emergency Dispatcher is an independently developed game. Its original source code, original artwork, graphics, branding, interface artwork and written content are protected by applicable intellectual property laws. No permission is granted to copy, reproduce, redistribute, adapt or commercially exploit those original materials without prior written permission, except where permitted by law.</p><p>The game is currently owned personally by its individual creator. BluNovarIX is the creator’s public-facing identity and intended brand, not a separate company.</p><p>Third-party libraries, map services, map data and other external materials remain the property of their respective owners and are governed by their own licences and terms. This notice does not claim ownership of those materials.</p><p>For permissions relating to original Emergency Dispatcher material, contact the creator through the official BluNovarIX channel.</p></div>'};
 document.addEventListener("change",e=>{if(e.target.id==="adminService"){openAdminPanel();return}const type=e.target.dataset.mapFilter;if(type){candidateVisible[type]=e.target.checked;renderCandidateBuildings()}});
