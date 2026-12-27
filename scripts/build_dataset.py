@@ -140,8 +140,20 @@ for el in data.get('elements',[]):
     street=tags.get('addr:street') or tags.get('street') or ''
     original_name=(tags.get('name') or '').strip()
     service_label={'ambulance':'Ambulance','fire':'Fire','police':'Police'}.get(service)
+    # Many OSM records have a technically non-empty but useless name such as
+    # "Ambulance Station", "Fire Station", "Police Station" or "Ambulance Depot".
+    # Treat these as unnamed so the public-facing list gets a useful location.
+    generic_names={
+        'ambulance': {'ambulance','ambulance station','ambulance depot','ambulance centre',
+                      'ambulance center','ambulance base','a&e department','ae department',
+                      'emergency ambulance station','station'},
+        'fire': {'fire station','fire station (uk)','fire station (ireland)','station'},
+        'police': {'police station','garda station','police station (uk)','station'},
+    }
+    normalized_name=re.sub(r'\\s+',' ',original_name.casefold()).strip(' .,-')
+    is_generic_name=normalized_name in generic_names.get(service,set())
     name_source='OpenStreetMap name'
-    display_name=original_name
+    display_name='' if is_generic_name else original_name
     if not display_name and service_label:
         # Prefer address road, then nearest named OSM road, then locality.
         nearest_road=nearest_road_name(lat,lon) if not street else ''
@@ -184,6 +196,6 @@ for kind,filename in [('fire','fire_stations.csv'),('police','police_stations.cs
         for ft in features:
             p=ft['properties']
             if p['service']==kind:w.writerow([p['name'],ft['geometry']['coordinates'][1],ft['geometry']['coordinates'][0],p['operator'],p['city'],p['postcode'],p['osm_type'],p['osm_id'],p.get('source','OpenStreetMap'),p.get('name_source','Official supplemental location name'),p.get('street','')])
-meta={'dataset':'UK and Ireland emergency services','generated_at':geo['generated_at'],'source':'OpenStreetMap contributors','licence':'Open Database License (ODbL) 1.0','counts':counts,'total':len(features),'coverage_note':'OpenStreetMap is community-mapped and is not a complete national register. Selected official ambulance service location lists and source-checked NHS provider records are used for validation and manual supplements; coverage can still vary by area. Not for real emergency dispatch.','supplemental_sources_checked':['https://www.londonambulance.nhs.uk/contact-us/our-locations/','https://www.eastamb.nhs.uk/join-the-team/working-for-us/EEAST-station-list','https://www.secamb.nhs.uk/our-locations/','https://www.wmas.nhs.uk/about-us/locations/','https://www.scottishambulance.com/media/tblnlzo0/foi-24-455-station-list.pdf','https://www.yas.nhs.uk/contact-us/contact-us/','https://www.kidsinaction.org.uk/wp-content/uploads/2024/01/Cornwall-Ambulance-Station-Map-2023.pdf'],'manual_ambulance_locations':2,'station_names_generated_from_street_or_locality':sum(1 for ft in features if ft['properties'].get('name_source') in ('Generated from OSM street/address','Generated from OSM locality'))}
+meta={'dataset':'UK and Ireland emergency services','generated_at':geo['generated_at'],'source':'OpenStreetMap contributors','licence':'Open Database License (ODbL) 1.0','counts':counts,'total':len(features),'coverage_note':'OpenStreetMap is community-mapped and is not a complete national register. Selected official ambulance service location lists and source-checked NHS provider records are used for validation and manual supplements; coverage can still vary by area. Not for real emergency dispatch.','supplemental_sources_checked':['https://www.londonambulance.nhs.uk/contact-us/our-locations/','https://www.eastamb.nhs.uk/join-the-team/working-for-us/EEAST-station-list','https://www.secamb.nhs.uk/our-locations/','https://www.wmas.nhs.uk/about-us/locations/','https://www.scottishambulance.com/media/tblnlzo0/foi-24-455-station-list.pdf','https://www.yas.nhs.uk/contact-us/contact-us/','https://www.kidsinaction.org.uk/wp-content/uploads/2024/01/Cornwall-Ambulance-Station-Map-2023.pdf'],'manual_ambulance_locations':2,'station_names_generated_from_street_or_locality':sum(1 for ft in features if ft['properties'].get('name_source') in ('Generated from OSM street/address','Generated from nearest mapped road','Generated from OSM locality'))}
 with open(os.path.join(OUT,'metadata.json'),'w',encoding='utf-8') as f:json.dump(meta,f,indent=2)
 print('Dataset generated:',counts,'TOTAL',len(features))
