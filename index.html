@@ -1954,6 +1954,7 @@ function refreshStartingServiceResults(){
  const {lat,lng,place}=chosen;
  // Clear the previous service's choices immediately, before loading/rendering the new list.
  $("#stationChoices").replaceChildren();selectedStartingSite=null;$("#confirmStart").disabled=true;
+ if(startStep===2){$("#startLocationNext").disabled=false;$("#stm").textContent="Service changed. Click Next when you are ready to choose a station.";return;}
  startServiceLookup++;
  prepareStartingStation(lat,lng,place);
 }
