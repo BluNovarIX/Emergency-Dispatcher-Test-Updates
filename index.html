@@ -1998,7 +1998,7 @@ function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;if(map&&!S.pz){cons
 async function begin(lat,lng,saved=null,startingSite=null){
 if(map||begin.b)return;if(!saved&&!startingSite){$("#stm").textContent="Please choose one of the real mapped stations before starting.";return}if(saved){restoreGame(saved);setTheme(saved.theme||"dark");S.frequency=SPAWN_RULES[S.frequency]?S.frequency:"normal"}else{S.service=$("#startService").value||"police";const chosenFrequency=$("#callFrequency").value;S.frequency=SPAWN_RULES[chosenFrequency]?chosenFrequency:"normal"}S.spawn=missionSpawnInterval();$("#missionFrequency").value=S.frequency;begin.b=1;$("#stm").textContent="Loading real-world station locations...";try{await loadFacilityData()}catch(err){begin.b=0;$("#stm").textContent="Could not load the real-world station data. Please check your connection and try again.";return}$("#stm").textContent="Loading map...";
 try{
-OFF=!(await probe());DLN=DLA/Math.cos(lat*Math.PI/180);S.c=sn([startingSite?startingSite.lat:lat,startingSite?startingSite.lng:lng]);if(!saved)S.zones=[];S.areaOrigin=0;
+OFF=0;DLN=DLA/Math.cos(lat*Math.PI/180);S.c=sn([startingSite?startingSite.lat:lat,startingSite?startingSite.lng:lng]);if(!saved)S.zones=[];S.areaOrigin=0;
 map=L.map("map",{preferCanvas:true,fadeAnimation:false,zoomAnimation:false,markerZoomAnimation:false}).setView(S.c,13);
 $("#st").hidden=true;
 map.zoomControl.setPosition("bottomleft");
