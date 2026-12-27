@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build a UK & Ireland emergency-services GeoJSON/CSV dataset from OpenStreetMap."""
-import csv, json, os, sys, time
+import csv, json, os, sys, time, re
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
@@ -22,7 +22,10 @@ area["ISO3166-1"~"^(GB|IE)$"]["admin_level"="2"]->.countries;
  node["amenity"="hospital"](area.countries); way["amenity"="hospital"](area.countries); relation["amenity"="hospital"](area.countries);
  node["healthcare"="hospital"](area.countries); way["healthcare"="hospital"](area.countries); relation["healthcare"="hospital"](area.countries);
  node["building"="hospital"](area.countries); way["building"="hospital"](area.countries); relation["building"="hospital"](area.countries);
-);out center tags;'''
+)->.stations;
+way(around.stations:100)["highway"]["name"]->.nearby_roads;
+(.stations; .nearby_roads;);
+out geom;'''
 ENDPOINTS=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass.private.coffee/api/interpreter']
 def fetch():
     body=QUERY.encode()
@@ -94,14 +97,42 @@ def classify(t):
             return 'hospital'
     return None
 print('Downloading UK and Ireland emergency-services data from OpenStreetMap…')
-data=fetch(); features=[]; seen=set()
+data=fetch(); features=[]; seen=set(); roads=[]
+# Collect named roads within 100 metres of mapped facilities so unnamed
+# stations can use the nearest real road rather than an invented label.
+for el in data.get('elements',[]):
+    tags=el.get('tags',{})
+    geom=el.get('geometry') or []
+    if tags.get('highway') and tags.get('name') and len(geom)>=2:
+        roads.append((tags['name'],[(p['lat'],p['lon']) for p in geom if 'lat' in p and 'lon' in p]))
+def nearest_road_name(lat,lon,max_distance=80):
+    import math
+    best_name=None; best_distance=max_distance+1
+    scale=max(0.01,math.cos(math.radians(lat)))
+    for road_name,points in roads:
+        for (a_lat,a_lon),(b_lat,b_lon) in zip(points,points[1:]):
+            ax=(a_lon-lon)*111320*scale; ay=(a_lat-lat)*111320
+            bx=(b_lon-lon)*111320*scale; by=(b_lat-lat)*111320
+            dx=bx-ax; dy=by-ay; denom=dx*dx+dy*dy
+            t=0 if denom==0 else max(0,min(1,-(ax*dx+ay*dy)/denom))
+            distance=math.hypot(ax+t*dx,ay+t*dy)
+            if distance<best_distance:
+                best_distance=distance;best_name=road_name
+    return best_name if best_distance<=max_distance else ''
 for el in data.get('elements',[]):
     tags=el.get('tags',{}); service=classify(tags)
     if not service: continue
     if el['type']=='node': lat,lon=el.get('lat'),el.get('lon')
     else:
-        c=el.get('center') or {};lat,lon=c.get('lat'),c.get('lon')
+        c=el.get('center') or {}
+        geom=el.get('geometry') or []
+        if c: lat,lon=c.get('lat'),c.get('lon')
+        elif geom:
+            lat=sum(p['lat'] for p in geom)/len(geom);lon=sum(p['lon'] for p in geom)/len(geom)
+        else: lat=lon=None
     if lat is None or lon is None: continue
+    if service=='ambulance' and re.search(r'\bst\.?\s*john\b', (tags.get('name','')+' '+tags.get('operator','')), re.I):
+        continue
     key=(service,el['type'],el['id'])
     if key in seen: continue
     seen.add(key)
@@ -112,11 +143,14 @@ for el in data.get('elements',[]):
     name_source='OpenStreetMap name'
     display_name=original_name
     if not display_name and service_label:
-        # Use the mapped street/address first, then the locality. Do not pretend
-        # an operator name is a street name or invent a road that is not mapped.
-        location_name=street or city
+        # Prefer address road, then nearest named OSM road, then locality.
+        nearest_road=nearest_road_name(lat,lon) if not street else ''
+        location_name=street or nearest_road or city
+        if not street and nearest_road: street=nearest_road
         display_name=f"{location_name} {service_label} Station" if location_name else f"Unnamed {service_label} Station"
-        name_source='Generated from OSM street/address' if street else ('Generated from OSM locality' if city else 'Generic fallback; street not mapped')
+        name_source=('Generated from OSM street/address' if tags.get('addr:street') or tags.get('street') or tags.get('addr:place') else
+                     'Generated from nearest mapped road' if nearest_road else
+                     'Generated from OSM locality' if city else 'Generic fallback; no road/locality mapped')
     elif not display_name:
         display_name=street+' NHS Hospital' if street else (city+' NHS Hospital' if city else 'NHS Hospital')
         name_source='Generated from OSM street/address' if street else 'Generated from OSM locality'
