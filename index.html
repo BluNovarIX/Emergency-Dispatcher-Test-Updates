@@ -1946,11 +1946,11 @@ function starterWindow(step){
  $("#startStepIndicator").textContent=step==="service"?"NEW GAME · SERVICE":"NEW GAME · LOCATION";
  $("#stm").textContent="";
  $("#startSetup").hidden=false;
- $("#startSetup").classList.add("starter-window");
+ $("#startSetup").classList.add("starter-window","starter-setup-active");
  $("#newGameBtn").hidden=true;$("#loadGameBtn").hidden=true;
 }
 function starterBackToOpening(){
- $("#startSetup").hidden=true;$("#newGameBtn").hidden=false;$("#loadGameBtn").hidden=false;
+ $("#startSetup").hidden=true;$("#startSetup").classList.remove("starter-window","starter-setup-active");$("#newGameBtn").hidden=false;$("#loadGameBtn").hidden=false;
  $("#starterChoiceGrid").hidden=false;
  if(startPreviewMarker&&map){map.removeLayer(startPreviewMarker);startPreviewMarker=null;}
  selectedStartLocation=null;selectedStartService=null;
