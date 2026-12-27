@@ -9,13 +9,12 @@ function check(name, fn) {
   checks.push(name);
 }
 
-// Compile every inline JavaScript block without executing browser code.
 check("all inline JavaScript parses", () => {
-  const blocks = [...html.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi)];
-  assert.ok(blocks.length >= 2, "Expected the bundled Leaflet and game scripts");
+  const blocks = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)];
+  assert.ok(blocks.length >= 2, "Expected bundled Leaflet and game scripts");
   for (const [, attrs, body] of blocks) {
-    if (/\\bsrc\\s*=/.test(attrs)) continue;
-    if (/application\\/(?:ld\\+)?json/i.test(attrs)) {
+    if (/\bsrc\s*=/.test(attrs)) continue;
+    if (/application\/(?:ld\+)?json/i.test(attrs)) {
       JSON.parse(body);
       continue;
     }
@@ -24,7 +23,7 @@ check("all inline JavaScript parses", () => {
 });
 
 check("original CARTO basemap is configured", () => {
-  assert.match(html, /basemaps\\.cartocdn\\.com\\/rastertiles\\//);
+  assert.match(html, /basemaps\.cartocdn\.com\/rastertiles\//);
   assert.match(html, /dark_all/);
   assert.match(html, /voyager/);
   assert.match(html, /function createCartoLayer/);
@@ -44,7 +43,7 @@ check("in-game diagnostics are present", () => {
 });
 
 check("startup failure cleanup is retained", () => {
-  assert.match(html, /map=null;begin\\.b=0/);
+  assert.match(html, /map=null;begin\.b=0/);
   assert.match(html, /The map could not be started/);
 });
 
