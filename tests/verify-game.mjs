@@ -36,6 +36,18 @@ check("map startup does not wait for a remote tile probe", () => {
   assert.match(html, /baseLayer=createCartoLayer\(themeMode\)\.addTo\(map\)/);
 });
 
+check("new game preloads the existing map before location selection", () => {
+  assert.match(html, /function preloadStartMap\(\)/);
+  assert.match(html, /#\("#newGameBtn"\)\.onclick[\s\S]*?preloadStartMap\(\)/);
+  assert.match(html, /if\(!map\)[\s\S]*?L\.map\("map"/);
+});
+
+check("starter flow has service, location and station steps with back navigation", () => {
+  for (const id of ["startStepService","startStepLocation","startStepStation","startServiceNext","startLocationBack","startStationBack","confirmStart"]) assert.match(html, new RegExp(id));
+  assert.match(html, /function previewStartingSite\(/);
+  assert.match(html, /L\.circleMarker\(\[site\.lat,site\.lng\]/);
+});
+
 check("MapLibre/OpenFreeMap dependencies are absent", () => {
   assert.doesNotMatch(html, /maplibre|openfreemap/i);
 });
