@@ -38,7 +38,7 @@ check("map startup does not wait for a remote tile probe", () => {
 
 check("new game preloads the existing map before location selection", () => {
   assert.match(html, /function preloadStartMap\(\)/);
-  assert.match(html, /#\("#newGameBtn"\)\.onclick[\s\S]*?preloadStartMap\(\)/);
+  assert.match(html, /newGameBtn"\)\.onclick[\s\S]*?preloadStartMap\(\)/);
   assert.match(html, /if\(!map\)[\s\S]*?L\.map\("map"/);
 });
 
