@@ -1979,7 +1979,7 @@ function chooseStartLocation(place){
 }
 function nearestStartingStation(place,type){
  return (FAC[type]||[]).map(site=>({...site,distance:kmBetween(place,site)}))
-  .filter(site=>site.distance<=25&&!/\\b(former|closed|old|historic|heritage|museum|visitor centre|tourist attraction)\\b|smallest police station/i.test(site.name+" "+site.operator))
+  .filter(site=>site.distance<=25&&!/\b(former|closed|old|historic|heritage|museum|visitor centre|tourist attraction)\\b|smallest police station/i.test(site.name+" "+site.operator))
   .sort((x,y)=>x.distance-y.distance)[0]||null;
 }
 function showLocationResults(items){
