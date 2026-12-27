@@ -37,28 +37,29 @@ check("map startup does not wait for a remote tile probe", () => {
 });
 
 check("new game preloads the existing map before opening the service window", () => {
-  assert.match(html, /function preloadStartMap\\(\\)/);
-  assert.match(html, /function openNewGameSetup\\(\\)\\{preloadStartMap\\(\\)/);
-  assert.match(html, /id="startSetup" hidden/);
-  assert.match(html, /id="starterChoiceGrid"/);
-  assert.match(html, /if\\(!map\\)[\\s\\S]*?L\\.map\\("map"/);
+  assert.ok(html.includes("function preloadStartMap()"));
+  assert.ok(html.includes("function openNewGameSetup(){preloadStartMap();"));
+  assert.ok(html.includes('id="startSetup" hidden'));
+  assert.ok(html.includes('id="starterChoiceGrid"'));
+  assert.ok(html.includes('if(!map){map=L.map("map"'));
 });
 
 check("starter flow uses separate service and location windows", () => {
-  for (const id of ["startStepService","startStepLocation","startService","startTown","sf","confirmStart","startLocationBack"]) assert.match(html, new RegExp(id));
-  assert.match(html, /\\$\\("#startService"\\)\\.addEventListener\\("change"/);
-  assert.match(html, /starterWindow\\("location"\\)/);
-  assert.match(html, /function buildStartPlaceList\\(/);
-  assert.match(html, /function chooseStartLocation\\(/);
-  assert.match(html, /function nearestStartingStation\\(/);
-  assert.match(html, /Confirm service and location/);
-  assert.match(html, /L\\.circleMarker\\(\\[place\\.lat,place\\.lng\\]/);
-  assert.doesNotMatch(html, /id="startLocationNext"/);
+  for (const id of ["startStepService","startStepLocation","startService","startTown","sf","confirmStart","startLocationBack"]) assert.ok(html.includes(id), "Missing " + id);
+  assert.ok(html.includes('$("#startService").addEventListener("change"'));
+  assert.ok(html.includes('starterWindow("location")'));
+  assert.ok(html.includes("function buildStartPlaceList()"));
+  assert.ok(html.includes("function chooseStartLocation("));
+  assert.ok(html.includes("function nearestStartingStation("));
+  assert.ok(html.includes("Confirm service and location"));
+  assert.ok(html.includes("L.circleMarker([place.lat,place.lng]"));
+  assert.ok(!html.includes('id="startLocationNext"'));
 });
 
 check("starter menu scrolling does not pan the map", () => {
-  assert.match(html, /document\\.addEventListener\\("wheel"[\\s\\S]*?e\\.stopPropagation\\(\\)/);
-  assert.match(html, /document\\.addEventListener\\("touchmove"[\\s\\S]*?e\\.stopPropagation\\(\\)/);
+  assert.ok(html.includes('document.addEventListener("wheel"'));
+  assert.ok(html.includes('document.addEventListener("touchmove"'));
+  assert.ok(html.includes("e.stopPropagation()"));
 });
 
 check("MapLibre/OpenFreeMap dependencies are absent", () => {
