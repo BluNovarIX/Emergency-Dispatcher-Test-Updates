@@ -1994,7 +1994,34 @@ function showLocationResults(items){
   pre.appendChild(btn);
  });
 }
-function openNewGameSetup(){preloadStartMap();$("#starterChoiceGrid").hidden=true;starterWindow("service");$("#startService").value="";$("#startService").focus();}
+function preloadStartMap(){
+ // Initialise the map behind the opening/setup screen. A tile or network
+ // problem must never prevent the New Game menu from opening.
+ try{
+  if(map){setTimeout(()=>map&&map.invalidateSize(),80);return;}
+  if(typeof L==="undefined")return;
+  map=L.map("map",{preferCanvas:true,fadeAnimation:false,zoomAnimation:false,markerZoomAnimation:false}).setView([53.5,-2.5],6);
+  map.zoomControl.setPosition("bottomleft");
+  if(OFF)drawGrid();
+  else{
+   try{baseLayer=createCartoLayer(themeMode).addTo(map)}
+   catch(err){console.warn("Map preloading unavailable; continuing with setup:",err);OFF=true;drawGrid()}
+  }
+  setTimeout(()=>map&&map.invalidateSize(),120);
+ }catch(err){
+  console.warn("Map preloading failed; continuing with setup:",err);
+  try{if(map)map.remove()}catch(cleanupError){}
+  map=null;
+ }
+}
+function openNewGameSetup(){
+ // Keep navigation independent from map availability.
+ preloadStartMap();
+ $("#starterChoiceGrid").hidden=true;
+ starterWindow("service");
+ $("#startService").value="";
+ $("#startService").focus();
+}
 $("#newGameBtn").onclick=openNewGameSetup;
 $("#loadGameBtn").onclick=()=>{const data=readSave();if(data){$("#callFrequency").value=SPAWN_RULES[data.state.frequency]?data.state.frequency:"normal";begin(data.state.c[0],data.state.c[1],data)}else refreshResume()};
 $("#startService").addEventListener("change",()=>{
