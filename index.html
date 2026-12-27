@@ -990,6 +990,46 @@ body.settings-open #map{pointer-events:none}
   #pn>*{max-width:100%!important;min-width:0!important}
 }
 </style>
+
+<style id="starter-portrait-menu-restoration">
+/* Restore the opening screen as a narrow, vertically stacked phone menu. */
+@media (max-width:700px) and (orientation:portrait){
+  #st{
+    display:flex!important;position:fixed!important;inset:0!important;
+    align-items:flex-start!important;justify-content:flex-start!important;
+    box-sizing:border-box!important;width:100vw!important;height:100dvh!important;
+    max-height:100dvh!important;overflow-x:hidden!important;overflow-y:auto!important;
+    padding:calc(10px + env(safe-area-inset-top,0px)) 10px calc(12px + env(safe-area-inset-bottom,0px))!important;
+    -webkit-overflow-scrolling:touch!important;
+  }
+  #st>.starter-shell{
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;
+    width:min(360px,calc(100vw - 20px))!important;max-width:360px!important;
+    min-width:0!important;height:auto!important;min-height:0!important;max-height:none!important;
+    margin:0 auto!important;padding:10px!important;box-sizing:border-box!important;
+    overflow:visible!important;gap:8px!important;
+  }
+  #st .starter-brand{width:100%!important;flex:none!important;padding:2px 0 4px!important}
+  #st .starter-brand img{width:min(112px,32vw)!important;max-width:100%!important;max-height:58px!important}
+  #st .starter-brand h1{font-size:17px!important;line-height:1.15!important}
+  #st .starter-brand p{font-size:10px!important;line-height:1.25!important}
+  #st .starter-choice-grid{display:grid!important;grid-template-columns:1fr 1fr!important;width:100%!important;gap:7px!important}
+  #st .starter-choice{display:flex!important;min-width:0!important;min-height:48px!important;padding:7px!important}
+  #st .starter-setup{display:none!important;width:100%!important;min-width:0!important;max-height:none!important;overflow:visible!important}
+  #st .starter-setup.starter-setup-active{display:flex!important;flex-direction:column!important}
+  #st .starter-settings-grid{display:grid!important;grid-template-columns:1fr 1fr!important;width:100%!important}
+  #st .starter-field{min-width:0!important}
+  #st .starter-field select,#st #sf input{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+  #st #sf{display:flex!important;min-width:0!important}
+  #st #sf input{flex:1 1 auto!important}
+  #st #sf button{flex:0 0 auto!important}
+  #st .pre{width:100%!important;max-height:24dvh!important;overflow-y:auto!important;overflow-x:hidden!important}
+  #st .starter-footer{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;gap:6px!important}
+  #st .starter-footer button{width:100%!important;max-width:none!important}
+  #st .legal-notice{font-size:9px!important;line-height:1.25!important;margin:0!important}
+}
+</style>
+
 </head>
 <body>
 <header>
