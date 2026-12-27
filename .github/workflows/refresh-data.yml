@@ -13,6 +13,11 @@ on:
 permissions:
   contents: write
 
+# Prevent overlapping refreshes from racing while committing generated CSV files.
+concurrency:
+  group: emergency-services-data-refresh
+  cancel-in-progress: true
+
 jobs:
   refresh-data:
     runs-on: ubuntu-latest
@@ -36,6 +41,7 @@ jobs:
           git add data/emergency-services/
           if ! git diff --cached --quiet; then
             git commit -m "Refresh emergency services dataset"
+            git pull --rebase origin main
             git push
           else
             echo "No dataset changes to commit."
