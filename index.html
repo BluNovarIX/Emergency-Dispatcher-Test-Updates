@@ -1099,7 +1099,7 @@ body.settings-open #map{pointer-events:none}
 <div class="starter-settings-grid"><div class="starter-field"><label for="startService">Starting service</label><select id="startService"><option value="" selected disabled>Choose a service…</option><option value="police">Police service</option><option value="fire">Fire and rescue service</option><option value="ems">Ambulance service</option></select></div><div class="starter-field"><label for="callFrequency">Call frequency</label><select id="callFrequency"><option value="veryquiet">Very Quiet · 4 min</option><option value="quiet">Quiet · 2.5 min</option><option value="normal" selected>Normal · 1.5 min</option><option value="busy">Busy · 55 sec</option><option value="verybusy">Very Busy · 30 sec</option></select></div></div>
 <div class="starter-footer"><span></span><span class="starter-auto-next">Choose a service to continue</span></div></div>
 <div id="startStepLocation" hidden><div class="starter-section-heading location-heading"><span>STEP 2 · LOCATION</span><b>Choose your operating area</b><small>Search for a UK or Irish town, village or city. The map loads behind this menu.</small></div>
-<label class="starter-town-label" for="startTown">Mapped towns and cities</label><select id="startTown" aria-label="Choose a mapped town or city"><option value="">Choose a mapped town or city…</option></select><form id="sf"><input id="q" placeholder="Search town, village or city" aria-label="Search any UK town, village or city"><button class="pri">Search</button></form><div class="pre" id="pre"></div><div class="starter-footer"><button type="button" id="startLocationBack">← Back</button><button type="button" class="pri" id="startLocationNext" disabled>Next: choose station →</button></div></div>
+<label class="starter-town-label" for="startTown">Mapped towns and cities</label><select id="startTown" aria-label="Choose a mapped town or city"><option value="">Choose a mapped town or city…</option></select><form id="sf"><input id="q" placeholder="Search town, village or city" aria-label="Search any UK town, village or city"><button class="pri">Search</button></form><div class="pre" id="pre"></div><div class="starter-footer"><button type="button" id="startLocationBack">← Back</button></div></div>
 <div id="startStepStation" hidden><div class="starter-section-heading"><span>STEP 3 · STATION</span><b>Choose your starting station</b><small id="startStationHint">Select a station to preview its position on the map before confirming.</small></div><div class="pre" id="stationChoices"></div><div class="starter-footer"><button type="button" id="startStationBack">← Back to location</button><button type="button" class="pri" id="confirmStart" disabled>Confirm service and location</button></div></div>
 <p class="warn" id="stm"></p></section>
 <footer class="starter-footer">
@@ -1972,7 +1972,7 @@ function buildStartPlaceList(){
 }
 function chooseStartLocation(place){
  if(!place||!Number.isFinite(place.lat)||!Number.isFinite(place.lng))return;
- selectedStartLocation=place;$("#startTown").value=String(Math.max(0,startPlaces.findIndex(x=>x.name.toLowerCase()===place.name.toLowerCase())));
+ selectedStartLocation=place;const placeIndex=startPlaces.findIndex(x=>x.name.toLowerCase()===place.name.toLowerCase());$("#startTown").value=placeIndex>=0?String(placeIndex):"";
  $("#q").value=place.name;$("#confirmStart").disabled=false;
  $("#stm").textContent=place.name+" selected. Check the map, then confirm your service and starting location.";
  if(map){map.setView([place.lat,place.lng],11);if(startPreviewMarker)map.removeLayer(startPreviewMarker);startPreviewMarker=L.circleMarker([place.lat,place.lng],{radius:10,color:"#fff",weight:3,fillColor:"#1687d9",fillOpacity:1,interactive:false}).addTo(map);setTimeout(()=>map&&map.invalidateSize({pan:false}),80);}
@@ -1997,11 +1997,11 @@ function showLocationResults(items){
 function openNewGameSetup(){preloadStartMap();$("#starterChoiceGrid").hidden=true;starterWindow("service");$("#startService").value="";$("#startService").focus();}
 $("#newGameBtn").onclick=openNewGameSetup;
 $("#loadGameBtn").onclick=()=>{const data=readSave();if(data){$("#callFrequency").value=SPAWN_RULES[data.state.frequency]?data.state.frequency:"normal";begin(data.state.c[0],data.state.c[1],data)}else refreshResume()};
-$("#startService").addEventListener("change",async()=>{
+$("#startService").addEventListener("change",()=>{
  const service=$("#startService").value;if(!["police","fire","ems"].includes(service))return;
- selectedStartService=service;$("#stm").textContent="Preparing the mapped town and city list…";
- try{await loadFacilityData()}catch(err){console.warn("Starting location list using built-in towns:",err)}
- buildStartPlaceList();starterWindow("location");$("#stm").textContent="Choose a town or city from the list, or search for another location.";
+ selectedStartService=service;starterWindow("location");buildStartPlaceList();
+ $("#stm").textContent="Choose a town or city from the list, or search for another location.";
+ loadFacilityData().then(()=>{if($("#startStepLocation")&&!$("#startStepLocation").hidden)buildStartPlaceList()}).catch(err=>console.warn("Using built-in town list until station data is available:",err));
 });
 $("#startTown").addEventListener("change",()=>{const place=startPlaces[Number($("#startTown").value)];if(place)chooseStartLocation(place)});
 $("#sf").onsubmit=async e=>{
@@ -2031,7 +2031,7 @@ document.addEventListener("touchmove",e=>{if(e.target.closest&&e.target.closest(
 let last, lastDraw=0;
 function loop(t){const dt=Math.min(.05,(t-last)/1000);last=t;if(map&&!S.pz){const visualDt=dt*S.sp;step(dt,visualDt);S.spawn-=dt;if(S.spawn<=0){const created=spawn();S.spawn=created?missionSpawnInterval()*(.9+Math.random()*.2):10}}if(t-lastAutoSave>autoSaveSeconds*1000)saveGame(true);if(t-lastDraw>=80){draw();lastDraw=t}requestAnimationFrame(loop)}
 async function begin(lat,lng,saved=null,startingSite=null){
-if(begin.b)return;if(!saved&&!startingSite){$("#stm").textContent="Please choose one of the real mapped stations before starting.";return}if(saved){restoreGame(saved);setTheme(saved.theme||"dark");S.frequency=SPAWN_RULES[S.frequency]?S.frequency:"normal"}else{S.service=$("#startService").value||"police";const chosenFrequency=$("#callFrequency").value;S.frequency=SPAWN_RULES[chosenFrequency]?chosenFrequency:"normal"}S.spawn=missionSpawnInterval();$("#missionFrequency").value=S.frequency;begin.b=1;$("#stm").textContent="Loading real-world station locations...";try{await loadFacilityData()}catch(err){begin.b=0;$("#stm").textContent="Could not load the real-world station data. Please check your connection and try again.";return}$("#stm").textContent="Loading map...";
+if(begin.b)return;if(!saved&&!startingSite){$("#stm").textContent="Please choose one of the real mapped stations before starting.";return}if(saved){restoreGame(saved);setTheme(saved.theme||"dark");S.frequency=SPAWN_RULES[S.frequency]?S.frequency:"normal"}else{S.service=$("#startService").value||"police";const chosenFrequency=$("#callFrequency").value;S.frequency=SPAWN_RULES[chosenFrequency]?chosenFrequency:"normal"}S.spawn=missionSpawnInterval();$("#missionFrequency").value=S.frequency;begin.b=1;$("#stm").textContent="Preparing your operation and station data…";try{await loadFacilityData()}catch(err){begin.b=0;$("#stm").textContent="Could not load the real-world station data. Please check your connection and try again.";return}
 try{
 OFF=0;DLN=DLA/Math.cos(lat*Math.PI/180);S.c=sn([startingSite?startingSite.lat:lat,startingSite?startingSite.lng:lng]);if(!saved)S.zones=[];S.areaOrigin=0;
 if(!map){map=L.map("map",{preferCanvas:true,fadeAnimation:false,zoomAnimation:false,markerZoomAnimation:false}).setView(S.c,13);map.zoomControl.setPosition("bottomleft");if(OFF)drawGrid();else{try{baseLayer=createCartoLayer(themeMode).addTo(map)}catch(err){console.error("CARTO map layer could not be created:",err);OFF=true;drawGrid();netWarn("off")}}}else{map.setView(S.c,saved&&saved.view?saved.view.zoom:13);if(saved&&saved.view)map.setView(saved.view.center,saved.view.zoom)}
