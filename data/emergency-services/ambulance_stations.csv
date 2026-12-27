@@ -44,7 +44,6 @@ Barnsley Ambulance Station,53.5782855,-1.4506102,,Barnsley,S71 3PQ,way,357489714
 Barrow Ambulance Station,54.1099345,-3.2247611,North West Ambulance Service,Barrow-in-Furness,LA14 2LB,node,7419653777,OpenStreetMap,OpenStreetMap name,Duke Street
 Barry Emergency Services Station,51.4155334,-3.2896216,,Barry,,way,966734222,OpenStreetMap,OpenStreetMap name,
 Basildon Ambulance Station,51.571987,0.4597583,East of England Ambulance Service,Basildon,SS14 1EH,way,498964947,OpenStreetMap,OpenStreetMap name,Great Oaks
-Bassaleg Ambulance Station,51.5775914,-3.0402322,St John Ambulance,Newport,NP10 8LA,way,369159206,OpenStreetMap,OpenStreetMap name,Park View
 Batemoor Ambulance Station,53.3197315,-1.4652273,,,,way,141008605,OpenStreetMap,OpenStreetMap name,
 Bath Ambulance Station,51.3886678,-2.3544811,South Western Ambulance Service,Bath,BA2 6PU,way,465367320,OpenStreetMap,OpenStreetMap name,Bathwick Street
 Battersea Ambulance Station,51.4605138,-0.1684752,London Ambulance Service,London,SW11 1HW,way,183331810,OpenStreetMap,OpenStreetMap name,Battersea Rise
@@ -150,7 +149,6 @@ Donnington Ambulance Station/Hub,52.7151246,-2.4376027,WMAS,,,node,2621587552,Op
 Dorking Ambulance Station,51.2109793,-0.3307991,,,,way,61688350,OpenStreetMap,OpenStreetMap name,
 Driffield Ambulance Station,54.0067684,-0.4446449,Yorkshire Ambulance Service,Driffield,YO25 6UG,way,133674333,OpenStreetMap,OpenStreetMap name,Victoria Road
 Dublin South Central Ambulance Station,53.3337348,-6.3233329,HSE National Ambulance Service,Dublin,,way,579902434,OpenStreetMap,OpenStreetMap name,Davitt Road
-Dudley Ambulance Station,52.5067133,-2.0848278,St John Ambulance,Dudley,DY2 8RQ,way,1256130970,OpenStreetMap,Generated from OSM locality,
 Dukinfield Ambulance Station,53.4699699,-2.0783273,North West Ambulance Service,,,way,504444684,OpenStreetMap,OpenStreetMap name,
 Dumfries Ambulance Station,55.0613398,-3.5997497,,Dumfries,DG1 4UT,way,97948266,OpenStreetMap,Generated from OSM locality,
 Dunfermline Ambulance Station,56.0499441,-3.4403836,Scottish Ambulance Service,Dunfermline,,node,11871730819,OpenStreetMap,Generated from OSM locality,
@@ -167,7 +165,6 @@ Eastwood Ambulance Station,53.0160182,-1.2986057,,Nottingham,NG16 3GL,way,327495
 Eckington Ambulance Station,53.3115413,-1.3565896,,Sheffield,S21 4AY,way,396201672,OpenStreetMap,OpenStreetMap name,
 Edmonton (H3) Ambulance Station,51.6194961,-0.0810464,London Ambulance Service,London,N18 1NJ,way,81932989,OpenStreetMap,OpenStreetMap name,Windmill Road
 EEAST Station,52.4383821,1.6057257,,,,way,872713779,OpenStreetMap,OpenStreetMap name,
-Elding Hall St John Ambulance,52.5597932,-0.1354124,St John Ambulance,,,node,701781877,OpenStreetMap,OpenStreetMap name,
 Elgin Ambulance Station,57.6463205,-3.3309989,Scottish Ambulance Service,Elgin,IV30 1SP,way,68440662,OpenStreetMap,OpenStreetMap name,Bruceland Road
 Ellesmere Port Ambulance Station,53.2753196,-2.9013693,North West Ambulance Service,,,way,151063463,OpenStreetMap,OpenStreetMap name,
 EMED GROUP,51.3132611,-0.756783,,,,node,13767641704,OpenStreetMap,OpenStreetMap name,
@@ -183,13 +180,11 @@ Fazakerley Ambulance Station,53.463231,-2.9273862,North West Ambulance Service,L
 Fermoy Ambulance Station,52.1394764,-8.255822,HSE National Ambulance Service,Fermoy,,node,5839650026,OpenStreetMap,OpenStreetMap name,
 Ferndale Ambulance Station,51.6680272,-3.4677086,,,,way,1558362095,OpenStreetMap,OpenStreetMap name,
 Filey Ambulance Station,54.2055618,-0.2934431,Yorkshire Ambulance Service,Filey,YO14 0BA,way,186561050,OpenStreetMap,OpenStreetMap name,Padbury Avenue
-First Aid,53.2860575,-0.5509133,St John Ambulance,,,way,1216289703,OpenStreetMap,OpenStreetMap name,
 Fleetwood Ambulance Station,53.9111593,-3.0357407,NWAS,,,way,727069684,OpenStreetMap,OpenStreetMap name,
 Forest Hill Ambulance Station,51.4410058,-0.0549359,London Ambulance Service,London,SE23 3EP,way,291746006,OpenStreetMap,OpenStreetMap name,
 Friern Barnet (D4) Ambulance Station,51.6086042,-0.1540515,London Ambulance Service,London,N11 3DD,way,187814939,OpenStreetMap,OpenStreetMap name,Colney Hatch Lane
 Frome Ambulance Station (SWASFT),51.2195107,-2.3266556,,Frome,BA11 4RP,way,905127488,OpenStreetMap,OpenStreetMap name,Georges Ground
 Fulham Ambulance Station,51.4844607,-0.1937549,London Ambulance Service,London,SW6 1RX,way,4992847,OpenStreetMap,OpenStreetMap name,Seagrave Road
-Furley Hall,51.1528603,0.8652903,St John Ambulance,,,way,435721204,OpenStreetMap,OpenStreetMap name,
 Gainsborough Ambulance Station,53.4016984,-0.7502039,East Midlands Ambulance Station,,,node,7276454167,OpenStreetMap,OpenStreetMap name,
 Gainsborough Ambulance Station,53.4016793,-0.750213,East Midlands Ambulance Service,Gainsborough,DN21 1QB,way,779281020,OpenStreetMap,OpenStreetMap name,
 Gateshead Ambulance Station,54.9369191,-1.5838957,North East Ambulance Service,,,way,60206460,OpenStreetMap,OpenStreetMap name,
@@ -248,7 +243,6 @@ Hucknall Ambulance Station,53.0485152,-1.2171533,,Nottingham,NG15 8AY,way,959361
 Huddersfield Ambulance Station,53.6518807,-1.8014846,YAS,,,way,231568215,OpenStreetMap,OpenStreetMap name,
 Huntingdon Ambulance Station,52.3308853,-0.2011576,East of England Ambulance Service Trust (EEAST),,,way,588507158,OpenStreetMap,OpenStreetMap name,
 Huyton Ambulance Station,53.4141077,-2.837812,North West Ambulance Service,,,way,487135291,OpenStreetMap,OpenStreetMap name,
-Hythe Ambulance Station,51.0811468,1.0768435,St John Ambulance,Hythe,CT21 4QE,way,1411630484,OpenStreetMap,Generated from OSM locality,
 Ilminster Ambulance Station,50.9283604,-2.9104941,,Ilminster,TA19 0AX,way,792257254,OpenStreetMap,OpenStreetMap name,Butts
 Ingleton Ambulance Station,54.1517307,-2.4664421,Yorkshire Ambulance Service,,,way,101117513,OpenStreetMap,OpenStreetMap name,
 Inter-County Ambulance Service,51.6100814,-0.5563767,Inter-County Ambulance,Gerrards Cross,SL9 9QX,way,993728252,OpenStreetMap,OpenStreetMap name,Gravel Hill
@@ -330,7 +324,6 @@ Newquay Ambulance Station,50.4124235,-5.0780097,Cornwall Ambulance Service,,TR7 
 Newry Ambulance Station,54.1823161,-6.3539547,Northern Ireland Ambulance Service,,,way,795387078,OpenStreetMap,OpenStreetMap name,
 Newtown Ambulance Station,52.502551,-3.339869,,,,way,1282119681,OpenStreetMap,OpenStreetMap name,
 Newtownards NIAS Ambulance Station,54.5916539,-5.701309,Northern Ireland Ambulance Service,Newtownards,,way,465662078,OpenStreetMap,OpenStreetMap name,John Street
-Nixonville Ambulance Station,51.6910541,-3.3431217,St John Ambulance,Merthyr Tydfil,CF48 4RB,way,557711115,OpenStreetMap,Generated from OSM street/address,Nixonville
 North Bristol Operations Centre,51.518757,-2.5684574,South Western Ambulance Service;NHS,Bristol,BS34 7QH,way,361815363,OpenStreetMap,OpenStreetMap name,
 North East Ambulance Service,54.9102577,-1.429739,North East Ambulance Service,,,relation,19134329,OpenStreetMap,OpenStreetMap name,
 Northampton North Ambulance Station,52.2730975,-0.9027204,East Midlands Ambulance Service,Northampton,NN2 8DJ,way,462792073,OpenStreetMap,OpenStreetMap name,Harborough Road
@@ -368,7 +361,6 @@ Preston Ambulance Station,53.7543887,-0.1992434,,,,node,304299192,OpenStreetMap,
 Putney Ambulance Station,51.4569472,-0.2015789,London Ambulance Service,London,SW18 1RX,way,146457213,OpenStreetMap,OpenStreetMap name,West Hill
 Quebec Road Ambulance Station,52.4102852,-4.0658438,Welsh Ambulance Service Trust,Aberystwyth,SY23 3QP,way,146219855,OpenStreetMap,Generated from OSM street/address,Quebec Road
 Queens Drive Ambulance Station,51.5629331,-1.7685088,South Western Ambulance Service,Swindon,SN3 1AR,way,1037167649,OpenStreetMap,Generated from OSM street/address,Queens Drive
-Randalstown Road Ambulance Station,54.7220751,-6.2281808,St John Ambulance,Antrim,BT41 4LD,node,12546425915,OpenStreetMap,Generated from OSM street/address,Randalstown Road
 Rapid Response Sawston Station,52.1321997,0.1753911,Rapid Response Medical Group,Sawston,CB22 3TJ,way,1074745205,OpenStreetMap,OpenStreetMap name,Dales Manor Business Park
 Rayleigh Ambulance Station,51.5765598,0.599639,East of England Ambulance Service,Rayleigh,,way,136180942,OpenStreetMap,OpenStreetMap name,Claydons Lane
 Raynesway Ambulance Station and Fleet Maintenance Centre,52.9137068,-1.4226861,East Midlands Ambulance Service,Derby,DE21 7BR,way,107127473,OpenStreetMap,OpenStreetMap name,Megaloughton Lane
@@ -414,9 +406,6 @@ Shepton Mallet Ambulance Station,51.1899102,-2.5504767,South Western Ambulance S
 Sherburn Ambulance Station,53.800349,-1.2519035,Yorkshire Ambulance Service,,,way,366489154,OpenStreetMap,OpenStreetMap name,
 Shoebury Ambulance Station,51.530507,0.7846023,East of England Ambulance Service,"Shoeburyness, Southend-on-Sea",SS3 9BX,way,1447237555,OpenStreetMap,OpenStreetMap name,Campfield Road
 Shoreham Ambulance Community Response Post,50.8407747,-0.2479723,South East Coast Ambulance Service,Shoreham-by-Sea,BN43 6YD,way,1070020407,OpenStreetMap,OpenStreetMap name,Franklin Road
-SJA Thirsk,54.2314482,-1.3326624,St John Ambulance,Thirsk,YO7 3TD,way,157269759,OpenStreetMap,OpenStreetMap name,
-SJANI North Belfast Units & Grove Cadets,54.617209,-5.9247236,St John Ambulance,,,node,14473548006,OpenStreetMap,OpenStreetMap name,
-SJANI North Belfast Units & Grove Cadets,54.6172101,-5.9247245,St John Ambulance,,,way,1236738055,OpenStreetMap,OpenStreetMap name,
 Skegness Ambulance Station,53.1545865,0.3294457,East Midlands Ambulance Service,Skegness,PE25 2RN,way,403677831,OpenStreetMap,OpenStreetMap name,
 Skipton Ambulance Station,53.9586365,-2.0308418,,,,way,759652981,OpenStreetMap,OpenStreetMap name,
 Smithfield Ambulance Station,51.5178894,-0.1013881,London Ambulance Service,,,way,147495179,OpenStreetMap,OpenStreetMap name,
@@ -438,67 +427,14 @@ St Albans Ambulance Station,51.7437861,-0.3255726,East of England Ambulance Serv
 St Andrews House,51.5225001,-0.016918,London Ambulance Service,,,way,51290677,OpenStreetMap,OpenStreetMap name,
 St Austell Ambulance Station,50.3409061,-4.7808912,South Western Ambulance Service,St Austell,PL25 4NA,way,907799451,OpenStreetMap,OpenStreetMap name,Carlyon Road
 St James FW,53.8063582,-1.5224325,,,,node,4485375495,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,53.6906538,-1.315615,St John Ambulance,,,node,8083592573,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,51.3370897,1.4221554,St John Ambulance,Ramsgate,,node,8210120531,OpenStreetMap,OpenStreetMap name,Sussex Street
-St John Ambulance,51.8121705,-2.713254,St John Ambulance,Monmouth,NP25 3DD,node,11282188822,OpenStreetMap,OpenStreetMap name,St Mary's Street
-St John Ambulance,53.2070422,-3.0242848,St John Ambulance,,,node,13081976389,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,53.3399576,-2.7162843,St John Ambulance,,,way,46693143,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,50.9130418,-1.4363014,St John Ambulance,Southampton,SO15 8RR,way,239862952,OpenStreetMap,OpenStreetMap name,Waterhouse Lane
-St John Ambulance,51.7427372,0.4539034,St John Ambulance,Chelmsford,CM1 2BN,way,310295266,OpenStreetMap,OpenStreetMap name,Fox Crescent
-St John Ambulance,52.440758,-0.8195832,St John Ambulance,Kettering,NN14 2LZ,way,378128128,OpenStreetMap,OpenStreetMap name,Paddock Lane
-St John Ambulance,50.9155681,-1.3554173,St John Ambulance,Southampton,SO18 5EG,way,386296576,OpenStreetMap,OpenStreetMap name,Dean Road
-St John Ambulance,53.0497942,-3.0087798,St John Ambulance,Wrexham,LL13 7YT,way,403395604,OpenStreetMap,OpenStreetMap name,Ellice Way
-St John Ambulance,51.7773064,0.9134636,St John Ambulance,,,way,408659299,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,51.4438516,-2.6114463,,,,way,513731328,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,51.4771004,0.3176286,St John Ambulance,Grays,RM17 5YB,way,590134935,OpenStreetMap,OpenStreetMap name,London Road
-St John Ambulance,53.4570728,-2.1204985,St John Ambulance,,,way,591580787,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,51.56408,0.4978065,St John Ambulance,Pitsea,SS14 1TT,way,616174846,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,51.3844173,-0.493071,St John Ambulance,,,way,799157150,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,52.4538104,1.439396,St John Ambulance,,,way,875852184,OpenStreetMap,OpenStreetMap name,
-St John Ambulance,54.4317729,-2.9612349,St John Ambulance,Ambleside,LA22 0AB,way,931076619,OpenStreetMap,OpenStreetMap name,Stock Ghyll Lane
-St John Ambulance,51.0693001,-1.3159291,St John Ambulance,Winchester,SO23 7AB,way,1331957412,OpenStreetMap,OpenStreetMap name,Worthy Lane
-St John Ambulance,51.5199659,-0.1612633,St John Ambulance,,,relation,9436138,OpenStreetMap,OpenStreetMap name,York Street
-St John Ambulance (Cheddar Division),51.2808423,-2.7731555,St John Ambulance,,,node,8763876810,OpenStreetMap,OpenStreetMap name,
-St John Ambulance - Coleraine,55.1384774,-6.6588943,St John Ambulance,Coleraine,BT52 2BY,node,6602453558,OpenStreetMap,OpenStreetMap name,Spittal Hill
-St John Ambulance - Garden Street Training Centre,52.7994486,-2.112012,St John Ambulance,Stafford,ST17 4DD,way,523981609,OpenStreetMap,OpenStreetMap name,Garden Street
-St John Ambulance - St Helens Division,53.4565495,-2.7279879,St John Ambulance,,,way,326643404,OpenStreetMap,OpenStreetMap name,
-St John Ambulance Corby,52.4904876,-0.6813969,St John Ambulance,Corby,NN17 1XD,way,477955712,OpenStreetMap,OpenStreetMap name,South Road
-St John Ambulance County HQ,52.2331019,-0.9153631,St John Ambulance,,NN5 5JF,way,704871449,OpenStreetMap,OpenStreetMap name,Millbrook Close
-St John Ambulance Cymru,51.5968125,-2.9972212,St John Ambulance,Newport,NP20 5JG,node,8645541422,OpenStreetMap,OpenStreetMap name,Lyne Road
-St John Ambulance Earls Barton Division,52.2694369,-0.7526101,,Earls Barton,NN6 0LE,way,794554802,OpenStreetMap,OpenStreetMap name,Elizabeth Way
-St John Ambulance First Aid Training,51.3283409,-2.9590459,St John Ambulance,Weston-super-Mare,BS24 9BA,node,13170596772,OpenStreetMap,OpenStreetMap name,Oldmixon Crescent
-St John Ambulance First Aid Training Newark,53.0878697,-0.7907768,St John Ambulance,Newark,NG24 2DX,way,617084956,OpenStreetMap,OpenStreetMap name,Telford Drive
-St John Ambulance Offices,50.6100749,-2.4593757,St John Ambulance,,,way,368541766,OpenStreetMap,OpenStreetMap name,
-St John Ambulance Romford HQ,51.5751451,0.1899321,St John Ambulance,,,node,747006844,OpenStreetMap,OpenStreetMap name,
-St John Ambulance Sheppey,51.4215572,0.7720676,St John Ambulance,Minster-on-Sea,ME12 3DA,way,60555732,OpenStreetMap,OpenStreetMap name,Queenborough Road
-St John Ambulance Training Centre,52.5089932,-1.9783519,St John Ambulance,,,way,1373738657,OpenStreetMap,OpenStreetMap name,Roebuck Lane
-St John Ambulance Wales,52.7660732,-3.275032,,,,node,10674652364,OpenStreetMap,OpenStreetMap name,
-St John Ambulance Walthamstow Headquarters,51.5831375,-0.0148182,St John Ambulance,,,way,198576257,OpenStreetMap,OpenStreetMap name,
-St John Ambulance Whitby,54.4866704,-0.6213687,St John Ambulance,Whitby,YO21 3AA,node,7498959726,OpenStreetMap,OpenStreetMap name,St Hilda's Gardens
-St John Ambulance Youth Hall,54.6606778,-5.6721879,St John Ambulance,Bangor,,way,1238721565,OpenStreetMap,OpenStreetMap name,Central Avenue
-St John Ambulance- Midlands Hub,52.5162147,-2.0187167,St John Ambulance,,,way,1341830322,OpenStreetMap,OpenStreetMap name,Navigation Way
-St John Anbulance Wales - Cardigan Division,52.0838265,-4.6560426,St John Ambulance Wales,,,way,869078727,OpenStreetMap,OpenStreetMap name,
-St John Cymru Wales Operational Centre,51.4876776,-3.2335317,St John Ambulance,Cardiff,CF5 3AS,way,1382440567,OpenStreetMap,OpenStreetMap name,
-St John's Ambulance,52.8978342,-1.8665117,,,,node,4307327408,OpenStreetMap,OpenStreetMap name,
-St John's Ambulance,51.3626312,-0.1748601,,,,node,5208148368,OpenStreetMap,OpenStreetMap name,
-St John's Ambulance,51.4451141,-0.3969159,St John's Ambulance,,,way,822526107,OpenStreetMap,OpenStreetMap name,
-St John's Ambulance Chichester,50.8360672,-0.7698033,St John Ambulance,Chichester,PO19 7JR,way,645571310,OpenStreetMap,OpenStreetMap name,The Hornet
-St John's Amulance,51.4172796,0.115496,,Sidcup,DA14 5DD,way,427523101,OpenStreetMap,OpenStreetMap name,Suffolk Road
 St Johns Ambulance,52.2496071,-1.1495599,,,,node,4896092289,OpenStreetMap,OpenStreetMap name,
 St Johns Ambulance,50.8120292,-4.3540464,,,,node,6575115650,OpenStreetMap,OpenStreetMap name,
 St Johns Ambulance,52.3371531,-0.6536762,,Wellingborough,NN9 5LW,way,697434809,OpenStreetMap,OpenStreetMap name,Milner Road
 St Johns Ambulance,52.3232317,-0.6202687,,,,way,953676128,OpenStreetMap,OpenStreetMap name,
 St Johns Ambulance - Towcester HQ,52.1294467,-0.9865065,St Johns Ambulance,,,way,488770038,OpenStreetMap,OpenStreetMap name,
 St Pauls Cray Ambulance Station,51.4039644,0.1040405,,Orpington,BR5 2PZ,way,1017934951,OpenStreetMap,OpenStreetMap name,Chipperfield Road
-St. John Ambulance,52.9428439,-1.1498487,St John Ambulance,Nottingham,NG2 2DF,way,228458042,OpenStreetMap,OpenStreetMap name,Queen's Walk
-St. John Ambulance Station,51.9159237,-2.5853779,St John Ambulance,,,node,3301661839,OpenStreetMap,OpenStreetMap name,
-St. John Ambulance Station,52.3027517,-3.5105902,St John Ambulance,,,way,848951833,OpenStreetMap,OpenStreetMap name,
-St. John's Ambulance,51.6459862,-0.1908713,,,,node,1069512652,OpenStreetMap,OpenStreetMap name,
-St. John's Ambulance,51.4217003,-0.0624757,,,,way,670995177,OpenStreetMap,OpenStreetMap name,
-St. John's Wood Ambulance Station,51.5244215,-0.1757094,,London,NW8 8NL,way,342289413,OpenStreetMap,OpenStreetMap name,Lyons Place
 St. Johns Ambulance,52.206713,-3.0203395,,Kington,HR5 3RB,way,977826203,OpenStreetMap,OpenStreetMap name,
 St. Johns Ambulance Headquaters,50.9808818,-3.2311925,,Wellington,TA21 8HR,way,436235872,OpenStreetMap,OpenStreetMap name,Victoria Street
-St. John’s Ambulance,50.712557,-2.4573799,St John’s Ambulance,,,way,588423789,OpenStreetMap,OpenStreetMap name,
 St. Neots Ambulance Station,52.2321092,-0.2634243,,,,way,454565664,OpenStreetMap,OpenStreetMap name,
 Stamford Ambulance Station,52.6570097,-0.4682377,East Midlands Ambulance Service,Stamford,,way,997754196,OpenStreetMap,OpenStreetMap name,Ryhall Road
 Stapleford Ambulance Station,52.935177,-1.2596872,East Midlands Ambulance Service,Nottingham,NG9 3LF,way,58882069,OpenStreetMap,OpenStreetMap name,
@@ -522,9 +458,6 @@ Telford Ambulance Station,52.6404211,-2.4378704,,Telford,TF7 4HT,way,59741980,Op
 Tenby Ambulance Station,51.6718679,-4.7088147,,,,node,8455345709,OpenStreetMap,OpenStreetMap name,
 Tewkesbury Ambulance Station,51.9935763,-2.1561548,South Western Ambulance Service,,,way,107852877,OpenStreetMap,OpenStreetMap name,
 Thameside Ambulance Station,51.4245747,0.3534653,,,DA11 8NT,way,380292756,OpenStreetMap,OpenStreetMap name,
-The St John Ambulance,50.6196332,-3.416056,St John Ambulance,Exmouth,EX8 1DJ,node,9346606045,OpenStreetMap,OpenStreetMap name,Elm Grove
-The St. John Ambulance Brigade of Ireland Southern Command,51.8978073,-8.4604036,,,,node,7435692341,OpenStreetMap,OpenStreetMap name,Victoria Road
-The Twitten Ambulance Station,50.8333691,-0.2366823,St John Ambulance,Brighton,BN42 4DB,way,1075352347,OpenStreetMap,Generated from OSM street/address,The Twitten
 Thetford Ambulance Station,52.4171748,0.7483513,,,,way,96682616,OpenStreetMap,OpenStreetMap name,
 Thirsk Ambulance Station,54.2323201,-1.3476657,,Thirsk,YO7 1PU,way,371865714,OpenStreetMap,OpenStreetMap name,Newsham Road
 Thomas Way Ambulance Station,54.1922931,-3.1046018,North West Ambulance Service,Ulverston,LA12 7TW,node,7504282084,OpenStreetMap,Generated from OSM street/address,Thomas Way
@@ -553,7 +486,6 @@ Unnamed Ambulance Station,53.4795004,-2.1066894,,,,node,1040776105,OpenStreetMap
 Unnamed Ambulance Station,52.0237962,0.2597727,,,,node,1613635309,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,52.2147894,-2.1792501,West Midlands Ambulance,,,node,2722573862,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.3195442,-3.8211952,,,,node,3186633824,OpenStreetMap,Generic fallback; street not mapped,
-Unnamed Ambulance Station,50.4533949,-4.4664982,St John,,,node,3205187061,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.9132673,-2.5679771,,,,node,3301662556,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,50.3535779,-3.5833863,,,,node,3380156821,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.4402677,-2.4204733,,,,node,3429794292,OpenStreetMap,Generic fallback; street not mapped,
@@ -630,7 +562,6 @@ Unnamed Ambulance Station,54.8964823,-2.9545879,,,,way,266409414,OpenStreetMap,G
 Unnamed Ambulance Station,51.5289656,-0.078315,,,,way,281951184,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.5885747,-2.1003312,,,,way,291874932,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.1626426,-3.0482284,,,,way,301950152,OpenStreetMap,Generic fallback; street not mapped,
-Unnamed Ambulance Station,53.3293446,-6.2507602,St John Ambulance Ireland,,,way,310937712,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.7460349,-2.2392411,,,,way,311348421,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.1953895,-1.3257839,,,,way,312857033,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.8843497,-3.9970885,,,,way,317454952,OpenStreetMap,Generic fallback; street not mapped,
@@ -645,7 +576,6 @@ Unnamed Ambulance Station,52.6664101,0.1639107,,,,way,406943339,OpenStreetMap,Ge
 Unnamed Ambulance Station,53.5162852,-2.7112742,,,,way,441652690,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,52.5395994,-2.4224963,,,,way,443071749,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.4075876,-1.3186267,SCAS,,RG14 1LD,way,469381993,OpenStreetMap,Generic fallback; street not mapped,
-Unnamed Ambulance Station,54.600811,-5.6935709,St. John's Newtownards,,,way,473819457,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,50.7926155,-0.6758603,,,,way,478122531,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,54.3075403,-2.7340982,,,,way,484832545,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,52.5583883,0.0899628,,,,way,497033631,OpenStreetMap,Generic fallback; street not mapped,
@@ -678,7 +608,6 @@ Unnamed Ambulance Station,50.7928589,-1.1515131,,,PO12 3SR,way,843562005,OpenStr
 Unnamed Ambulance Station,51.2494292,-0.5528347,,,,way,846389077,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.4714893,-1.0299547,,,,way,851462007,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.9911921,-4.9811344,,,,way,856527580,OpenStreetMap,Generic fallback; street not mapped,
-Unnamed Ambulance Station,53.5494784,-2.6235449,St John Ambulance,,,way,889061795,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,50.457398,-4.4638646,,,PL14 3DX,way,893972652,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.4708761,-2.5095565,,,,way,897091029,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.4201957,-2.7859301,,,,way,916388512,OpenStreetMap,Generic fallback; street not mapped,
@@ -688,14 +617,12 @@ Unnamed Ambulance Station,53.4589453,-2.9939447,,,,way,975690956,OpenStreetMap,G
 Unnamed Ambulance Station,53.4586556,-2.9936866,,,,way,975690957,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,56.5665484,-2.5954085,,,,way,1007378165,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.7987429,-3.0455506,,,,way,1020785051,OpenStreetMap,Generic fallback; street not mapped,
-Unnamed Ambulance Station,54.8510797,-5.8366935,St John Ambulance,,,way,1023748046,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.1936548,-2.5271586,,,,way,1056513528,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,52.8868067,-4.4208905,,,,way,1075223529,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.4104183,-2.9165519,North West Ambulance Service,,L13 5SB,way,1101301258,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,54.9566693,-4.4855383,,,,way,1157464799,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,54.253578,-6.9618759,,,,way,1174246655,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.4141226,0.7559455,,,,way,1240452465,OpenStreetMap,Generic fallback; street not mapped,
-Unnamed Ambulance Station,51.3113963,-0.6558951,St John Ambulance,,,way,1258750092,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,53.3423584,-6.3760623,,,,way,1262537459,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,57.6687529,-2.981223,Scottish Ambulance Service,,,way,1262848906,OpenStreetMap,Generic fallback; street not mapped,
 Unnamed Ambulance Station,51.5776831,0.1014192,,,IG3 8HQ,way,1280832632,OpenStreetMap,Generic fallback; street not mapped,
@@ -732,12 +659,10 @@ West Hertfordshire Ambulance Station,51.7639109,-0.4356434,East of England Ambul
 West Hull Ambulance Station,53.7325552,-0.3853382,Yorkshire Ambulance Service,Hull,HU4 6PJ,way,152708408,OpenStreetMap,OpenStreetMap name,
 West Midlands Ambulance Service - Stoke,53.0255952,-2.2020932,West Midlands Ambulance Service,Stoke-on-Trent,ST1 5NP,way,732194970,OpenStreetMap,OpenStreetMap name,Forge Lane
 West Midlands Ambulance Service- Sandwell Hub,52.5013163,-2.0247709,West Midlands Ambulance Service,,,relation,20029715,OpenStreetMap,OpenStreetMap name,Shidas Lane
-Westlands Ambulance Station,52.3373686,-6.4739719,St John Ambulance,Wexford,,way,89349506,OpenStreetMap,Generated from OSM street/address,Westlands
 Westminster Ambulance Station,51.4913746,-0.1313104,London Ambulance Service,London,SW1P 4AT,way,732115232,OpenStreetMap,OpenStreetMap name,Causton Street
 Westmorland Ambulance Station,54.3075199,-2.7341512,North West Ambulance Service,,,way,1533351914,OpenStreetMap,OpenStreetMap name,
 Wetherby Ambulance Station,53.9282044,-1.3815743,Yorkshire Ambulance Service,,,way,951724276,OpenStreetMap,OpenStreetMap name,
 Wexham Park Ambulance Station,51.5301192,-0.5728069,South Central Ambulance Service,,,way,765850445,OpenStreetMap,OpenStreetMap name,
-Wey Road Ambulance Station,51.3724867,-0.4649997,St John Ambulance,Weybridge,KT13 8HN,way,1462628973,OpenStreetMap,Generated from OSM street/address,Wey Road
 Whipps Cross Ambulance Station,51.576849,0.0056311,London Ambulance Service NHS Trust,London,E11 1NU,way,28807503,OpenStreetMap,OpenStreetMap name,James Lane
 Whiston Ambulance Station,53.4190252,-2.7825898,,,,way,916423742,OpenStreetMap,OpenStreetMap name,
 Whitby Ambulance Station,54.4811852,-0.6201619,Yorkshire Ambulance Trust,Whitby,YO21 1PX,way,666786456,OpenStreetMap,OpenStreetMap name,Waterstead Lane
