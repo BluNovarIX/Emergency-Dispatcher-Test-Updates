@@ -1938,7 +1938,7 @@ $("#pz").onclick=()=>{S.pz=!S.pz;$("#pz").textContent=S.pz?"▶":"⏸"};
 $("#sp").onclick=()=>{S.sp=S.sp===1?2:S.sp===2?4:1;$("#sp").textContent=S.sp+"×";toast("Display speed: "+S.sp+"× · mission and construction timers remain real-time")};
 $("#ph").onclick=()=>{const m=$("#dock").classList.toggle("min");$("#ph").setAttribute("aria-expanded",String(!m));$("#ph").setAttribute("aria-label",m?"Open panel":"Minimise panel");setTimeout(()=>map&&map.invalidateSize(),180)};
 const pre=$("#pre");
-let selectedStartLocation=null,selectedStartService=null,startPreviewMarker=null,startPlaces=[];
+let selectedStartLocation=null,selectedStartService=null,startPreviewMarker=null,startPlaces=[],startFacilityPromise=null;
 function starterWindow(step){
  $("#startStepService").hidden=step!=="service";
  $("#startStepLocation").hidden=step!=="location";
@@ -2001,7 +2001,7 @@ $("#startService").addEventListener("change",()=>{
  const service=$("#startService").value;if(!["police","fire","ems"].includes(service))return;
  selectedStartService=service;starterWindow("location");buildStartPlaceList();
  $("#stm").textContent="Choose a town or city from the list, or search for another location.";
- loadFacilityData().then(()=>{if($("#startStepLocation")&&!$("#startStepLocation").hidden)buildStartPlaceList()}).catch(err=>console.warn("Using built-in town list until station data is available:",err));
+ startFacilityPromise=loadFacilityData().then(()=>{if($("#startStepLocation")&&!$("#startStepLocation").hidden)buildStartPlaceList()}).catch(err=>console.warn("Using built-in town list until station data is available:",err));
 });
 $("#startTown").addEventListener("change",()=>{if($("#startTown").value==="")return;const place=startPlaces[Number($("#startTown").value)];if(place)chooseStartLocation(place)});
 $("#sf").onsubmit=async e=>{
@@ -2015,10 +2015,12 @@ $("#sf").onsubmit=async e=>{
   showLocationResults(places.length?places:results);$("#stm").textContent=(places.length||results.length)+" matching locations found. Select one to preview it on the map.";
  }catch(err){pre.replaceChildren();$("#stm").textContent="Location search could not connect. Check your connection and try again."}
 };
-$("#confirmStart").onclick=()=>{
+$("#confirmStart").onclick=async()=>{
  if(!selectedStartLocation||!selectedStartService||begin.b)return;
+ $("#confirmStart").disabled=true;$("#stm").textContent="Preparing mapped stations…";
+ try{if(startFacilityPromise)await startFacilityPromise;else await loadFacilityData()}catch(err){$("#stm").textContent="Station data could not be loaded. Please check your connection and try again.";$("#confirmStart").disabled=false;return}
  const site=nearestStartingStation(selectedStartLocation,selectedStartService);
- if(!site){$("#stm").textContent="No mapped "+({police:"police",fire:"fire and rescue",ems:"ambulance"}[selectedStartService])+" station was found within 25 km. Please choose another location.";return}
+ if(!site){$("#stm").textContent="No mapped "+({police:"police",fire:"fire and rescue",ems:"ambulance"}[selectedStartService])+" station was found within 25 km. Please choose another location.";$("#confirmStart").disabled=false;return}
  if(startPreviewMarker&&map){map.removeLayer(startPreviewMarker);startPreviewMarker=null;}
  $("#stm").textContent="Preparing your new operation…";
  begin(selectedStartLocation.lat,selectedStartLocation.lng,null,site);
