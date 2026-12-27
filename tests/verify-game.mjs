@@ -36,16 +36,29 @@ check("map startup does not wait for a remote tile probe", () => {
   assert.match(html, /baseLayer=createCartoLayer\(themeMode\)\.addTo\(map\)/);
 });
 
-check("new game preloads the existing map before location selection", () => {
-  assert.match(html, /function preloadStartMap\(\)/);
-  assert.match(html, /newGameBtn"\)\.onclick[\s\S]*?preloadStartMap\(\)/);
-  assert.match(html, /if\(!map\)[\s\S]*?L\.map\("map"/);
+check("new game preloads the existing map before opening the service window", () => {
+  assert.match(html, /function preloadStartMap\\(\\)/);
+  assert.match(html, /function openNewGameSetup\\(\\)\\{preloadStartMap\\(\\)/);
+  assert.match(html, /id="startSetup" hidden/);
+  assert.match(html, /id="starterChoiceGrid"/);
+  assert.match(html, /if\\(!map\\)[\\s\\S]*?L\\.map\\("map"/);
 });
 
-check("starter flow has service, location and station steps with back navigation", () => {
-  for (const id of ["startStepService","startStepLocation","startStepStation","startServiceNext","startLocationBack","startStationBack","confirmStart"]) assert.match(html, new RegExp(id));
-  assert.match(html, /function previewStartingSite\(/);
-  assert.match(html, /L\.circleMarker\(\[site\.lat,site\.lng\]/);
+check("starter flow uses separate service and location windows", () => {
+  for (const id of ["startStepService","startStepLocation","startService","startTown","sf","confirmStart","startLocationBack"]) assert.match(html, new RegExp(id));
+  assert.match(html, /$("#startService")\\.addEventListener\\("change"/);
+  assert.match(html, /starterWindow\\("location"\\)/);
+  assert.match(html, /function buildStartPlaceList\\(/);
+  assert.match(html, /function chooseStartLocation\\(/);
+  assert.match(html, /function nearestStartingStation\\(/);
+  assert.match(html, /Confirm service and location/);
+  assert.match(html, /L\\.circleMarker\\(\\[place\\.lat,place\\.lng\\]/);
+  assert.doesNotMatch(html, /id="startLocationNext"/);
+});
+
+check("starter menu scrolling does not pan the map", () => {
+  assert.match(html, /document\\.addEventListener\\("wheel"[\\s\\S]*?e\\.stopPropagation\\(\\)/);
+  assert.match(html, /document\\.addEventListener\\("touchmove"[\\s\\S]*?e\\.stopPropagation\\(\\)/);
 });
 
 check("MapLibre/OpenFreeMap dependencies are absent", () => {
