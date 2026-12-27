@@ -31,6 +31,11 @@ check("original CARTO basemap is configured", () => {
   assert.match(html, /tileerror/);
 });
 
+check("map startup does not wait for a remote tile probe", () => {
+  assert.doesNotMatch(html, /OFF\s*=\s*!\s*\(\s*await\s+probe\s*\(\s*\)\s*\)/);
+  assert.match(html, /baseLayer=createCartoLayer\(themeMode\)\.addTo\(map\)/);
+});
+
 check("MapLibre/OpenFreeMap dependencies are absent", () => {
   assert.doesNotMatch(html, /maplibre|openfreemap/i);
 });
