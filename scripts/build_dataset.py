@@ -23,7 +23,7 @@ area["ISO3166-1"~"^(GB|IE)$"]["admin_level"="2"]->.countries;
  node["healthcare"="hospital"](area.countries); way["healthcare"="hospital"](area.countries); relation["healthcare"="hospital"](area.countries);
  node["building"="hospital"](area.countries); way["building"="hospital"](area.countries); relation["building"="hospital"](area.countries);
 )->.stations;
-way(around.stations:100)["highway"]["name"]->.nearby_roads;
+way(around.stations:250)["highway"]["name"]->.nearby_roads;
 (.stations; .nearby_roads;);
 out geom;'''
 ENDPOINTS=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass.private.coffee/api/interpreter']
@@ -105,7 +105,7 @@ for el in data.get('elements',[]):
     geom=el.get('geometry') or []
     if tags.get('highway') and tags.get('name') and len(geom)>=2:
         roads.append((tags['name'],[(p['lat'],p['lon']) for p in geom if 'lat' in p and 'lon' in p]))
-def nearest_road_name(lat,lon,max_distance=80):
+def nearest_road_name(lat,lon,max_distance=200):
     import math
     best_name=None; best_distance=max_distance+1
     scale=max(0.01,math.cos(math.radians(lat)))
