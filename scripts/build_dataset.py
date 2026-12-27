@@ -131,13 +131,13 @@ for el in data.get('elements',[]):
             lat=sum(p['lat'] for p in geom)/len(geom);lon=sum(p['lon'] for p in geom)/len(geom)
         else: lat=lon=None
     if lat is None or lon is None: continue
-    if service=='ambulance' and re.search(r'\bst\.?\s*john\b', (tags.get('name','')+' '+tags.get('operator','')), re.I):
+    if service=='ambulance' and re.search(r'\bst\.?\s*johns?\b', (tags.get('name','')+' '+tags.get('operator','')), re.I):
         continue
     key=(service,el['type'],el['id'])
     if key in seen: continue
     seen.add(key)
     city=tags.get('addr:city') or tags.get('addr:town') or tags.get('addr:village') or tags.get('addr:hamlet') or tags.get('addr:suburb') or ''
-    street=tags.get('addr:street') or tags.get('street') or tags.get('addr:place') or ''
+    street=tags.get('addr:street') or tags.get('street') or ''
     original_name=(tags.get('name') or '').strip()
     service_label={'ambulance':'Ambulance','fire':'Fire','police':'Police'}.get(service)
     name_source='OpenStreetMap name'
@@ -148,7 +148,7 @@ for el in data.get('elements',[]):
         location_name=street or nearest_road or city
         if not street and nearest_road: street=nearest_road
         display_name=f"{location_name} {service_label} Station" if location_name else f"Unnamed {service_label} Station"
-        name_source=('Generated from OSM street/address' if tags.get('addr:street') or tags.get('street') or tags.get('addr:place') else
+        name_source=('Generated from OSM street/address' if tags.get('addr:street') or tags.get('street') else
                      'Generated from nearest mapped road' if nearest_road else
                      'Generated from OSM locality' if city else 'Generic fallback; no road/locality mapped')
     elif not display_name:
