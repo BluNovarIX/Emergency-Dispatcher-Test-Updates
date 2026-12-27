@@ -46,7 +46,7 @@ check("new game preloads the existing map before opening the service window", ()
 
 check("starter flow uses separate service and location windows", () => {
   for (const id of ["startStepService","startStepLocation","startService","startTown","sf","confirmStart","startLocationBack"]) assert.match(html, new RegExp(id));
-  assert.match(html, /$("#startService")\\.addEventListener\\("change"/);
+  assert.match(html, /\\$\\("#startService"\\)\\.addEventListener\\("change"/);
   assert.match(html, /starterWindow\\("location"\\)/);
   assert.match(html, /function buildStartPlaceList\\(/);
   assert.match(html, /function chooseStartLocation\\(/);
