@@ -150,7 +150,7 @@ for el in data.get('elements',[]):
         'fire': {'fire station','fire station (uk)','fire station (ireland)','station'},
         'police': {'police station','garda station','police station (uk)','station'},
     }
-    normalized_name=re.sub(r'\\s+',' ',original_name.casefold()).strip(' .,-')
+    normalized_name=re.sub(r'\s+',' ',original_name.casefold()).strip(' .,-')
     is_generic_name=normalized_name in generic_names.get(service,set())
     name_source='OpenStreetMap name'
     display_name='' if is_generic_name else original_name
