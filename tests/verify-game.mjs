@@ -37,7 +37,7 @@ check("map startup does not wait for a remote tile probe", () => {
 });
 
 check("new game preloads the existing map before opening the service window", () => {
-  assert.ok(html.includes("function preloadStartMap()"));
+  assert.ok(html.includes("function preloadStartMap(){"));
   assert.ok(html.includes("function openNewGameSetup(){preloadStartMap();"));
   assert.ok(html.includes('id="startSetup" hidden'));
   assert.ok(html.includes('id="starterChoiceGrid"'));
