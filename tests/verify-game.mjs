@@ -38,22 +38,25 @@ check("map startup does not wait for a remote tile probe", () => {
 
 check("new game preloads the existing map before opening the service window", () => {
   assert.ok(html.includes("function preloadStartMap(){"));
-  assert.ok(html.includes("function openNewGameSetup(){preloadStartMap();"));
+  assert.match(html, /function openNewGameSetup\(\)\s*\{[\s\S]{0,400}?preloadStartMap\(\)/);
   assert.ok(html.includes('id="startSetup" hidden'));
   assert.ok(html.includes('id="starterChoiceGrid"'));
   assert.ok(html.includes('if(!map){map=L.map("map"'));
 });
 
-check("starter flow uses separate service and location windows", () => {
-  for (const id of ["startStepService","startStepLocation","startService","startTown","sf","confirmStart","startLocationBack"]) assert.ok(html.includes(id), "Missing " + id);
+check("starter flow uses service, searchable location, and station selection windows", () => {
+  for (const id of ["startStepService","startStepLocation","startStepStation","startService","sf","q","pre","startLocationBack","stationChoices","startStationBack","startStationConfirm"]) assert.ok(html.includes(id), "Missing " + id);
+  assert.ok(!html.includes('id="startTown"'), "The old town dropdown must stay removed");
+  assert.ok(!html.includes('id="confirmStart"'), "Location selection should advance to station selection");
   assert.ok(html.includes('$("#startService").addEventListener("change"'));
   assert.ok(html.includes('starterWindow("location")'));
-  assert.ok(html.includes("function buildStartPlaceList()"));
+  assert.ok(html.includes('starterWindow("station")'));
   assert.ok(html.includes("function chooseStartLocation("));
-  assert.ok(html.includes("function nearestStartingStation("));
-  assert.ok(html.includes("Confirm service and location"));
+  assert.ok(html.includes("function stationOptionsFor("));
+  assert.ok(html.includes("function chooseStartingStation("));
+  assert.ok(html.includes('$("#startStationConfirm").onclick'));
   assert.ok(html.includes("L.circleMarker([place.lat,place.lng]"));
-  assert.ok(!html.includes('id="startLocationNext"'));
+  assert.ok(html.includes("50 km"));
 });
 
 check("starter menu scrolling does not pan the map", () => {
