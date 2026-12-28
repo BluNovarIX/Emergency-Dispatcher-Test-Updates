@@ -1043,10 +1043,13 @@ body.settings-open #map{pointer-events:none}
 #st .starter-setup{padding:9px;margin:0}#st .starter-section-heading>b{font-size:13px}
 #st .starter-settings-grid{grid-template-columns:1fr}
 #st .starter-town-label{font-size:11px;font-weight:700;margin-bottom:-6px}
-#st #startTown{width:100%;min-height:40px;background:var(--bg);border:1px solid var(--line);padding:7px 9px;font-size:14px;color:var(--ink)}
-#st #sf{display:flex;gap:5px}#st #sf input{min-width:0;flex:1;font-size:14px}
-#st #startStepLocation #pre{max-height:28dvh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
-#st .starter-footer{gap:6px}#st .starter-footer button{min-height:38px}
+#st #sf{display:flex;flex-direction:column;gap:6px}#st .starter-search-row{display:flex;gap:6px;min-width:0}#st .starter-search-row input{min-width:0;flex:1;font-size:14px}#st .starter-search-row button{flex:0 0 auto}
+#st #startStepLocation #pre,#st #startStepStation #stationChoices{max-height:30dvh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
+#st .location-result{display:block;width:100%;min-height:42px;margin:0 0 5px;padding:8px 10px;text-align:left;line-height:1.3;white-space:normal}
+#st .location-result.selected{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--panel))}
+#st .starter-footer{gap:6px;flex-wrap:wrap}#st .starter-footer button{min-height:38px}
+#st .starter-auto-next{font-size:10px;color:var(--mute);text-align:center;flex:1;align-self:center}
+@media(max-width:700px){#st #startStepLocation #pre,#st #startStepStation #stationChoices{max-height:27dvh}#st .starter-search-row input{font-size:16px}}
 #st .starter-save-info,#st .legal-notice{font-size:9px}
 #st[hidden],#st [hidden]{display:none!important}
 @media(max-width:700px){#st{padding:calc(48px + env(safe-area-inset-top,0px)) 7px 8px}#st>.starter-shell{width:min(290px,calc(100vw - 14px));max-height:calc(100dvh - 56px);padding:8px;gap:7px}#st .starter-brand img{width:72px;max-height:42px}#st .starter-choice{min-height:44px!important}#st #startStepLocation #pre{max-height:25dvh}}
@@ -1099,8 +1102,8 @@ body.settings-open #map{pointer-events:none}
 <div class="starter-settings-grid"><div class="starter-field"><label for="startService">Starting service</label><select id="startService"><option value="" selected disabled>Choose a service…</option><option value="police">Police service</option><option value="fire">Fire and rescue service</option><option value="ems">Ambulance service</option></select></div><div class="starter-field"><label for="callFrequency">Call frequency</label><select id="callFrequency"><option value="veryquiet">Very Quiet · 4 min</option><option value="quiet">Quiet · 2.5 min</option><option value="normal" selected>Normal · 1.5 min</option><option value="busy">Busy · 55 sec</option><option value="verybusy">Very Busy · 30 sec</option></select></div></div>
 <div class="starter-footer"><span></span><span class="starter-auto-next">Choose a service to continue</span></div></div>
 <div id="startStepLocation" hidden><div class="starter-section-heading location-heading"><span>STEP 2 · LOCATION</span><b>Choose your operating area</b><small>Search for a UK or Irish town, village or city. The map loads behind this menu.</small></div>
-<label class="starter-town-label" for="startTown">Mapped towns and cities</label><select id="startTown" aria-label="Choose a mapped town or city"><option value="">Choose a mapped town or city…</option></select><form id="sf"><input id="q" placeholder="Search town, village or city" aria-label="Search any UK town, village or city"><button class="pri">Search</button></form><div class="pre" id="pre"></div><div class="starter-footer"><button type="button" id="startLocationBack">← Back</button><button type="button" class="pri" id="confirmStart" disabled>Confirm service and location</button></div></div>
-<div id="startStepStation" hidden><div class="starter-section-heading"><span>STEP 3 · STATION</span><b>Choose your starting station</b><small id="startStationHint">Select a station to preview its position on the map before confirming.</small></div><div class="pre" id="stationChoices"></div><div class="starter-footer"><button type="button" id="startStationBack">← Back to location</button></div></div>
+<form id="sf"><label class="starter-town-label" for="q">Search for a town, village or city</label><div class="starter-search-row"><input id="q" placeholder="e.g. Warminster, Wiltshire" aria-label="Search any UK town, village or city" required><button class="pri">Search</button></div></form><div class="pre" id="pre" aria-live="polite"></div><div class="starter-footer"><button type="button" id="startLocationBack">← Back</button><span class="starter-auto-next">Select a search result to continue</span></div></div>
+<div id="startStepStation" hidden><div class="starter-section-heading"><span>STEP 3 · STARTING STATION</span><b>Choose your starting station</b><small id="startStationHint">Nearby mapped stations for your chosen service. Select one to preview it on the map.</small></div><div class="pre" id="stationChoices" aria-live="polite"></div><div class="starter-footer"><button type="button" id="startStationBack">← Back to location</button><button type="button" class="pri" id="startStationConfirm" disabled>Start game</button></div></div>
 <p class="warn" id="stm"></p></section>
 <footer class="starter-footer">
 <button type="button" id="helpStartBtn">📖 How to play & install</button>
@@ -1938,49 +1941,36 @@ $("#pz").onclick=()=>{S.pz=!S.pz;$("#pz").textContent=S.pz?"▶":"⏸"};
 $("#sp").onclick=()=>{S.sp=S.sp===1?2:S.sp===2?4:1;$("#sp").textContent=S.sp+"×";toast("Display speed: "+S.sp+"× · mission and construction timers remain real-time")};
 $("#ph").onclick=()=>{const m=$("#dock").classList.toggle("min");$("#ph").setAttribute("aria-expanded",String(!m));$("#ph").setAttribute("aria-label",m?"Open panel":"Minimise panel");setTimeout(()=>map&&map.invalidateSize(),180)};
 const pre=$("#pre");
-let selectedStartLocation=null,selectedStartService=null,startPreviewMarker=null,startPlaces=[],startFacilityPromise=null;
+let selectedStartLocation=null,selectedStartService=null,selectedStartStation=null,startPreviewMarker=null,startFacilityPromise=null;
 function starterWindow(step){
- $("#startStepService").hidden=step!=="service";
- $("#startStepLocation").hidden=step!=="location";
- $("#startStepStation").hidden=true;
- $("#startStepIndicator").textContent=step==="service"?"NEW GAME · SERVICE":"NEW GAME · LOCATION";
- $("#stm").textContent="";
- $("#startSetup").hidden=false;
- $("#startSetup").classList.add("starter-window","starter-setup-active");
- $("#newGameBtn").hidden=true;$("#loadGameBtn").hidden=true;
+ $("#startStepService").hidden=step!=="service";$("#startStepLocation").hidden=step!=="location";$("#startStepStation").hidden=step!=="station";
+ $("#startStepIndicator").textContent=step==="service"?"NEW GAME · SERVICE":step==="location"?"NEW GAME · LOCATION":"NEW GAME · STARTING STATION";
+ $("#stm").textContent="";$("#startSetup").hidden=false;$("#startSetup").classList.add("starter-window","starter-setup-active");$("#newGameBtn").hidden=true;$("#loadGameBtn").hidden=true;
 }
 function starterBackToOpening(){
- $("#startSetup").hidden=true;$("#startSetup").classList.remove("starter-window","starter-setup-active");$("#newGameBtn").hidden=false;$("#loadGameBtn").hidden=false;
- $("#starterChoiceGrid").hidden=false;
- if(startPreviewMarker&&map){map.removeLayer(startPreviewMarker);startPreviewMarker=null;}
- selectedStartLocation=null;selectedStartService=null;
+ $("#startSetup").hidden=true;$("#startSetup").classList.remove("starter-window","starter-setup-active");$("#newGameBtn").hidden=false;$("#loadGameBtn").hidden=false;$("#starterChoiceGrid").hidden=false;
+ if(startPreviewMarker&&map){map.removeLayer(startPreviewMarker);startPreviewMarker=null;}selectedStartLocation=null;selectedStartService=null;selectedStartStation=null;
 }
-function buildStartPlaceList(){
- const byName=new Map();
- for(const type of ["fire","police","ems"])for(const site of (FAC[type]||[])){
-  const name=String(site.city||"").trim();if(!name||!Number.isFinite(site.lat)||!Number.isFinite(site.lng))continue;
-  const key=name.toLocaleLowerCase();const entry=byName.get(key)||{name,lat:0,lng:0,count:0};
-  entry.lat+=site.lat;entry.lng+=site.lng;entry.count++;byName.set(key,entry);
- }
- const fallback=CITIES.map(c=>({name:c[0],lat:c[1],lng:c[2]}));
- const values=[...byName.values()].map(x=>({name:x.name,lat:x.lat/x.count,lng:x.lng/x.count}));
- for(const c of fallback)if(!values.some(x=>x.name.toLowerCase()===c.name.toLowerCase()))values.push(c);
- startPlaces=values.sort((x,y)=>x.name.localeCompare(y.name));
- const select=$("#startTown");select.replaceChildren();
- const first=document.createElement("option");first.value="";first.textContent="Choose a mapped town or city…";select.appendChild(first);
- startPlaces.forEach((place,i)=>{const o=document.createElement("option");o.value=String(i);o.textContent=place.name;select.appendChild(o)});
+function stationOptionsFor(place,type){
+ return (FAC[type]||[]).map(site=>({...site,distance:kmBetween(place,site)})).filter(site=>site.distance<=50&&!/\b(former|closed|old|historic|heritage|museum|visitor centre|tourist attraction|disused|abandoned|proposed|construction)\b|smallest police station/i.test(site.name+" "+site.operator)).sort((a,b)=>a.distance-b.distance).slice(0,25);
 }
-function chooseStartLocation(place){
+async function chooseStartLocation(place){
  if(!place||!Number.isFinite(place.lat)||!Number.isFinite(place.lng))return;
- selectedStartLocation=place;const placeIndex=startPlaces.findIndex(x=>x.name.toLowerCase()===place.name.toLowerCase());$("#startTown").value=placeIndex>=0?String(placeIndex):"";
- $("#q").value=place.name;$("#confirmStart").disabled=false;
- $("#stm").textContent=place.name+" selected. Check the map, then confirm your service and starting location.";
+ selectedStartLocation=place;selectedStartStation=null;$("#startStationConfirm").disabled=true;$("#q").value=place.name;
  if(map){map.setView([place.lat,place.lng],11);if(startPreviewMarker)map.removeLayer(startPreviewMarker);startPreviewMarker=L.circleMarker([place.lat,place.lng],{radius:10,color:"#fff",weight:3,fillColor:"#1687d9",fillOpacity:1,interactive:false}).addTo(map);setTimeout(()=>map&&map.invalidateSize({pan:false}),80);}
+ starterWindow("station");$("#stationChoices").textContent="Loading nearby mapped stations…";$("#startStationHint").textContent="Finding "+({police:"police",fire:"fire and rescue",ems:"ambulance"}[selectedStartService])+" stations near "+place.name+".";
+ try{
+  if(startFacilityPromise)await startFacilityPromise;else await loadFacilityData();
+  const options=stationOptionsFor(place,selectedStartService),list=$("#stationChoices");list.replaceChildren();
+  if(!options.length){list.textContent="No mapped "+({police:"police",fire:"fire and rescue",ems:"ambulance"}[selectedStartService])+" stations were found within 50 km. Go back and search for a nearby town." ;$("#stm").textContent="Choose another nearby town to find a starting station.";return;}
+  options.forEach(site=>{const btn=document.createElement("button");btn.type="button";btn.className="location-result";btn.dataset.stationId=site.id;btn.textContent=site.name+" · "+(site.city||site.postcode||"Mapped station")+" · "+site.distance.toFixed(1)+" km";btn.addEventListener("click",()=>chooseStartingStation(site));list.appendChild(btn)});
+  $("#stm").textContent=options.length+" nearby mapped station"+(options.length===1?"":"s")+" found. Select one to preview it, then start your game.";
+ }catch(err){$("#stationChoices").textContent="Station data could not be loaded. Check your connection and go back to try again." ;$("#stm").textContent="Could not load mapped station data.";}
 }
-function nearestStartingStation(place,type){
- return (FAC[type]||[]).map(site=>({...site,distance:kmBetween(place,site)}))
-  .filter(site=>site.distance<=25&&!/\b(former|closed|old|historic|heritage|museum|visitor centre|tourist attraction)\b|smallest police station/i.test(site.name+" "+site.operator))
-  .sort((x,y)=>x.distance-y.distance)[0]||null;
+function chooseStartingStation(site){
+ selectedStartStation=site;$("#startStationConfirm").disabled=false;document.querySelectorAll("#stationChoices [data-station-id]").forEach(btn=>btn.classList.toggle("selected",btn.dataset.stationId===site.id));
+ if(map){if(startPreviewMarker)map.removeLayer(startPreviewMarker);startPreviewMarker=L.circleMarker([site.lat,site.lng],{radius:11,color:"#fff",weight:3,fillColor:"#159b68",fillOpacity:1,interactive:false}).addTo(map);map.setView([site.lat,site.lng],14);setTimeout(()=>map&&map.invalidateSize({pan:false}),80);}
+ $("#stm").textContent=site.name+" selected. The map is showing your starting station.";
 }
 function showLocationResults(items){
  pre.replaceChildren();
@@ -2019,18 +2009,17 @@ function openNewGameSetup(){
  preloadStartMap();
  $("#starterChoiceGrid").hidden=true;
  starterWindow("service");
- $("#startService").value="";
+ $("#startService").value="";selectedStartLocation=null;selectedStartStation=null;$("#pre").replaceChildren();$("#q").value="";
  $("#startService").focus();
 }
 $("#newGameBtn").onclick=openNewGameSetup;
 $("#loadGameBtn").onclick=()=>{const data=readSave();if(data){$("#callFrequency").value=SPAWN_RULES[data.state.frequency]?data.state.frequency:"normal";begin(data.state.c[0],data.state.c[1],data)}else refreshResume()};
 $("#startService").addEventListener("change",()=>{
  const service=$("#startService").value;if(!["police","fire","ems"].includes(service))return;
- selectedStartService=service;starterWindow("location");buildStartPlaceList();
- $("#stm").textContent="Choose a town or city from the list, or search for another location.";
- startFacilityPromise=loadFacilityData().then(()=>{if($("#startStepLocation")&&!$("#startStepLocation").hidden)buildStartPlaceList()}).catch(err=>console.warn("Using built-in town list until station data is available:",err));
+ selectedStartService=service;selectedStartLocation=null;selectedStartStation=null;starterWindow("location");$("#pre").replaceChildren();$("#q").value="";
+ $("#stm").textContent="Search for a UK or Irish town, village or city. Select a result to see nearby stations.";
+ startFacilityPromise=loadFacilityData().catch(err=>{console.warn("Station data could not be loaded:",err);throw err});
 });
-$("#startTown").addEventListener("change",()=>{if($("#startTown").value==="")return;const place=startPlaces[Number($("#startTown").value)];if(place)chooseStartLocation(place)});
 $("#sf").onsubmit=async e=>{
  e.preventDefault();const q=$("#q").value.trim();if(!q)return;
  $("#stm").textContent="Searching towns, villages and cities…";pre.textContent="Searching…";
@@ -2042,18 +2031,14 @@ $("#sf").onsubmit=async e=>{
   showLocationResults(places.length?places:results);$("#stm").textContent=(places.length||results.length)+" matching locations found. Select one to preview it on the map.";
  }catch(err){pre.replaceChildren();$("#stm").textContent="Location search could not connect. Check your connection and try again."}
 };
-$("#confirmStart").onclick=async()=>{
- if(!selectedStartLocation||!selectedStartService||begin.b)return;
- $("#confirmStart").disabled=true;$("#stm").textContent="Preparing mapped stations…";
- try{if(startFacilityPromise)await startFacilityPromise;else await loadFacilityData()}catch(err){$("#stm").textContent="Station data could not be loaded. Please check your connection and try again.";$("#confirmStart").disabled=false;return}
- const site=nearestStartingStation(selectedStartLocation,selectedStartService);
- if(!site){$("#stm").textContent="No mapped "+({police:"police",fire:"fire and rescue",ems:"ambulance"}[selectedStartService])+" station was found within 25 km. Please choose another location.";$("#confirmStart").disabled=false;return}
+$("#startStationConfirm").onclick=()=>{
+ if(!selectedStartLocation||!selectedStartService||!selectedStartStation||begin.b)return;
+ $("#startStationConfirm").disabled=true;$("#stm").textContent="Preparing your new operation…";
  if(startPreviewMarker&&map){map.removeLayer(startPreviewMarker);startPreviewMarker=null;}
- $("#stm").textContent="Preparing your new operation…";
- begin(selectedStartLocation.lat,selectedStartLocation.lng,null,site);
+ begin(selectedStartLocation.lat,selectedStartLocation.lng,null,selectedStartStation);
 };
-$("#startLocationBack").onclick=()=>starterWindow("service");
-$("#startStationBack").onclick=()=>starterWindow("location");
+$("#startLocationBack").onclick=()=>{selectedStartLocation=null;selectedStartStation=null;starterWindow("service")};
+$("#startStationBack").onclick=()=>{selectedStartStation=null;$("#startStationConfirm").disabled=true;starterWindow("location")};
 $("#helpStartBtn").onclick=openHelpScreen;
 document.addEventListener("wheel",e=>{if(e.target.closest&&e.target.closest("#st .starter-window,#st .pre"))e.stopPropagation()},{passive:true,capture:true});
 document.addEventListener("touchmove",e=>{if(e.target.closest&&e.target.closest("#st .starter-window,#st .pre"))e.stopPropagation()},{passive:true,capture:true});
