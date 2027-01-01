@@ -123,7 +123,6 @@ Estate Management Dept,57.47412104545455,-4.190506445454545,NHS Highland,,,way,2
 Estuary View Medical Centre,51.341688393333335,1.01322302,NHS,Whitstable,CT5 3SE,way,167355183,OpenStreetMap,OpenStreetMap name,Boorman Way
 Evelina London Children's Hospital,51.4984401125,-0.1186119375,Guy's & St Thomas' NHS Foundation Trust,London,SE1 7EH,way,116629214,OpenStreetMap,OpenStreetMap name,Westminster Bridge Road
 Eyemouth Day Hospital,55.8711584,-2.0909572142857145,NHS Borders,Eyemouth,,way,1505414825,OpenStreetMap,OpenStreetMap name,Houndlaw Park
-Fairview Road NHS Hospital,51.41193986153846,-0.12502136153846155,NHS,London,SW16 5PX,way,1458084061,OpenStreetMap,Generated from OSM street/address,Fairview Road
 Falkirk Community Hospital,55.99736142459017,-3.7956669311475406,NHS Forth Valley,Falkirk,FK1 5QE,way,134787817,OpenStreetMap,OpenStreetMap name,Westburn Avenue
 Felix Post Unit,51.4694727375,-0.08923868125000001,South London and Maudsley NHS Foundation Trust,,,way,67012944,OpenStreetMap,OpenStreetMap name,
 Ferndene - Children and Young Peoples Inpatient Service,54.94981987380953,-1.8406791476190474,NHS,Prudhoe,NE42 5PB,way,350980969,OpenStreetMap,OpenStreetMap name,Moor Road
@@ -223,7 +222,7 @@ Lister Hospital,51.92464974285714,-0.21385967714285714,NHS,Stevenage,SG1 4AB,way
 Little Brook Hospital,51.446276615,0.24210859166666668,Kent and Medway NHS and Social Care Partnership Trust,Dartford,DA2 6PB,way,498304824,OpenStreetMap,OpenStreetMap name,Bow Arrow Lane
 Lochmaben Hospital,55.12798035853658,-3.4537663170731707,NHS Dumfries and Galloway,,,way,118591368,OpenStreetMap,OpenStreetMap name,
 Ludlow Hospital,52.373634017647056,-2.7142805705882354,NHS,Ludlow,,way,270068099,OpenStreetMap,OpenStreetMap name,Gravel Hill
-Lynebank Hospital,56.077426784375,-3.414476871875,NHS Fife,Dunfermline,,way,205170200,OpenStreetMap,OpenStreetMap name,
+Lynebank Hospital,56.077426784375,-3.414476871875,NHS Fife,Dunfermline,KY11 8JH,way,205170200,OpenStreetMap,OpenStreetMap name,Halbeath Road
 MacKinnon House,55.89291042307692,-4.223833269230769,NHS Greater Glasgow and Clyde,,,way,82260005,OpenStreetMap,OpenStreetMap name,
 Maghull Health Park,53.52025028360656,-2.912239026229508,Mersey Care NHS Foundation Trust,Maghull,,way,1268781050,OpenStreetMap,OpenStreetMap name,Villas Road
 Main Entrance Building,51.468838463888886,-0.09141478333333333,South London and Maudsley NHS Foundation Trust,,,way,67012932,OpenStreetMap,OpenStreetMap name,
@@ -386,12 +385,12 @@ South Molton Hospital,51.01683695714286,-3.838238514285714,NHS,South Molton,EX36
 South Tyrone Hospital,54.509730767647056,-6.769145052941177,Southern Health and Social Care Trust,Dungannon,BT71 4AU,way,549237263,OpenStreetMap,OpenStreetMap name,Carland Road
 South West Acute Hospital,54.36675831363636,-7.637619713636363,Western Health and Social Care Trust,Enniskillen,BT74 6DN,way,180749233,OpenStreetMap,OpenStreetMap name,Irvinestown Road
 South Wing,51.49843158214286,-0.11977083928571429,Guy's & St Thomas' NHS Foundation Trust,,,way,822377413,OpenStreetMap,OpenStreetMap name,
-Southend University Hospital,51.55396911333333,0.6871769433333333,NHS;Mid and South Essex NHS Foundation Trust,Southend-on-Sea,SS0 0RY,way,49654985,OpenStreetMap,OpenStreetMap name,Prittlewell Chase
+Southend University Hospital,51.55396911333333,0.6871769433333333,NHS;Mid and South Essex NHS Foundation Trust,Westcliff-on-Sea,SS0 0RY,way,49654985,OpenStreetMap,OpenStreetMap name,Prittlewell Chase
 Southlands Hospital,50.84117875454546,-0.2567781318181818,Western Sussex Hospitals NHS Foundation Trust,Shoreham-by-Sea,BN43 6TQ,way,122132368,OpenStreetMap,OpenStreetMap name,Upper Shoreham Road
 Southmead Hospital,51.49706155443038,-2.5915629379746834,North Bristol NHS Trust,Bristol,BS10 5NB,way,25870023,OpenStreetMap,OpenStreetMap name,Southmead Road
 Springfield University Hospital,51.43742899210526,-0.17152392368421052,NHS,London,SW17 0YF,way,1164672572,OpenStreetMap,OpenStreetMap name,Springfield Drive
 St Albans City Hospital,51.76051234807692,-0.3441556269230769,NHS,St Albans,AL3 5PN,way,34375218,OpenStreetMap,OpenStreetMap name,Waverley Road
-St Andrews Community Hospital,56.32763312,-2.8056457666666668,NHS Fife,,,way,399666745,OpenStreetMap,OpenStreetMap name,
+St Andrews Community Hospital,56.32763312,-2.8056457666666668,NHS Fife,St Andrews,KY16 8AR,way,399666745,OpenStreetMap,OpenStreetMap name,Largo Road
 St Austell Community Hospital,50.32740363,-4.77342518,Cornwall Partnership NHS Foundation Trust,,PL26 6AD,way,970367232,OpenStreetMap,OpenStreetMap name,Porthpean Road
 St George's Hospital,51.42687437160493,-0.17494143086419753,St George's University Hospitals NHS Foundation Trust,London,SW17 0QT,way,4536914,OpenStreetMap,OpenStreetMap name,Blackshaw Road
 St George's Hospital,55.177783078431375,-1.6826690568627451,"Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust",Morpeth,NE61 2NU,way,126813538,OpenStreetMap,OpenStreetMap name,
@@ -470,6 +469,7 @@ Watford General Hospital,51.6481844265625,-0.402347071875,NHS,Watford,,way,79894
 West Cornwall Hospital,50.12171254166666,-5.5429082916666665,Royal Cornwall Hospitals NHS Trust,Penzance,TR18 2PF,way,308327216,OpenStreetMap,OpenStreetMap name,St Clare Street
 West Park Hospital,51.34049210355029,-0.30034533964497045,NHS,,,way,1322377021,OpenStreetMap,OpenStreetMap name,
 Western General Hospital (Edinburgh),55.962018251879705,-3.235255642105263,NHS Lothian,Edinburgh,EH4 2XU,way,41676121,OpenStreetMap,OpenStreetMap name,Crewe Road South
+Westmorland General Hospital,54.30648925151515,-2.731609609090909,University Hospitals of Morecambe Bay NHS Foundation Trust,Kendal,LA9 7RG,way,277923582,OpenStreetMap,OpenStreetMap name,Burton Road
 Weston Park Hospital,53.38029444210526,-1.4941943842105263,Sheffield Teaching Hospitals NHS Foundation Trust,Sheffield,S10 2SJ,way,1076414211,OpenStreetMap,OpenStreetMap name,Whitham Road
 Wexham Park Hospital,51.531509725,-0.574386395,Frimley Health NHS Foundation Trust,Slough,SL2 4HL,way,26006210,OpenStreetMap,OpenStreetMap name,
 Whyteman's Brae Hospital,56.12774246428571,-3.1605668857142857,NHS Fife,,,way,661439833,OpenStreetMap,OpenStreetMap name,

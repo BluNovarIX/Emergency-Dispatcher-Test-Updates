@@ -212,7 +212,6 @@ Belfast Harbour Police,54.6129997,-5.9113977,,,,node,14473402521,OpenStreetMap,O
 Belfast Harbour Police,54.612996975,-5.9114102625000005,Belfast Harbour Police,Belfast,,way,436458728,OpenStreetMap,OpenStreetMap name,Milewater Basin
 Belfast Harbour Vessel Traffic Service,54.6129183,-5.9116569,,,,node,14455787042,OpenStreetMap,OpenStreetMap name,
 Belfast International Airport Constabulary,54.6616469,-6.2161746,Belfast International Airport Constabulary,Aldergrove,,node,4343725938,OpenStreetMap,OpenStreetMap name,
-Belfast Road Police Station,54.70247353809524,-5.848096128571429,Police Service of Northern Ireland,,,way,548770560,OpenStreetMap,Generated from nearest mapped road,Belfast Road
 Belleek Police Station,54.481297825,-8.0944154375,Police Service of Northern Ireland,,,way,614474169,OpenStreetMap,OpenStreetMap name,
 Belmullet Garda Station,54.2217574875,-9.985467675,Garda Síochána,Belmullet,,way,1378377198,OpenStreetMap,OpenStreetMap name,Father Mulhern Crescent
 Belturbet Garda Station,54.101161160000004,-7.442561019999999,Garda Síochána,Belturbet,,way,1271239465,OpenStreetMap,OpenStreetMap name,Holborn Hill
@@ -812,7 +811,6 @@ Ffordd Salesbury Police Station,53.258267512,-3.478806024,North Wales Police,,,w
 Ffordd Salesbury Police Station,53.258178466666664,-3.4777656333333336,North Wales Police,,,way,114541288,OpenStreetMap,Generated from nearest mapped road,Ffordd Salesbury
 Fieldfare Police Station,51.50587307692308,-2.486665307692308,Avon and Somerset Police,Bristol,BS16 7FN,way,300593574,OpenStreetMap,Generated from OSM street/address,Fieldfare
 Fife Divisional Police Headquarters / Glenrothes Police Station,56.18399966,-3.19425636,,Glenrothes,KY6 2RJ,way,69392644,OpenStreetMap,OpenStreetMap name,Detroit Road
-Filers Way Police Station,51.35782713,-2.90694548,Avon and Somerset Police,Weston-super-Mare,BS24 7JP,way,369545152,OpenStreetMap,Generated from OSM street/address,Filers Way
 Filey Police Office,54.2087129,-0.2867993,North Yorkshire Police,Filey,YO14 9DW,node,2452534997,OpenStreetMap,OpenStreetMap name,John Street
 Finglas Garda Station,53.3895497625,-6.30665653125,Garda Síochána,Dublin,,way,436335042,OpenStreetMap,OpenStreetMap name,Mellowes Road
 Fishponds Police Station,51.481921325,-2.5245654375,,Bristol,BS16 2LG,way,398970931,OpenStreetMap,OpenStreetMap name,Fishponds Road
@@ -882,7 +880,7 @@ Glossop Police Station,53.4446515,-1.9476378,,,,node,233211757,OpenStreetMap,Ope
 Gloucester Bearland Police Station,51.865694032,-2.250085964,,,,way,187201266,OpenStreetMap,OpenStreetMap name,Bearland
 Gloucester Constabulary,51.8989397,-2.0782482,,,,node,11897295102,OpenStreetMap,OpenStreetMap name,
 Gloucester Road Police Station,51.7938614,-2.6153976,,,,node,352925196,OpenStreetMap,Generated from nearest mapped road,Gloucester Road
-Gloucester South Police Station,51.82657335384616,-2.2814446538461537,Gloucestershire Constabulary,,GL2 4WD,way,1256920837,OpenStreetMap,OpenStreetMap name,
+Gloucester South Police Station,51.82657335384616,-2.2814446538461537,Gloucestershire Constabulary,Gloucester,GL2 4WD,way,1256920837,OpenStreetMap,OpenStreetMap name,
 Gloucestershire Constabulary,51.893833,-2.0976164,,,,node,20957701,OpenStreetMap,OpenStreetMap name,
 Gloucestershire Police,51.9024106,-2.1165819,,,,node,313049306,OpenStreetMap,OpenStreetMap name,
 Gloucestershire Police,51.89182158,-2.14914178,,,,way,106448412,OpenStreetMap,OpenStreetMap name,
@@ -1046,6 +1044,7 @@ Hucclecote Police Station,51.857006985714285,-2.1928055428571427,,,,way,10348929
 Hucknall Police Station,53.0357875,-1.2047877,Nottinghamshire Police,,,node,1480280468,OpenStreetMap,OpenStreetMap name,Watnall Road
 Huddersfield Police Station,53.6432638,-1.7853887,,Huddersfield,,node,314445893,OpenStreetMap,OpenStreetMap name,
 Humberside Police,53.7470015,-0.8575829,,,,node,411811866,OpenStreetMap,OpenStreetMap name,
+Humberside Police Brough,53.7295530625,-0.56175155,Humberside Police,Brough,HU15 1LZ,way,527771590,OpenStreetMap,OpenStreetMap name,Welton Road
 Hunstanton Police Station,52.93800386842105,0.49457984736842103,,Hunstanton,PE36 5HR,way,390386704,OpenStreetMap,OpenStreetMap name,King's Lynn Road
 Huntingdon Police Station,52.3324347,-0.18887698,Cambridgeshire Constabulary,Huntingdon,PE29 3DQ,way,551544721,OpenStreetMap,OpenStreetMap name,
 Hurkur Crescent Police Station,55.871002,-2.0963816,,,,node,2161829108,OpenStreetMap,Generated from nearest mapped road,Hurkur Crescent
@@ -1283,7 +1282,7 @@ Longtown Police Station,55.01028045384616,-2.970378838461538,Cumbria Constabular
 Longtown Road Police Station,54.941930920000004,-2.7393955500000002,,Brampton,CA8 1SJ,way,162602924,OpenStreetMap,Generated from OSM street/address,Longtown Road
 Longwick Road Police Station,51.7267293,-0.8326006,Thames Valley Police,,,node,506669513,OpenStreetMap,Generated from nearest mapped road,Longwick Road
 Longwood Garda Station,53.45458725384616,-6.926942184615385,Garda Síochána,Longwood,,way,330154358,OpenStreetMap,OpenStreetMap name,
-Looe Police Station,50.35925666666667,-4.456040366666667,,Looe,PL13 1HN,way,268260607,OpenStreetMap,OpenStreetMap name,Station Road
+Looe Police Station,50.3593177,-4.45608862,,Looe,PL13 1HN,way,268260607,OpenStreetMap,OpenStreetMap name,Station Road
 Lorrha Garda Station,53.093570275,-8.1220136625,Garda Síochána,,,way,835550935,OpenStreetMap,OpenStreetMap name,
 Lossiemouth Police Station,57.71816579285714,-3.2841150785714284,Police Scotland,Lossiemouth,IV31 6DJ,way,1272191983,OpenStreetMap,OpenStreetMap name,Clifton Road
 Loughborough Police Station,52.76790617333334,-1.2048886466666666,,,,way,1337812425,OpenStreetMap,OpenStreetMap name,
@@ -1347,6 +1346,7 @@ Mansfield Police Station,53.14173805217392,-1.1904575347826087,,,,way,544914306,
 March Police Station,52.54751005833333,0.086384175,Cambridgeshire Constabulary,March,PE15 9RB,way,232142354,OpenStreetMap,OpenStreetMap name,
 Marden Place Police Station,52.8543515,-2.7218333,West Mercia Police,,,node,14139752175,OpenStreetMap,Generated from nearest mapped road,Marden Place
 Marfleet & Southcoates Police,53.7586538,-0.286498525,Humberside Police,Hull,HU9 3RN,way,186892470,OpenStreetMap,OpenStreetMap name,
+Margate Police Station,51.39133184705882,1.384407405882353,,Margate,CT9 1HL,way,557409093,OpenStreetMap,OpenStreetMap name,Fort Hill
 Margate Police Station,51.39118082857143,1.3841919904761906,Kent Police,Margate,CT9 1HL,way,562714764,OpenStreetMap,OpenStreetMap name,Fort Hill
 Market Deeping Police Station,52.67425026666667,-0.31043516666666665,Lincolnshire Police,Peterborough,PE6 8PA,way,885491182,OpenStreetMap,OpenStreetMap name,High Street
 Market Street Police Station,60.1551652,-1.1471268,,,,node,846095300,OpenStreetMap,Generated from nearest mapped road,Market Street
@@ -1506,6 +1506,7 @@ North Hykeham Police Office,53.1904481,-0.5897753,,,,node,567502989,OpenStreetMa
 North Kent Police Station,51.435524290000004,0.33842413000000005,,Gravesend,DA11 8BD,way,123809922,OpenStreetMap,OpenStreetMap name,Thames Way
 North Lynn Police Station,52.76564604285714,0.41310434285714287,,,,way,1531013086,OpenStreetMap,OpenStreetMap name,
 North Norfolk Police Station,52.667879955555556,1.2890422222222222,,Norwich,NR6 6HL,way,147938074,OpenStreetMap,OpenStreetMap name,Hurricane Way
+North Somerset Police Statiom,51.35782713,-2.90694548,Avon and Somerset Police,Weston-super-Mare,BS24 7JP,way,369545152,OpenStreetMap,OpenStreetMap name,Filers Way
 North Street Police Station,52.6539696,-0.4806421,,,,node,1658088139,OpenStreetMap,Generated from nearest mapped road,North Street
 North Street Police Station,53.9576955,-1.0854114,North Yorkshire Police,York,YO1 6JD,node,3082420180,OpenStreetMap,OpenStreetMap name,North Street
 North Swindon Police Point,51.5965416,-1.8058032,,,,node,483797785,OpenStreetMap,OpenStreetMap name,
@@ -1960,7 +1961,7 @@ Street Police Station,51.123119880000004,-2.74786832,Avon and Somerset Police,St
 "Stretford, Greater Manchester Police",53.457731880000004,-2.28960678,,,,way,952761939,OpenStreetMap,OpenStreetMap name,
 Strokestown Garda Station,53.78087792,-8.10337884,Garda Síochána,Strokestown,,way,1194373863,OpenStreetMap,OpenStreetMap name,Elphin Street
 Strontian Police Station,56.6945792,-5.570405979999999,Police Scotland,Acharacle,PH36 4HZ,way,495706288,OpenStreetMap,OpenStreetMap name,
-Stroud Police Station,51.745508172,-2.214228484,,,GL5 1QQ,way,232800891,OpenStreetMap,OpenStreetMap name,
+Stroud Police Station,51.745508172,-2.214228484,,Stroud,GL5 1QQ,way,232800891,OpenStreetMap,OpenStreetMap name,
 Stryd y Bont Police Station,52.981079916666665,-3.3801946333333333,North Wales Police,,,way,1104476185,OpenStreetMap,Generated from nearest mapped road,Stryd y Bont
 Stáisiún Gardaí an Rinn,52.048365620000006,-7.593108259999999,Garda Síochána,An Rinn,,way,45859499,OpenStreetMap,OpenStreetMap name,
 Sudbury Police Station,52.04277517777778,0.7340597333333334,Suffolk Police,,CO10 1AJ,way,684514565,OpenStreetMap,OpenStreetMap name,
@@ -2154,7 +2155,6 @@ Wellington Police Station,52.697970365,-2.516696125,,,,way,1299292485,OpenStreet
 Wells-next-the-Sea Police Station,52.95409514666667,0.8551538333333333,,Wells-next-the-Sea,NR23 1ED,way,1384422243,OpenStreetMap,OpenStreetMap name,
 Welshpool Police Station,52.65753714,-3.1432119700000003,Dyfed–Powys Police,,SY21 7AR,way,303992654,OpenStreetMap,OpenStreetMap name,"Severn Rd, Welshpool SY21 7AR"
 Welton Police Station,53.307266000000006,-0.47890134,Lincolnshire Police,Lincoln,LN2 3LU,way,506182999,OpenStreetMap,OpenStreetMap name,Ryland Road
-Welton Road Police Station,53.7295530625,-0.56175155,Humberside Police,Brough,HU15 1LZ,way,527771590,OpenStreetMap,Generated from OSM street/address,Welton Road
 Wembley Police Station,51.551530010526314,-0.30574792631578945,Metropolitan Police,,,way,80186354,OpenStreetMap,OpenStreetMap name,
 Wepre Drive Police Station,53.213565753846154,-3.0481916846153845,North Wales Police,,,way,298862138,OpenStreetMap,Generated from nearest mapped road,Wepre Drive
 Wesleyan Road Police Station,54.6979586,-1.6003083,,,,node,823152580,OpenStreetMap,Generated from nearest mapped road,Wesleyan Road

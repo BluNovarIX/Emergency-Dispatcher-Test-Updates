@@ -18,7 +18,7 @@ An Bothar Buí Ambulance Station,53.2613862,-9.6060368,HSE National Ambulance Se
 Andover Ambulance Station,51.21675852,-1.49625298,,,,way,178556885,OpenStreetMap,OpenStreetMap name,
 Arden Vale Ambulance Station,53.28412388571429,-7.486803285714286,HSE National Ambulance Service,,,way,170962666,OpenStreetMap,Generated from nearest mapped road,Arden Vale
 Ardoyne Ambulance Station,54.61369646666666,-5.965494822222222,Northern Ireland Ambulance Service,,,way,1312447349,OpenStreetMap,OpenStreetMap name,
-Arthur Street Ambulance Station,53.733360072727265,0.027633263636363637,,,,way,1464929505,OpenStreetMap,Generated from nearest mapped road,Arthur Street
+Arthur Street Ambulance Station,53.733360072727265,0.027633263636363637,,Withernsea,HU19 2AU,way,1464929505,OpenStreetMap,Generated from OSM street/address,Arthur Street
 as,52.21442585999999,1.48336712,East of England Ambulance Service,,,way,307102791,OpenStreetMap,OpenStreetMap name,
 Ashbourne Ambulance Station,53.015587499999995,-1.7289853714285714,,Ashbourne,DE6 1GA,way,316037808,OpenStreetMap,OpenStreetMap name,Park Avenue
 Ashford Make Ready Centre & Regional Hazardous Area Response Team,51.1281712,0.9018464545454545,South East Coast Ambulance Service NHS Foundation Trust,Ashford,TN24 0AA,way,623542270,OpenStreetMap,OpenStreetMap name,Hall Avenue
@@ -236,7 +236,7 @@ Gloucester Road Ambulance Station,51.588601392307694,-2.100337969230769,,,,way,2
 Glynneath Ambulance Station,51.74450693333333,-3.6308792333333333,,Neath,SA11 5EW,way,664916520,OpenStreetMap,OpenStreetMap name,
 Godalming Ambulance Station.,51.18651342,-0.60014528,South East Coast Ambulance Service,,GU7 1LG,way,403949515,OpenStreetMap,OpenStreetMap name,
 Goodwood Ambulance Station,52.6326029,-1.0823717,,,,node,195530174,OpenStreetMap,OpenStreetMap name,
-Gorsaf Ambiwlans Caerdydd,51.531783024,-3.1385075039999997,,,,way,703314859,OpenStreetMap,OpenStreetMap name,
+Gorsaf Ambiwlans Caerdydd,51.53186299,-3.13851413,,,,way,1503367276,OpenStreetMap,OpenStreetMap name,
 Gorse Hill Ambulance Station,52.66204269166667,-1.1748903083333333,,Leicester,LE7 7GL,way,534159624,OpenStreetMap,OpenStreetMap name,Anstey Lane
 Gortan Vogie Road Ambulance Station,55.755901375,-6.278370225,,,,way,91015047,OpenStreetMap,Generated from nearest mapped road,Gortan Vogie Road
 Gosport Ambulance Station,50.792933733333335,-1.1515071666666665,,,,way,843562004,OpenStreetMap,OpenStreetMap name,
@@ -270,7 +270,7 @@ Heart Medical,53.66997194,-1.55361406,,Ossett,WF5 0HW,way,932313128,OpenStreetMa
 Heath Road Ambulance Station,53.1953722137931,-1.3258461068965517,,,,way,312857033,OpenStreetMap,Generated from nearest mapped road,Heath Road
 Heathrow Ambulance Station,51.48015652,-0.45822292000000003,London Ambulance Service,,TW6 2RR,way,975647619,OpenStreetMap,OpenStreetMap name,Northern Perimeter Road
 Heathrow Cycle Response Base,51.481705157142855,-0.4555083714285714,,West Drayton,UB7 0DP,way,1255365295,OpenStreetMap,OpenStreetMap name,
-Heswall Ambulance Station,53.32999651428572,-3.1018285857142858,,,CH60 7RN,way,324249190,OpenStreetMap,OpenStreetMap name,
+Heswall Ambulance Station,53.32999651428572,-3.1018285857142858,,Wirral,CH60 7RN,way,324249190,OpenStreetMap,OpenStreetMap name,
 High Street Ambulance Station,57.05147624,-2.50813402,Scottish Ambulance Service,,,way,1553972527,OpenStreetMap,Generated from nearest mapped road,High Street
 Hightown Ambulance Station,50.90034505,-1.3265701666666667,South Central Ambulance Service,Southampton,SO19 0SA,way,645614183,OpenStreetMap,OpenStreetMap name,
 Hills Road (cycleway) Ambulance Station,52.177317284615384,0.14187443846153847,East Of England Ambulance Service NHS Trust,Cambridge,CB2 0QP,way,151375415,OpenStreetMap,Generated from nearest mapped road,Hills Road (cycleway)
@@ -367,7 +367,6 @@ Macclesfield Ambulance Station,53.2590665,-2.140574,,,,node,11966409190,OpenStre
 Macclesfield Ambulance Station,53.2592236125,-2.14044096875,North West Ambulance Service,,,way,1289475113,OpenStreetMap,OpenStreetMap name,
 Maes Y Coed Avenue Ambulance Station,53.29076250000001,-3.706572557142857,,,,way,262210127,OpenStreetMap,Generated from nearest mapped road,Maes Y Coed Avenue
 Maidstone South ACRP,51.25322206,0.5279854,South East Coast Ambulance Service,,,way,695688130,OpenStreetMap,OpenStreetMap name,
-Main Road Ambulance Station,51.41423626666667,0.7559657833333334,,,,way,1240452465,OpenStreetMap,Generated from nearest mapped road,Main Road
 Maldon Ambulance Station,51.72801214444444,0.6688388111111111,East of England Ambulance Service,Maldon,,way,100478382,OpenStreetMap,OpenStreetMap name,Spital Road
 Malton Ambulance Station,54.140226059999996,-0.7881356,Yorkshire Ambulance Station,Malton,YO17 7EY,way,666790126,OpenStreetMap,OpenStreetMap name,Old Malton Road
 Malvern Road Ambulance Station,53.4589329,-2.9939926,,,,way,975690956,OpenStreetMap,Generated from nearest mapped road,Malvern Road
@@ -393,7 +392,7 @@ Middlewood Ambulance Station,53.419474900000004,-1.515921257142857,,Sheffield,S6
 Midlands Air Ambulance Airbase & Headquarters,52.647227854545456,-2.314788240909091,,Shifnal,TF11 8UR,way,1257995409,OpenStreetMap,OpenStreetMap name,
 Minehead Ambulance Station,51.199425684615385,-3.4714235538461535,South Western Ambulance Service,Minehead,TA24 5RJ,way,901861496,OpenStreetMap,OpenStreetMap name,Townsend Road
 Monread Road Ambulance Station,53.234688919999996,-6.642176019999999,HSE National Ambulance Service,,,way,87609153,OpenStreetMap,Generated from nearest mapped road,Monread Road
-Moreton Ambulance Station,53.40395071111111,-3.1122602777777777,,,CH46 8SA,way,242183984,OpenStreetMap,OpenStreetMap name,
+Moreton Ambulance Station,53.40395071111111,-3.1122602777777777,,Wirral,CH46 8SA,way,242183984,OpenStreetMap,OpenStreetMap name,
 Mottingham Ambulance Station,51.452693144444446,0.03413105555555555,London Ambulance Service NHS,London,SE9 5LN,way,539489219,OpenStreetMap,OpenStreetMap name,Eltham Road
 Mount Boone Ambulance Station,50.3535779,-3.5833863,,,,node,3380156821,OpenStreetMap,Generated from nearest mapped road,Mount Boone
 Mount Street Ambulance Station,57.44590554,-3.1230622400000003,,,,way,136409329,OpenStreetMap,Generated from nearest mapped road,Mount Street
@@ -519,12 +518,12 @@ Selby Ambulance Station,53.7774809,-1.0783126,Yorkshire Ambulance Service,Selby,
 Settle Ambulance Station,54.063719060000004,-2.28358814,Yorkshire Ambulance Service,,BD24 9BH,way,362727187,OpenStreetMap,OpenStreetMap name,
 Sharston Ambulance Station,53.39706363636364,-2.2555373636363636,,,,way,406067631,OpenStreetMap,OpenStreetMap name,
 Sheila's Court Ambulance Station,50.1914624,-5.4641324,,,,node,458447176,OpenStreetMap,Generated from nearest mapped road,Sheila's Court
-Sheppey Ambulance Station,51.414239571428574,0.7558825714285715,South East Coast Ambulance Service,Queenborough,ME11 5DL,way,60770130,OpenStreetMap,OpenStreetMap name,Main Road
+Sheppey Ambulance Station,51.41423626666667,0.7559657833333334,South East Coast Ambulance Service,Queenborough,ME11 5DL,way,1240452465,OpenStreetMap,OpenStreetMap name,Main Road
 Shepton Mallet Ambulance Station,51.18993216,-2.5504993000000002,South Western Ambulance Service,Shepton Mallet,BA4 5DX,way,894691201,OpenStreetMap,OpenStreetMap name,Board Cross
 Sherburn Ambulance Station,53.800337311111115,-1.251887522222222,Yorkshire Ambulance Service,,,way,366489154,OpenStreetMap,OpenStreetMap name,
 Sherwood Road Ambulance Station,53.13609046,-1.5476381533333334,,Matlock,DE4 3EJ,way,627784854,OpenStreetMap,Generated from nearest mapped road,Sherwood Road
 Ship Leopard Street Ambulance Station,50.7980114,-1.1050039,,,,node,850366196,OpenStreetMap,Generated from nearest mapped road,Ship Leopard Street
-Shoebury Ambulance Station,51.53051932857143,0.7845547714285714,East of England Ambulance Service,"Shoeburyness, Southend-on-Sea",SS3 9BX,way,1447237555,OpenStreetMap,OpenStreetMap name,Campfield Road
+Shoebury Ambulance Station,51.53051932857143,0.7845547714285714,East of England Ambulance Service,Southend-on-Sea,SS3 9BX,way,1447237555,OpenStreetMap,OpenStreetMap name,Campfield Road
 Shoreham Ambulance Community Response Post,50.840793919999996,-0.24798247999999998,South East Coast Ambulance Service,Shoreham-by-Sea,BN43 6YD,way,1070020407,OpenStreetMap,OpenStreetMap name,Franklin Road
 Simpkins Close Ambulance Station,52.0237962,0.2597727,,,,node,1613635309,OpenStreetMap,Generated from nearest mapped road,Simpkins Close
 Skegness Ambulance Station,53.15459994444444,0.3294285666666667,East Midlands Ambulance Service,Skegness,PE25 2RN,way,403677831,OpenStreetMap,OpenStreetMap name,
@@ -565,7 +564,6 @@ Station Road Ambulance Station,52.905903357142854,-1.5430497857142857,,Derby,DE3
 Steam Mills Road Ambulance Station,51.816560679999995,-2.4919138,,Cinderford,GL14 2TT,way,114454938,OpenStreetMap,Generated from nearest mapped road,Steam Mills Road
 Stockport Ambulance Station,53.410238972222224,-2.1699909055555557,,Stockport,SK4 1AY,way,554596304,OpenStreetMap,OpenStreetMap name,Hope Street
 Stockton Ambulance Station,54.5646665,-1.3272155,,,,node,1026419812,OpenStreetMap,OpenStreetMap name,
-Stoke Ambulance Station,53.02571476666666,-2.2022595833333334,West Midlands Ambulance Service,Stoke-on-Trent,ST1 5NP,way,732194975,OpenStreetMap,OpenStreetMap name,Forge Lane
 Stone Yard Ambulance Station,49.9160811,-6.3078981,,,,node,519913633,OpenStreetMap,Generated from nearest mapped road,Stone Yard
 Stoney Lane Ambulance Station,53.42018888571429,-2.785948407142857,,,,way,916388512,OpenStreetMap,Generated from nearest mapped road,Stoney Lane
 Streatham Ambulance Station,51.43593703333334,-0.11998251666666666,London Ambulance Service,London,SW16 2NN,way,548756462,OpenStreetMap,OpenStreetMap name,
@@ -637,7 +635,7 @@ West Fairholme Road Ambulance Station,50.8353096,-4.5403022,South Western Ambula
 West Ham Ambulance Station,51.52764334999999,0.023456425,,London,E13 8AZ,way,254761877,OpenStreetMap,OpenStreetMap name,Howard's Road
 West Hertfordshire Ambulance Station,51.763856725000004,-0.435636125,East of England Ambulance Service,Hemel Hempstead,HP2 7EF,way,182622804,OpenStreetMap,OpenStreetMap name,Maxted Road
 West Hull Ambulance Station,53.73257496,-0.3853097,Yorkshire Ambulance Service,Hull,HU4 6PJ,way,152708408,OpenStreetMap,OpenStreetMap name,
-West Midlands Ambulance Service - Stoke,53.0256905125,-2.202008,West Midlands Ambulance Service,Stoke-on-Trent,ST1 5NP,way,732194970,OpenStreetMap,OpenStreetMap name,Forge Lane
+West Midlands Ambulance Service,53.025692119999995,-2.2022397600000003,West Midlands Ambulance Service,Stoke-on-Trent,ST1 5NP,way,732194975,OpenStreetMap,OpenStreetMap name,Forge Lane
 Westminster Ambulance Station,51.49138162,-0.13130416,London Ambulance Service,London,SW1P 4AT,way,732115232,OpenStreetMap,OpenStreetMap name,Causton Street
 Westmorland Ambulance Station,54.30750198235294,-2.734065252941176,North West Ambulance Service,,,way,1533351914,OpenStreetMap,OpenStreetMap name,
 Wetherby Ambulance Station,53.9282589125,-1.381534396875,Yorkshire Ambulance Service,,,way,951724276,OpenStreetMap,OpenStreetMap name,
